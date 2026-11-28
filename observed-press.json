@@ -1,101 +1,94 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-11-27T20:20:55.605333+00:00",
+  "generated_at": "2026-11-28T20:20:58.774081+00:00",
   "status": "current",
-  "latest_complete_day": "2026-11-26",
+  "latest_complete_day": "2026-11-27",
   "age_days": 1,
-  "window_start": "2026-11-20",
-  "window_end": "2026-11-26",
+  "window_start": "2026-11-21",
+  "window_end": "2026-11-27",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
-    "tone": 1.7149724308064282,
-    "urls": 41,
-    "groups": 38,
+    "tone": 1.698363022430596,
+    "urls": 40,
+    "groups": 36,
     "content_review": {
-      "pending": 41
+      "pending": 40
     },
     "publisher_types": {
-      "unreviewed": 35,
-      "newspaper": 2,
-      "news_agency_portal": 3,
-      "broadcaster_news_portal": 1
+      "unreviewed": 32,
+      "news_agency_portal": 5,
+      "broadcaster_news_portal": 1,
+      "newspaper": 2
     },
     "tone_without_each_language": {
-      "eng": 3.002259802087835,
-      "rus": 1.7801853689675893,
-      "vie": -0.21951461802917058,
-      "tha": 2.017717556630391,
-      "fra": 1.7443073647302276,
-      "deu": 1.6920229677443706,
-      "ita": 1.782962058320123,
-      "spa": 1.7908377311457173,
-      "zho": 1.8015418272632302
+      "eng": 2.9139311655668396,
+      "vie": -0.1217525527109947,
+      "tha": 1.8014811301466997,
+      "fra": 1.9694057349626575,
+      "deu": 1.6736276069542542,
+      "ita": 1.7693750157759296,
+      "spa": 1.7780889282642491,
+      "zho": 1.7894046870170484
     },
     "tone_without_each_publisher": {
-      "cambodiantimes.com": 1.5998628755842785,
-      "vietnamtribune.com": 1.9712416935650383,
-      "argumenti.ru": 1.7801853689675893,
-      "baomoi.com": 0.756804025314812,
-      "dailynews.co.th": 2.017717556630391,
-      "ledevoir.com": 1.76132303704444,
-      "travelwires.com": 1.7101354858568887,
-      "bignewsnetwork.com": 1.8475795062796325,
-      "baotintuc.vn": 1.6288625841315836,
-      "cafebiz.vn": 1.6179143222071537,
-      "english.news.cn": 2.542655566883153,
-      "vov.vn": 1.676421381462156,
-      "vietstock.vn": 1.6359803030060536,
-      "vtv.vn": 1.5405388725983036,
-      "japanherald.com": 1.7149724308064282,
-      "southeastasiapost.com": 1.7149724308064282,
-      "serbian.cri.cn": 1.6681263921236569,
-      "vietnamnet.vn": 1.6305470998168898,
-      "leral.net": 1.6971639224402215,
-      "parisstaronline.com": 1.664854420973717,
-      "eng.chinamil.com.cn": 1.710889373162704,
-      "laosnews.net": 1.7149724308064282,
-      "nypost.com": 1.699048781221797,
-      "unternehmen-heute.de": 1.6920229677443706,
-      "freemalaysiatoday.com": 1.7221534326574441,
-      "ilfattoquotidiano.it": 1.724154237596662,
-      "zazoom.it": 1.7719426940295193,
-      "agroinformacion.com": 1.7908377311457173,
-      "en.people.cn": 1.6662690146750598,
-      "soha.vn": 1.769755806787662,
-      "orientaldaily.com.my": 1.8015418272632302
+      "bignewsnetwork.com": 1.8380730905486737,
+      "baotintuc.vn": 1.6068580585635934,
+      "cafebiz.vn": 1.595284181672053,
+      "english.news.cn": 2.6406905723376433,
+      "vov.vn": 1.657134501455913,
+      "vietstock.vn": 1.6143825042308904,
+      "vtv.vn": 1.5134872777998403,
+      "cambodiantimes.com": 1.698363022430596,
+      "japanherald.com": 1.698363022430596,
+      "southeastasiapost.com": 1.698363022430596,
+      "baomoi.com": 0.8636905964491364,
+      "serbian.cri.cn": 1.6483655127266423,
+      "vietnamnet.vn": 1.60863883228806,
+      "dailynews.co.th": 1.8014811301466997,
+      "leral.net": 1.6790623304898677,
+      "parisstaronline.com": 1.644906571796706,
+      "eng.chinamil.com.cn": 1.6930627609033684,
+      "laosnews.net": 1.698363022430596,
+      "nypost.com": 1.6810548954875333,
+      "unternehmen-heute.de": 1.6736276069542542,
+      "freemalaysiatoday.com": 1.7054798127195032,
+      "ilfattoquotidiano.it": 1.7075949493695335,
+      "zazoom.it": 1.758114174741411,
+      "agroinformacion.com": 1.7780889282642491,
+      "en.people.cn": 1.6464019994238397,
+      "soha.vn": 1.755802322514305,
+      "orientaldaily.com.my": 1.7894046870170484,
+      "malaysiasun.com": 1.7335365453678653,
+      "franceinfo.fr": 1.9373638706905179,
+      "ici.fr": 1.7342174236416317
     },
-    "positive_share": 65.78947368421052,
+    "positive_share": 69.44444444444444,
     "languages": {
       "eng": 19,
-      "rus": 1,
-      "vie": 12,
+      "vie": 11,
       "tha": 2,
-      "fra": 2,
+      "fra": 3,
       "deu": 1,
       "ita": 2,
       "spa": 1,
       "zho": 1
     },
     "publishers": {
-      "cambodiantimes.com": 2,
-      "vietnamtribune.com": 1,
-      "argumenti.ru": 1,
-      "baomoi.com": 5,
-      "dailynews.co.th": 2,
-      "ledevoir.com": 1,
-      "travelwires.com": 1,
       "bignewsnetwork.com": 2,
       "baotintuc.vn": 1,
       "cafebiz.vn": 1,
-      "english.news.cn": 3,
+      "english.news.cn": 5,
       "vov.vn": 1,
       "vietstock.vn": 1,
       "vtv.vn": 1,
+      "cambodiantimes.com": 1,
       "japanherald.com": 1,
       "southeastasiapost.com": 1,
+      "baomoi.com": 4,
       "serbian.cri.cn": 1,
       "vietnamnet.vn": 1,
+      "dailynews.co.th": 2,
       "leral.net": 1,
       "parisstaronline.com": 1,
       "eng.chinamil.com.cn": 2,
@@ -108,15 +101,18 @@
       "agroinformacion.com": 1,
       "en.people.cn": 1,
       "soha.vn": 1,
-      "orientaldaily.com.my": 1
+      "orientaldaily.com.my": 1,
+      "malaysiasun.com": 1,
+      "franceinfo.fr": 1,
+      "ici.fr": 1
     },
     "excluded": {
-      "known_domestic": 11
+      "known_domestic": 7
     },
-    "unverified_urls": 35,
-    "largest_publisher": "baomoi.com",
-    "largest_publisher_share": 12.195121951219512,
-    "tone_without_largest_publisher": 0.756804025314812,
+    "unverified_urls": 32,
+    "largest_publisher": "english.news.cn",
+    "largest_publisher_share": 12.5,
+    "tone_without_largest_publisher": 2.6406905723376433,
     "topics": [
       {
         "label": "Economy & trade",
@@ -127,23 +123,65 @@
         "urls": 8
       },
       {
-        "label": "Borders",
-        "urls": 5
-      },
-      {
         "label": "Conflict & violence",
-        "urls": 5
-      },
-      {
-        "label": "Government",
         "urls": 4
       },
       {
+        "label": "Government",
+        "urls": 3
+      },
+      {
+        "label": "Borders",
+        "urls": 3
+      },
+      {
         "label": "Tourism",
-        "urls": 2
+        "urls": 1
       }
     ],
     "headlines": [
+      {
+        "day": "2026-11-27",
+        "title": "Sarika Sor, une cheffe qui mélange les saveurs du Cambodge et du Nord",
+        "url": "https://www.ici.fr/emissions/ici-ca-marche-avec-ici-nord/ici-ca-marche-avec-ici-nord-3157796",
+        "host": "ici.fr",
+        "language": "fra"
+      },
+      {
+        "day": "2026-11-27",
+        "title": "Une pétition lancée pour dénoncer les \"conditions de détention moyenâgeuses\" d'un Français au Cambodge",
+        "url": "https://www.franceinfo.fr/monde/asie/une-petition-lancee-pour-denoncer-les-conditions-de-detention-moyenageuses-d-un-francais-au-cambodge_8303580.html",
+        "host": "franceinfo.fr",
+        "language": "fra"
+      },
+      {
+        "day": "2026-11-27",
+        "title": "'ไทย-กัมพูชา' ตั้งคณะทำงานร่วมทางเทคนิคสางข้อพิพาททางทะเล เตรียมสำรวจพื้นที่จริง",
+        "url": "https://www.dailynews.co.th/news/6395541/",
+        "host": "dailynews.co.th",
+        "language": "tha"
+      },
+      {
+        "day": "2026-11-27",
+        "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks-Xinhua",
+        "url": "https://english.news.cn/asiapacific/20261127/40976b5fd4b147a3850ef1413fb7099f/c.html",
+        "host": "english.news.cn",
+        "language": "eng"
+      },
+      {
+        "day": "2026-11-27",
+        "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks-Xinhua",
+        "url": "https://english.news.cn/20261127/3368925270ca42af87d31ded99a09917/c.html",
+        "host": "english.news.cn",
+        "language": "eng"
+      },
+      {
+        "day": "2026-11-27",
+        "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks",
+        "url": "http://www.malaysiasun.com/news/279464259/cambodia-thailand-agree-to-un-commission-site-visit-in-maritime-boundary-talks",
+        "host": "malaysiasun.com",
+        "language": "eng"
+      },
       {
         "day": "2026-11-26",
         "title": "疑与国人杯葛泰国货有关！　7-11将从柬埔寨\"消失\" | 国际 | 東方網 馬來西亞東方日報",
@@ -185,48 +223,6 @@
         "url": "https://agroinformacion.com/denuncian-que-la-ue-importa-este-ano-mas-de-821-000-toneladas-de-arroz-de-mercosur-myanmar-y-camboya-un-22-inferiores-a-los-de-2025/",
         "host": "agroinformacion.com",
         "language": "spa"
-      },
-      {
-        "day": "2026-11-25",
-        "title": "Tremila militari e un'esercitazione senza precedenti insieme alla Cambogia | la Cina mostra di nuovo i muscoli fuori dai suoi confini",
-        "url": "https://www.zazoom.it/2026-11-25/tremila-militari-e-unesercitazione-senza-precedenti-insieme-alla-cambogia-la-cina-mostra-di-nuovo-i-muscoli-fuori-dai-suoi-confini/19975569/",
-        "host": "zazoom.it",
-        "language": "ita"
-      },
-      {
-        "day": "2026-11-25",
-        "title": "Esercitazione Golden Dragon: Cina e Cambogia schiérano 3.000 militari",
-        "url": "https://www.ilfattoquotidiano.it/2026/11/25/esercitazione-golden-dragon-cina-cambogia-notizie/8583666/",
-        "host": "ilfattoquotidiano.it",
-        "language": "ita"
-      },
-      {
-        "day": "2026-11-25",
-        "title": "China, Cambodia stage largest-ever joint military drills",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/11/25/china-cambodia-stage-largest-ever-joint-military-drills",
-        "host": "freemalaysiatoday.com",
-        "language": "eng"
-      },
-      {
-        "day": "2026-11-25",
-        "title": "Brennpunkte -  China und Kambodscha starten großangelegte gemeinsame Militärübung",
-        "url": "https://unternehmen-heute.de/news.php?newsid=6718886",
-        "host": "unternehmen-heute.de",
-        "language": "deu"
-      },
-      {
-        "day": "2026-11-25",
-        "title": "Cambodia hosts Chinese military for Golden Dragon joint exercise to strengthen ties between the 2 nations",
-        "url": "https://nypost.com/2026/11/25/world-news/cambodia-hosts-chinese-military-for-golden-dragon-joint-exercise-to-strengthen-ties-between-the-2-nations/",
-        "host": "nypost.com",
-        "language": "eng"
-      },
-      {
-        "day": "2026-11-25",
-        "title": "CAMBODIA-SIHANOUKVILLE-CHINA-JOINT EXERCISE",
-        "url": "http://www.laosnews.net/news/279454078/cambodia-sihanoukville-china-joint-exercise",
-        "host": "laosnews.net",
-        "language": "eng"
       }
     ]
   },
@@ -4477,6 +4473,109 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-11-27",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 26135,
+      "rejected": 3,
+      "missing_titles": 52,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "tone": -1.0804489243039064,
+        "urls": 6,
+        "groups": 5,
+        "content_review": {
+          "pending": 6
+        },
+        "publisher_types": {
+          "unreviewed": 3,
+          "news_agency_portal": 2,
+          "newspaper": 1
+        },
+        "tone_without_each_language": {
+          "eng": -2.1108324347028877,
+          "tha": -1.3232387510082981,
+          "fra": 0.273654355034264
+        },
+        "tone_without_each_publisher": {
+          "malaysiasun.com": -1.467383585286425,
+          "english.news.cn": -1.4663018961206236,
+          "dailynews.co.th": -1.3232387510082981,
+          "franceinfo.fr": 0.3161055112867845,
+          "ici.fr": -1.4614259003909693
+        },
+        "positive_share": 60.0,
+        "languages": {
+          "eng": 3,
+          "tha": 1,
+          "fra": 2
+        },
+        "publishers": {
+          "malaysiasun.com": 1,
+          "english.news.cn": 2,
+          "dailynews.co.th": 1,
+          "franceinfo.fr": 1,
+          "ici.fr": 1
+        },
+        "excluded": {},
+        "unverified_urls": 3,
+        "largest_publisher": "english.news.cn",
+        "largest_publisher_share": 33.333333333333336,
+        "tone_without_largest_publisher": -1.4663018961206236,
+        "topics": [
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ],
+        "headlines": [
+          {
+            "day": "2026-11-27",
+            "title": "Sarika Sor, une cheffe qui mélange les saveurs du Cambodge et du Nord",
+            "url": "https://www.ici.fr/emissions/ici-ca-marche-avec-ici-nord/ici-ca-marche-avec-ici-nord-3157796",
+            "host": "ici.fr",
+            "language": "fra"
+          },
+          {
+            "day": "2026-11-27",
+            "title": "Une pétition lancée pour dénoncer les \"conditions de détention moyenâgeuses\" d'un Français au Cambodge",
+            "url": "https://www.franceinfo.fr/monde/asie/une-petition-lancee-pour-denoncer-les-conditions-de-detention-moyenageuses-d-un-francais-au-cambodge_8303580.html",
+            "host": "franceinfo.fr",
+            "language": "fra"
+          },
+          {
+            "day": "2026-11-27",
+            "title": "'ไทย-กัมพูชา' ตั้งคณะทำงานร่วมทางเทคนิคสางข้อพิพาททางทะเล เตรียมสำรวจพื้นที่จริง",
+            "url": "https://www.dailynews.co.th/news/6395541/",
+            "host": "dailynews.co.th",
+            "language": "tha"
+          },
+          {
+            "day": "2026-11-27",
+            "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks-Xinhua",
+            "url": "https://english.news.cn/asiapacific/20261127/40976b5fd4b147a3850ef1413fb7099f/c.html",
+            "host": "english.news.cn",
+            "language": "eng"
+          },
+          {
+            "day": "2026-11-27",
+            "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks-Xinhua",
+            "url": "https://english.news.cn/20261127/3368925270ca42af87d31ded99a09917/c.html",
+            "host": "english.news.cn",
+            "language": "eng"
+          },
+          {
+            "day": "2026-11-27",
+            "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks",
+            "url": "http://www.malaysiasun.com/news/279464259/cambodia-thailand-agree-to-un-commission-site-visit-in-maritime-boundary-talks",
+            "host": "malaysiasun.com",
+            "language": "eng"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -4521,36 +4620,36 @@
       {
         "dimension": "language",
         "name": "vie",
-        "tone_without": -0.21951461802917058,
-        "absolute_change": 1.9344870488355987,
+        "tone_without": -0.1217525527109947,
+        "absolute_change": 1.8201155751415905,
         "sign_reversal": true
       },
       {
         "dimension": "language",
         "name": "eng",
-        "tone_without": 3.002259802087835,
-        "absolute_change": 1.2872873712814066,
-        "sign_reversal": false
-      },
-      {
-        "dimension": "publisher",
-        "name": "baomoi.com",
-        "tone_without": 0.756804025314812,
-        "absolute_change": 0.9581684054916163,
+        "tone_without": 2.9139311655668396,
+        "absolute_change": 1.2155681431362437,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "english.news.cn",
-        "tone_without": 2.542655566883153,
-        "absolute_change": 0.827683136076725,
+        "tone_without": 2.6406905723376433,
+        "absolute_change": 0.9423275499070474,
+        "sign_reversal": false
+      },
+      {
+        "dimension": "publisher",
+        "name": "baomoi.com",
+        "tone_without": 0.8636905964491364,
+        "absolute_change": 0.8346724259814595,
         "sign_reversal": false
       },
       {
         "dimension": "language",
-        "name": "tha",
-        "tone_without": 2.017717556630391,
-        "absolute_change": 0.3027451258239626,
+        "name": "fra",
+        "tone_without": 1.9694057349626575,
+        "absolute_change": 0.2710427125320616,
         "sign_reversal": false
       }
     ],

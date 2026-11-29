@@ -1,97 +1,96 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-11-28T20:20:58.774081+00:00",
+  "generated_at": "2026-11-29T20:20:48.233212+00:00",
   "status": "current",
-  "latest_complete_day": "2026-11-27",
+  "latest_complete_day": "2026-11-28",
   "age_days": 1,
-  "window_start": "2026-11-21",
-  "window_end": "2026-11-27",
+  "window_start": "2026-11-22",
+  "window_end": "2026-11-28",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
-    "tone": 1.698363022430596,
-    "urls": 40,
-    "groups": 36,
+    "tone": 1.8230064554793064,
+    "urls": 44,
+    "groups": 38,
     "content_review": {
-      "pending": 40
+      "pending": 44
     },
     "publisher_types": {
-      "unreviewed": 32,
       "news_agency_portal": 5,
-      "broadcaster_news_portal": 1,
+      "broadcaster_news_portal": 2,
+      "unreviewed": 35,
       "newspaper": 2
     },
     "tone_without_each_language": {
-      "eng": 2.9139311655668396,
-      "vie": -0.1217525527109947,
-      "tha": 1.8014811301466997,
-      "fra": 1.9694057349626575,
-      "deu": 1.6736276069542542,
-      "ita": 1.7693750157759296,
-      "spa": 1.7780889282642491,
-      "zho": 1.7894046870170484
+      "eng": 2.7555934006630705,
+      "vie": -0.1446812135370271,
+      "tha": 1.9273204146027774,
+      "fra": 2.0892447358422825,
+      "deu": 1.8029768309219212,
+      "ita": 1.8969979732526054,
+      "spa": 1.901791594323268,
+      "zho": 2.070195734129495
     },
     "tone_without_each_publisher": {
-      "bignewsnetwork.com": 1.8380730905486737,
-      "baotintuc.vn": 1.6068580585635934,
-      "cafebiz.vn": 1.595284181672053,
-      "english.news.cn": 2.6406905723376433,
-      "vov.vn": 1.657134501455913,
-      "vietstock.vn": 1.6143825042308904,
-      "vtv.vn": 1.5134872777998403,
-      "cambodiantimes.com": 1.698363022430596,
-      "japanherald.com": 1.698363022430596,
-      "southeastasiapost.com": 1.698363022430596,
-      "baomoi.com": 0.8636905964491364,
-      "serbian.cri.cn": 1.6483655127266423,
-      "vietnamnet.vn": 1.60863883228806,
-      "dailynews.co.th": 1.8014811301466997,
-      "leral.net": 1.6790623304898677,
-      "parisstaronline.com": 1.644906571796706,
-      "eng.chinamil.com.cn": 1.6930627609033684,
-      "laosnews.net": 1.698363022430596,
-      "nypost.com": 1.6810548954875333,
-      "unternehmen-heute.de": 1.6736276069542542,
-      "freemalaysiatoday.com": 1.7054798127195032,
-      "ilfattoquotidiano.it": 1.7075949493695335,
-      "zazoom.it": 1.758114174741411,
-      "agroinformacion.com": 1.7780889282642491,
-      "en.people.cn": 1.6464019994238397,
-      "soha.vn": 1.755802322514305,
-      "orientaldaily.com.my": 1.7894046870170484,
-      "malaysiasun.com": 1.7335365453678653,
-      "franceinfo.fr": 1.9373638706905179,
-      "ici.fr": 1.7342174236416317
+      "english.news.cn": 2.7245669063387283,
+      "vov.vn": 1.6740822851099901,
+      "vietstock.vn": 1.7469341661836042,
+      "vtv.vn": 1.5095994417763139,
+      "cambodiantimes.com": 1.8230064554793064,
+      "japanherald.com": 1.8230064554793064,
+      "southeastasiapost.com": 1.8230064554793064,
+      "baomoi.com": 0.875145675994492,
+      "serbian.cri.cn": 1.7790802553012073,
+      "vietnamnet.vn": 1.7415009629944402,
+      "dailynews.co.th": 1.9273204146027774,
+      "leral.net": 1.808117785617772,
+      "parisstaronline.com": 1.7758082841512677,
+      "eng.chinamil.com.cn": 1.8249252880951865,
+      "bignewsnetwork.com": 1.8230064554793064,
+      "laosnews.net": 1.8230064554793064,
+      "nypost.com": 1.8100026443993473,
+      "unternehmen-heute.de": 1.8029768309219212,
+      "freemalaysiatoday.com": 1.8331072958349948,
+      "ilfattoquotidiano.it": 1.8351081007742125,
+      "zazoom.it": 1.8828965572070697,
+      "agroinformacion.com": 1.901791594323268,
+      "en.people.cn": 1.7772228778526102,
+      "soha.vn": 1.8807096699652124,
+      "orientaldaily.com.my": 1.9124956904407806,
+      "malaysiasun.com": 1.859647448340202,
+      "franceinfo.fr": 2.0524570804021707,
+      "ici.fr": 1.860291522382954,
+      "baotintuc.vn": 1.961165715426227,
+      "tienphong.vn": 1.8637920705433595,
+      "chinapress.com.my": 1.974025707853151
     },
-    "positive_share": 69.44444444444444,
+    "positive_share": 71.05263157894737,
     "languages": {
-      "eng": 19,
-      "vie": 11,
+      "eng": 18,
+      "vie": 15,
       "tha": 2,
       "fra": 3,
       "deu": 1,
       "ita": 2,
       "spa": 1,
-      "zho": 1
+      "zho": 2
     },
     "publishers": {
-      "bignewsnetwork.com": 2,
-      "baotintuc.vn": 1,
-      "cafebiz.vn": 1,
       "english.news.cn": 5,
-      "vov.vn": 1,
+      "vov.vn": 2,
       "vietstock.vn": 1,
-      "vtv.vn": 1,
+      "vtv.vn": 2,
       "cambodiantimes.com": 1,
       "japanherald.com": 1,
       "southeastasiapost.com": 1,
-      "baomoi.com": 4,
+      "baomoi.com": 6,
       "serbian.cri.cn": 1,
       "vietnamnet.vn": 1,
       "dailynews.co.th": 2,
       "leral.net": 1,
       "parisstaronline.com": 1,
       "eng.chinamil.com.cn": 2,
+      "bignewsnetwork.com": 1,
       "laosnews.net": 1,
       "nypost.com": 1,
       "unternehmen-heute.de": 1,
@@ -104,42 +103,94 @@
       "orientaldaily.com.my": 1,
       "malaysiasun.com": 1,
       "franceinfo.fr": 1,
-      "ici.fr": 1
+      "ici.fr": 1,
+      "baotintuc.vn": 1,
+      "tienphong.vn": 1,
+      "chinapress.com.my": 1
     },
     "excluded": {
-      "known_domestic": 7
+      "known_domestic": 6
     },
-    "unverified_urls": 32,
-    "largest_publisher": "english.news.cn",
-    "largest_publisher_share": 12.5,
-    "tone_without_largest_publisher": 2.6406905723376433,
+    "unverified_urls": 34,
+    "largest_publisher": "baomoi.com",
+    "largest_publisher_share": 13.636363636363637,
+    "tone_without_largest_publisher": 0.875145675994492,
     "topics": [
       {
         "label": "Economy & trade",
-        "urls": 12
+        "urls": 15
       },
       {
         "label": "Education",
         "urls": 8
       },
       {
+        "label": "Government",
+        "urls": 7
+      },
+      {
+        "label": "Borders",
+        "urls": 6
+      },
+      {
         "label": "Conflict & violence",
         "urls": 4
       },
       {
-        "label": "Government",
-        "urls": 3
-      },
-      {
-        "label": "Borders",
-        "urls": 3
-      },
-      {
         "label": "Tourism",
-        "urls": 1
+        "urls": 2
       }
     ],
     "headlines": [
+      {
+        "day": "2026-11-28",
+        "title": "泰柬边境紧张冲击业务 Mama快熟面关闭柬埔寨工厂",
+        "url": "https://www.chinapress.com.my/20261128/%E6%B3%B0%E6%9F%AC%E4%BA%A4%E6%81%B6%E6%8C%81%E7%BB%AD-mama%E5%BF%AB%E7%86%9F%E9%9D%A2%E9%80%80%E5%87%BA%E6%9F%AC%E5%9F%94%E5%AF%A8/",
+        "host": "chinapress.com.my",
+        "language": "zho"
+      },
+      {
+        "day": "2026-11-28",
+        "title": "Thủ tướng Lê Minh Hưng tiếp Thủ tướng Campuchia Hun Manet",
+        "url": "https://vtv.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-100261128124014795.htm",
+        "host": "vtv.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-11-28",
+        "title": "Hình ảnh Thủ tướng Lê Minh Hưng đón lãnh đạo Lào, Campuchia, Myanmar tại Hà Nội",
+        "url": "https://tienphong.vn/hinh-anh-thu-tuong-le-minh-hung-don-lanh-dao-lao-campuchia-myanmar-tai-ha-noi-post1898316.tpo",
+        "host": "tienphong.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-11-28",
+        "title": "Thủ tướng Lê Minh Hưng tiếp Thủ tướng Campuchia Hun Manet",
+        "url": "https://baotintuc.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-post1406523.html",
+        "host": "baotintuc.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-11-28",
+        "title": "Thủ tướng đề xuất 'cơ sở sản xuất chung' với Lào, Campuchia và Myanmar",
+        "url": "https://baomoi.com/thu-tuong-de-xuat-co-so-san-xuat-chung-voi-lao-campuchia-va-myanmar-c56625773.epi",
+        "host": "baomoi.com",
+        "language": "vie"
+      },
+      {
+        "day": "2026-11-28",
+        "title": "Hình ảnh Thủ tướng Lê Minh Hưng đón lãnh đạo Lào, Campuchia, Myanmar tại Hà Nội",
+        "url": "https://baomoi.com/hinh-anh-thu-tuong-le-minh-hung-don-lanh-dao-lao-campuchia-myanmar-tai-ha-noi-c56622792.epi",
+        "host": "baomoi.com",
+        "language": "vie"
+      },
+      {
+        "day": "2026-11-28",
+        "title": "Việt Nam - Campuchia hướng tới thương mại 20 tỷ USD",
+        "url": "http://vov.vn/chinh-tri/viet-nam-campuchia-huong-toi-thuong-mai-20-ty-usd-post1353988.vov",
+        "host": "vov.vn",
+        "language": "vie"
+      },
       {
         "day": "2026-11-27",
         "title": "Sarika Sor, une cheffe qui mélange les saveurs du Cambodge et du Nord",
@@ -174,55 +225,6 @@
         "url": "https://english.news.cn/20261127/3368925270ca42af87d31ded99a09917/c.html",
         "host": "english.news.cn",
         "language": "eng"
-      },
-      {
-        "day": "2026-11-27",
-        "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks",
-        "url": "http://www.malaysiasun.com/news/279464259/cambodia-thailand-agree-to-un-commission-site-visit-in-maritime-boundary-talks",
-        "host": "malaysiasun.com",
-        "language": "eng"
-      },
-      {
-        "day": "2026-11-26",
-        "title": "疑与国人杯葛泰国货有关！　7-11将从柬埔寨\"消失\" | 国际 | 東方網 馬來西亞東方日報",
-        "url": "https://www.orientaldaily.com.my/news/international/2026/11/26/865854",
-        "host": "orientaldaily.com.my",
-        "language": "zho"
-      },
-      {
-        "day": "2026-11-26",
-        "title": "Xe tăng chiến đấu chủ lực Trung Quốc lần đầu xuất hiện ở Campuchia: Tập trận chung có gì đáng chú ý?",
-        "url": "https://soha.vn/xe-tang-chien-dau-chu-luc-trung-quoc-lan-dau-xuat-hien-o-campuchia-tap-tran-chung-co-gi-dang-chu-y-198261126105214106.htm",
-        "host": "soha.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-26",
-        "title": "Proposed U.S. tariffs could raise costs, hinder global trade: Cambodian experts-Xinhua",
-        "url": "https://english.news.cn/20261126/4954f2cf3d8748658ac83aa8ec25af74/c.html",
-        "host": "english.news.cn",
-        "language": "eng"
-      },
-      {
-        "day": "2026-11-26",
-        "title": "China, Cambodia conduct joint military exercise - People's Daily Online",
-        "url": "https://en.people.cn/n3/2026/1126/c90000-20523222.html",
-        "host": "en.people.cn",
-        "language": "eng"
-      },
-      {
-        "day": "2026-11-26",
-        "title": "Trưởng ấp người Khmer gõ cửa từng nhà, đưa chính sách đến với đồng bào",
-        "url": "https://baomoi.com/truong-ap-nguoi-khmer-go-cua-tung-nha-dua-chinh-sach-den-voi-dong-bao-c56607974.epi",
-        "host": "baomoi.com",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-26",
-        "title": "Denuncian que la UE importa este año más de 821.000 toneladas de arroz de Mercosur, Myanmar y Camboya un 22% inferiores a los de 2025",
-        "url": "https://agroinformacion.com/denuncian-que-la-ue-importa-este-ano-mas-de-821-000-toneladas-de-arroz-de-mercosur-myanmar-y-camboya-un-22-inferiores-a-los-de-2025/",
-        "host": "agroinformacion.com",
-        "language": "spa"
       }
     ]
   },
@@ -4576,6 +4578,135 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-11-28",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 17456,
+      "rejected": 0,
+      "missing_titles": 19,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "tone": 3.029769269153066,
+        "urls": 7,
+        "groups": 5,
+        "content_review": {
+          "pending": 7
+        },
+        "publisher_types": {
+          "broadcaster_news_portal": 1,
+          "unreviewed": 6
+        },
+        "tone_without_each_language": {
+          "vie": -3.76470588235294,
+          "zho": 4.7283880570295675
+        },
+        "tone_without_each_publisher": {
+          "vov.vn": 2.3207311395139576,
+          "baomoi.com": 2.064344516624754,
+          "baotintuc.vn": 4.079779644749663,
+          "tienphong.vn": 3.339739943639869,
+          "vtv.vn": 1.979758893556469,
+          "chinapress.com.my": 4.7283880570295675
+        },
+        "positive_share": 80.0,
+        "languages": {
+          "vie": 6,
+          "zho": 1
+        },
+        "publishers": {
+          "vov.vn": 1,
+          "baomoi.com": 2,
+          "baotintuc.vn": 1,
+          "tienphong.vn": 1,
+          "vtv.vn": 1,
+          "chinapress.com.my": 1
+        },
+        "excluded": {},
+        "unverified_urls": 5,
+        "largest_publisher": "baomoi.com",
+        "largest_publisher_share": 28.571428571428573,
+        "tone_without_largest_publisher": 2.064344516624754,
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 4
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 3
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ],
+        "headlines": [
+          {
+            "day": "2026-11-28",
+            "title": "泰柬边境紧张冲击业务 Mama快熟面关闭柬埔寨工厂",
+            "url": "https://www.chinapress.com.my/20261128/%E6%B3%B0%E6%9F%AC%E4%BA%A4%E6%81%B6%E6%8C%81%E7%BB%AD-mama%E5%BF%AB%E7%86%9F%E9%9D%A2%E9%80%80%E5%87%BA%E6%9F%AC%E5%9F%94%E5%AF%A8/",
+            "host": "chinapress.com.my",
+            "language": "zho"
+          },
+          {
+            "day": "2026-11-28",
+            "title": "Thủ tướng Lê Minh Hưng tiếp Thủ tướng Campuchia Hun Manet",
+            "url": "https://vtv.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-100261128124014795.htm",
+            "host": "vtv.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-11-28",
+            "title": "Hình ảnh Thủ tướng Lê Minh Hưng đón lãnh đạo Lào, Campuchia, Myanmar tại Hà Nội",
+            "url": "https://tienphong.vn/hinh-anh-thu-tuong-le-minh-hung-don-lanh-dao-lao-campuchia-myanmar-tai-ha-noi-post1898316.tpo",
+            "host": "tienphong.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-11-28",
+            "title": "Thủ tướng Lê Minh Hưng tiếp Thủ tướng Campuchia Hun Manet",
+            "url": "https://baotintuc.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-post1406523.html",
+            "host": "baotintuc.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-11-28",
+            "title": "Thủ tướng đề xuất 'cơ sở sản xuất chung' với Lào, Campuchia và Myanmar",
+            "url": "https://baomoi.com/thu-tuong-de-xuat-co-so-san-xuat-chung-voi-lao-campuchia-va-myanmar-c56625773.epi",
+            "host": "baomoi.com",
+            "language": "vie"
+          },
+          {
+            "day": "2026-11-28",
+            "title": "Hình ảnh Thủ tướng Lê Minh Hưng đón lãnh đạo Lào, Campuchia, Myanmar tại Hà Nội",
+            "url": "https://baomoi.com/hinh-anh-thu-tuong-le-minh-hung-don-lanh-dao-lao-campuchia-myanmar-tai-ha-noi-c56622792.epi",
+            "host": "baomoi.com",
+            "language": "vie"
+          },
+          {
+            "day": "2026-11-28",
+            "title": "Việt Nam - Campuchia hướng tới thương mại 20 tỷ USD",
+            "url": "http://vov.vn/chinh-tri/viet-nam-campuchia-huong-toi-thuong-mai-20-ty-usd-post1353988.vov",
+            "host": "vov.vn",
+            "language": "vie"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -4620,36 +4751,36 @@
       {
         "dimension": "language",
         "name": "vie",
-        "tone_without": -0.1217525527109947,
-        "absolute_change": 1.8201155751415905,
+        "tone_without": -0.1446812135370271,
+        "absolute_change": 1.9676876690163334,
         "sign_reversal": true
+      },
+      {
+        "dimension": "publisher",
+        "name": "baomoi.com",
+        "tone_without": 0.875145675994492,
+        "absolute_change": 0.9478607794848144,
+        "sign_reversal": false
       },
       {
         "dimension": "language",
         "name": "eng",
-        "tone_without": 2.9139311655668396,
-        "absolute_change": 1.2155681431362437,
+        "tone_without": 2.7555934006630705,
+        "absolute_change": 0.9325869451837641,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "english.news.cn",
-        "tone_without": 2.6406905723376433,
-        "absolute_change": 0.9423275499070474,
+        "tone_without": 2.7245669063387283,
+        "absolute_change": 0.9015604508594219,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
-        "name": "baomoi.com",
-        "tone_without": 0.8636905964491364,
-        "absolute_change": 0.8346724259814595,
-        "sign_reversal": false
-      },
-      {
-        "dimension": "language",
-        "name": "fra",
-        "tone_without": 1.9694057349626575,
-        "absolute_change": 0.2710427125320616,
+        "name": "vtv.vn",
+        "tone_without": 1.5095994417763139,
+        "absolute_change": 0.3134070137029925,
         "sign_reversal": false
       }
     ],

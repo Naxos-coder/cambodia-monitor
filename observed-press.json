@@ -1,73 +1,75 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-11-29T20:20:48.233212+00:00",
+  "generated_at": "2026-11-30T05:21:41.063953+00:00",
   "status": "current",
-  "latest_complete_day": "2026-11-28",
+  "latest_complete_day": "2026-11-29",
   "age_days": 1,
-  "window_start": "2026-11-22",
-  "window_end": "2026-11-28",
+  "window_start": "2026-11-23",
+  "window_end": "2026-11-29",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
-    "tone": 1.8230064554793064,
-    "urls": 44,
-    "groups": 38,
+    "tone": 2.32395767632374,
+    "urls": 45,
+    "groups": 39,
     "content_review": {
-      "pending": 44
+      "pending": 45
     },
     "publisher_types": {
-      "news_agency_portal": 5,
       "broadcaster_news_portal": 2,
-      "unreviewed": 35,
+      "news_agency_portal": 4,
+      "unreviewed": 37,
       "newspaper": 2
     },
     "tone_without_each_language": {
-      "eng": 2.7555934006630705,
-      "vie": -0.1446812135370271,
-      "tha": 1.9273204146027774,
-      "fra": 2.0892447358422825,
-      "deu": 1.8029768309219212,
-      "ita": 1.8969979732526054,
-      "spa": 1.901791594323268,
-      "zho": 2.070195734129495
+      "vie": 0.02888810371502219,
+      "eng": 3.1993846483361423,
+      "tha": 2.452530783624654,
+      "fra": 2.6245463839692253,
+      "deu": 2.317638074013771,
+      "ita": 2.423027867716379,
+      "spa": 2.413852448904556,
+      "zho": 2.5915446080290283
     },
     "tone_without_each_publisher": {
-      "english.news.cn": 2.7245669063387283,
-      "vov.vn": 1.6740822851099901,
-      "vietstock.vn": 1.7469341661836042,
-      "vtv.vn": 1.5095994417763139,
-      "cambodiantimes.com": 1.8230064554793064,
-      "japanherald.com": 1.8230064554793064,
-      "southeastasiapost.com": 1.8230064554793064,
-      "baomoi.com": 0.875145675994492,
-      "serbian.cri.cn": 1.7790802553012073,
-      "vietnamnet.vn": 1.7415009629944402,
-      "dailynews.co.th": 1.9273204146027774,
-      "leral.net": 1.808117785617772,
-      "parisstaronline.com": 1.7758082841512677,
-      "eng.chinamil.com.cn": 1.8249252880951865,
-      "bignewsnetwork.com": 1.8230064554793064,
-      "laosnews.net": 1.8230064554793064,
-      "nypost.com": 1.8100026443993473,
-      "unternehmen-heute.de": 1.8029768309219212,
-      "freemalaysiatoday.com": 1.8331072958349948,
-      "ilfattoquotidiano.it": 1.8351081007742125,
-      "zazoom.it": 1.8828965572070697,
-      "agroinformacion.com": 1.901791594323268,
-      "en.people.cn": 1.7772228778526102,
-      "soha.vn": 1.8807096699652124,
-      "orientaldaily.com.my": 1.9124956904407806,
-      "malaysiasun.com": 1.859647448340202,
-      "franceinfo.fr": 2.0524570804021707,
-      "ici.fr": 1.860291522382954,
-      "baotintuc.vn": 1.961165715426227,
-      "tienphong.vn": 1.8637920705433595,
-      "chinapress.com.my": 1.974025707853151
+      "vov.vn": 2.2061369279019423,
+      "english.news.cn": 3.046806501565077,
+      "vietstock.vn": 2.263070216242252,
+      "vtv.vn": 2.031981142477259,
+      "cambodiantimes.com": 2.32395767632374,
+      "japanherald.com": 2.32395767632374,
+      "southeastasiapost.com": 2.32395767632374,
+      "baomoi.com": 1.4776444522420722,
+      "serbian.cri.cn": 2.294370355646234,
+      "vietnamnet.vn": 2.257779992084382,
+      "dailynews.co.th": 2.452530783624654,
+      "leral.net": 2.3226437404281524,
+      "parisstaronline.com": 2.29118448900024,
+      "eng.chinamil.com.cn": 2.35290309296862,
+      "bignewsnetwork.com": 2.32395767632374,
+      "laosnews.net": 2.32395767632374,
+      "nypost.com": 2.324478997662844,
+      "unternehmen-heute.de": 2.317638074013771,
+      "freemalaysiatoday.com": 2.346975631955448,
+      "ilfattoquotidiano.it": 2.3489237841331074,
+      "zazoom.it": 2.3954546496072053,
+      "agroinformacion.com": 2.413852448904556,
+      "en.people.cn": 2.2925618565515475,
+      "soha.vn": 2.3933253120296074,
+      "orientaldaily.com.my": 2.4242748582821343,
+      "malaysiasun.com": 2.3728173593947286,
+      "franceinfo.fr": 2.5605530537708563,
+      "ici.fr": 2.3734444841205664,
+      "baotintuc.vn": 2.4585743911438165,
+      "tienphong.vn": 2.3636975063861505,
+      "chinapress.com.my": 2.4841856647099685,
+      "thanhtra.com.vn": 2.166125518076896,
+      "sggp.org.vn": 2.1554255217237808
     },
-    "positive_share": 71.05263157894737,
+    "positive_share": 74.35897435897436,
     "languages": {
-      "eng": 18,
-      "vie": 15,
+      "vie": 17,
+      "eng": 17,
       "tha": 2,
       "fra": 3,
       "deu": 1,
@@ -76,8 +78,8 @@
       "zho": 2
     },
     "publishers": {
-      "english.news.cn": 5,
       "vov.vn": 2,
+      "english.news.cn": 4,
       "vietstock.vn": 1,
       "vtv.vn": 2,
       "cambodiantimes.com": 1,
@@ -106,31 +108,33 @@
       "ici.fr": 1,
       "baotintuc.vn": 1,
       "tienphong.vn": 1,
-      "chinapress.com.my": 1
+      "chinapress.com.my": 1,
+      "thanhtra.com.vn": 1,
+      "sggp.org.vn": 1
     },
     "excluded": {
-      "known_domestic": 6
+      "known_domestic": 5
     },
-    "unverified_urls": 34,
+    "unverified_urls": 36,
     "largest_publisher": "baomoi.com",
-    "largest_publisher_share": 13.636363636363637,
-    "tone_without_largest_publisher": 0.875145675994492,
+    "largest_publisher_share": 13.333333333333334,
+    "tone_without_largest_publisher": 1.4776444522420722,
     "topics": [
       {
         "label": "Economy & trade",
-        "urls": 15
-      },
-      {
-        "label": "Education",
-        "urls": 8
+        "urls": 17
       },
       {
         "label": "Government",
-        "urls": 7
+        "urls": 9
+      },
+      {
+        "label": "Education",
+        "urls": 9
       },
       {
         "label": "Borders",
-        "urls": 6
+        "urls": 8
       },
       {
         "label": "Conflict & violence",
@@ -142,6 +146,20 @@
       }
     ],
     "headlines": [
+      {
+        "day": "2026-11-29",
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Thủ tướng Campuchia Hun Manet",
+        "url": "https://www.sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-thu-tuong-campuchia-hun-manet-post884205.html",
+        "host": "sggp.org.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-11-29",
+        "title": "Thủ tướng Hun Manet: Campuchia coi trọng gìn giữ, vun đắp quan hệ hữu nghị với Việt Nam",
+        "url": "https://thanhtra.com.vn/doi-ngoai-97D2D2A31/thu-tuong-hun-manet-campuchia-coi-trong-gin-giu-vun-dap-quan-he-huu-nghi-voi-viet-nam-492b67b91.html",
+        "host": "thanhtra.com.vn",
+        "language": "vie"
+      },
       {
         "day": "2026-11-28",
         "title": "泰柬边境紧张冲击业务 Mama快熟面关闭柬埔寨工厂",
@@ -211,20 +229,6 @@
         "url": "https://www.dailynews.co.th/news/6395541/",
         "host": "dailynews.co.th",
         "language": "tha"
-      },
-      {
-        "day": "2026-11-27",
-        "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks-Xinhua",
-        "url": "https://english.news.cn/asiapacific/20261127/40976b5fd4b147a3850ef1413fb7099f/c.html",
-        "host": "english.news.cn",
-        "language": "eng"
-      },
-      {
-        "day": "2026-11-27",
-        "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks-Xinhua",
-        "url": "https://english.news.cn/20261127/3368925270ca42af87d31ded99a09917/c.html",
-        "host": "english.news.cn",
-        "language": "eng"
       }
     ]
   },
@@ -4707,6 +4711,81 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-11-29",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 15754,
+      "rejected": 12,
+      "missing_titles": 58,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "tone": 8.524879620413005,
+        "urls": 2,
+        "groups": 2,
+        "content_review": {
+          "pending": 2
+        },
+        "publisher_types": {
+          "unreviewed": 2
+        },
+        "tone_without_each_language": {
+          "vie": null
+        },
+        "tone_without_each_publisher": {
+          "thanhtra.com.vn": 8.7281795511222,
+          "sggp.org.vn": 8.32157968970381
+        },
+        "positive_share": 100.0,
+        "languages": {
+          "vie": 2
+        },
+        "publishers": {
+          "thanhtra.com.vn": 1,
+          "sggp.org.vn": 1
+        },
+        "excluded": {},
+        "unverified_urls": 2,
+        "largest_publisher": "thanhtra.com.vn",
+        "largest_publisher_share": 50.0,
+        "tone_without_largest_publisher": 8.7281795511222,
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ],
+        "headlines": [
+          {
+            "day": "2026-11-29",
+            "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Thủ tướng Campuchia Hun Manet",
+            "url": "https://www.sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-thu-tuong-campuchia-hun-manet-post884205.html",
+            "host": "sggp.org.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-11-29",
+            "title": "Thủ tướng Hun Manet: Campuchia coi trọng gìn giữ, vun đắp quan hệ hữu nghị với Việt Nam",
+            "url": "https://thanhtra.com.vn/doi-ngoai-97D2D2A31/thu-tuong-hun-manet-campuchia-coi-trong-gin-giu-vun-dap-quan-he-huu-nghi-voi-viet-nam-492b67b91.html",
+            "host": "thanhtra.com.vn",
+            "language": "vie"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -4744,43 +4823,41 @@
   },
   "quality_watch": {
     "version": "press-quality-watch-v1",
-    "review_triggers": [
-      "composition_sign_reversal"
-    ],
+    "review_triggers": [],
     "largest_composition_changes": [
       {
         "dimension": "language",
         "name": "vie",
-        "tone_without": -0.1446812135370271,
-        "absolute_change": 1.9676876690163334,
-        "sign_reversal": true
-      },
-      {
-        "dimension": "publisher",
-        "name": "baomoi.com",
-        "tone_without": 0.875145675994492,
-        "absolute_change": 0.9478607794848144,
+        "tone_without": 0.02888810371502219,
+        "absolute_change": 2.295069572608718,
         "sign_reversal": false
       },
       {
         "dimension": "language",
         "name": "eng",
-        "tone_without": 2.7555934006630705,
-        "absolute_change": 0.9325869451837641,
+        "tone_without": 3.1993846483361423,
+        "absolute_change": 0.8754269720124022,
+        "sign_reversal": false
+      },
+      {
+        "dimension": "publisher",
+        "name": "baomoi.com",
+        "tone_without": 1.4776444522420722,
+        "absolute_change": 0.846313224081668,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "english.news.cn",
-        "tone_without": 2.7245669063387283,
-        "absolute_change": 0.9015604508594219,
+        "tone_without": 3.046806501565077,
+        "absolute_change": 0.722848825241337,
         "sign_reversal": false
       },
       {
-        "dimension": "publisher",
-        "name": "vtv.vn",
-        "tone_without": 1.5095994417763139,
-        "absolute_change": 0.3134070137029925,
+        "dimension": "language",
+        "name": "fra",
+        "tone_without": 2.6245463839692253,
+        "absolute_change": 0.3005887076454852,
         "sign_reversal": false
       }
     ],

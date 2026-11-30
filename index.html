@@ -238,6 +238,10 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
 .crm-form-status.is-success { color:var(--aqua); }
 .crm-form-status.is-error { color:var(--red); }
 @media (prefers-reduced-motion:reduce) { .fade-up,.bubble-in,.draw-in,.grow-bar,.crm-meter-fill,.fade-late { animation:none!important; opacity:1!important; transform:none!important; stroke-dashoffset:0!important; } }
+.crm-section-nav {display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:12px 0;}
+.crm-section-nav a {padding:9px 14px;border:1px solid currentColor;border-radius:24px;color:var(--blue);text-decoration:none;font-size:14px;}
+.crm-section-nav a:hover,.crm-section-nav a:focus-visible {background:var(--bg);outline:2px solid var(--blue);outline-offset:2px;}
+[id] {scroll-margin-top:24px;}
 </style>
 <script defer src="/website-analytics.js" data-measurement-id="G-K9KNE1QTBQ" data-hosts="cambodiamonitor.com,www.cambodiamonitor.com"></script>
 </head>
@@ -263,14 +267,18 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
       <h1 class="crm-title crm-serif">Cambodia Reputation Monitor</h1>
       <p class="crm-subtitle">Tracking coverage of Cambodia — experimental press tone, historical trends and economic context. Not a public-opinion poll.</p>
     </div>
-    <div class="crm-updated">Page generated<br><strong>Nov 30, 2026, 12:21</strong></div>
+    <div class="crm-updated">Page generated<br><strong>Nov 30, 2026, 12:22</strong></div>
   </div>
   <div class="crm-wrap">
 
+    <nav class="crm-section-nav" aria-label="Page sections">
+      <a href="#observed-media-tone">Current coverage</a><a href="#press-briefing">Briefing</a><a href="#historical-trend">History</a><a href="#economic-context">Economy</a><a href="#social-discussion">Discussion</a><a href="#media-reading-policy">Method</a>
+    </nav>
     <section class="crm-card" id="observed-media-tone" data-last-day="2026-11-29" style="padding:28px;margin-bottom:24px;border-top:4px solid var(--blue)">
     <div class="crm-hero-label"></div><h2 class="crm-h2 crm-serif">Observed media tone</h2>
     <div class="crm-hero-figure" data-current-tone style="color:var(--blue)">+2.3</div>
     <p>Document tone: −100 to +100. Zero means lexical balance. This is not a reputation score out of 100.</p>
+    
     <aside id="media-reading-policy" style="margin:20px 0;padding:18px;border-left:3px solid var(--blue);background:var(--bg)">
       <h3>Reading the signal</h3>
       <p>We retain weak and indirect associations with Cambodia. A country can appear as a destination,
@@ -334,7 +342,7 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
     <div class="crm-stale-notice" role="status"><strong>Partial data.</strong> Source coverage has not refreshed for Tourism (last update 2026-09-13, 78 days ago), NPCI International (last update 2026-09-13, 78 days ago), Geopolitics (last update 2026-09-24, 67 days ago), Cambodia (last update 2026-09-29, 62 days ago), Chinese-language coverage (last update 2026-10-02, 59 days ago), Investment (last update 2026-10-02, 59 days ago). These topics are excluded from the current indicators. Historical charts may still show these observations.</div>
 
     <div class="crm-section fade-up d2">
-      <div class="crm-section-head"><h2 class="crm-h2 crm-serif">Press briefing</h2></div>
+      <div class="crm-section-head"><h2 id="press-briefing" class="crm-h2 crm-serif">Press briefing</h2></div>
       <div class="crm-card crm-briefing">
         <div class="crm-briefing-kicker">Collected press summary · 2026-11-23–2026-11-29 UTC</div>
         <p>In the sampled files for 2026-11-23–2026-11-29 UTC, 45 selected URLs form 39 headline groups, across 7/7 complete daily samples. The most frequent tracked themes are Economy &amp; trade (17 URLs), Government (9 URLs), Education (9 URLs). Themes overlap.</p><p>This summary is generated from collected counts. It does not establish causes of reputation changes or represent all foreign reporting.</p>
@@ -352,7 +360,7 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
 
     <div class="crm-section fade-up d3">
       <div class="crm-section-head">
-        <h2 class="crm-h2 crm-serif">Tone trend</h2>
+        <h2 id="historical-trend" class="crm-h2 crm-serif">Tone trend</h2>
         <div class="crm-range-toggle" role="tablist" aria-label="Smoothing">
           <button type="button" class="crm-range-btn is-active" data-tlview="smoothed" role="tab" aria-selected="true">14-day trend</button>
           <button type="button" class="crm-range-btn" data-tlview="monthly" role="tab" aria-selected="false">Monthly trend</button>
@@ -471,7 +479,7 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
 
     <div class="crm-section fade-up d4">
       <div class="crm-section-head">
-        <h2 class="crm-h2 crm-serif">Reputation vs. outcomes</h2>
+        <h2 id="economic-context" class="crm-h2 crm-serif">Reputation vs. outcomes</h2>
         <div class="crm-range-toggle" role="tablist" aria-label="Time range">
           <button type="button" class="crm-range-btn is-active" data-range="12" role="tab" aria-selected="true">12 months</button>
           <button type="button" class="crm-range-btn" data-range="24" role="tab" aria-selected="false">24 months</button>
@@ -630,11 +638,11 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
     </div>
 
     <div class="crm-section fade-up d7">
-      <div class="crm-section-head"><h2 class="crm-h2 crm-serif">What people are saying</h2><span class="crm-section-note">r/cambodia + travel vlogs + X — spontaneous chatter, not press</span></div>
+      <div class="crm-section-head"><h2 id="social-discussion" class="crm-h2 crm-serif">What people are saying</h2><span class="crm-section-note">r/cambodia + travel vlogs + X — spontaneous chatter, not press</span></div>
       <div class="crm-two-col">
         <div class="crm-card">
           <div class="crm-subsection-label">r/cambodia, newest posts</div>
-          <div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxwdhf/ghost_house_phnom_penh/" target="_blank" rel="noopener">Ghost House Phnom Penh</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxnx8u/job_market_perspective_in_cambodia/" target="_blank" rel="noopener">Job market perspective in Cambodia</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxmxsu/sunrise_at_angkor_wat_on_15th_november_2026/" target="_blank" rel="noopener">Sunrise at Angkor Wat on 15th November 2026</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxmlwj/jade_shops_in_pp/" target="_blank" rel="noopener">Jade shops in PP</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxle1s/what_local_tea_to_buy_from_cambodia/" target="_blank" rel="noopener">What local tea to buy from Cambodia ?</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxkqhq/full_of_memories_at_angkor_wat_temple/" target="_blank" rel="noopener">Full of memories at Angkor wat temple</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div>
+          <p class="crm-section-note" style="padding:12px 28px" role="status">Reddit updates are delayed. Latest stored post: 2026-11-16 UTC. Posts below are historical; missing updates do not mean no discussion.</p><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxwdhf/ghost_house_phnom_penh/" target="_blank" rel="noopener">Ghost House Phnom Penh</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxnx8u/job_market_perspective_in_cambodia/" target="_blank" rel="noopener">Job market perspective in Cambodia</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxmxsu/sunrise_at_angkor_wat_on_15th_november_2026/" target="_blank" rel="noopener">Sunrise at Angkor Wat on 15th November 2026</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxmlwj/jade_shops_in_pp/" target="_blank" rel="noopener">Jade shops in PP</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxle1s/what_local_tea_to_buy_from_cambodia/" target="_blank" rel="noopener">What local tea to buy from Cambodia ?</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div><div class="crm-feed-row"><span class="crm-tone-dot" style="background:var(--text-muted)"></span><div><div class="crm-feed-title"><a href="https://www.reddit.com/r/cambodia/comments/1xxkqhq/full_of_memories_at_angkor_wat_temple/" target="_blank" rel="noopener">Full of memories at Angkor wat temple</a></div><div class="crm-feed-meta"><span class="crm-pill">r/cambodia</span><span>11/16/2026</span></div></div></div>
         </div>
         <div class="crm-card">
           <div class="crm-subsection-label">Most-viewed "Cambodia travel" videos in the latest collected sample</div>
@@ -661,7 +669,7 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
 
     <div class="crm-footer">
       <span>Sources: GDELT GKG (dated systematic sample) · GDELT DOC 2.0 (legacy) · Wikipedia Pageviews · Ministry of Tourism · World Bank Open Data · NBC · Reddit · YouTube (SerpApi)</span>
-      <span>Page generated Nov 30, 2026, 12:21 from real collected data</span>
+      <span>Page generated Nov 30, 2026, 12:22 from real collected data</span>
       <span><a href="#" id="crm-contact-open" class="crm-contact-link">Contact</a></span>
     </div>
   </div>

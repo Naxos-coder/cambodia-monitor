@@ -1,94 +1,91 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-11-30T20:20:00.403300+00:00",
+  "generated_at": "2026-12-01T20:20:55.658296+00:00",
   "status": "current",
-  "latest_complete_day": "2026-11-29",
+  "latest_complete_day": "2026-11-30",
   "age_days": 1,
-  "window_start": "2026-11-23",
-  "window_end": "2026-11-29",
+  "window_start": "2026-11-24",
+  "window_end": "2026-11-30",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
-    "tone": 2.32395767632374,
-    "urls": 45,
-    "groups": 39,
+    "tone": 1.9595601855250866,
+    "urls": 47,
+    "groups": 41,
     "content_review": {
-      "pending": 45
+      "pending": 47
     },
     "publisher_types": {
-      "broadcaster_news_portal": 2,
-      "news_agency_portal": 4,
-      "unreviewed": 37,
-      "newspaper": 2
+      "unreviewed": 38,
+      "newspaper": 3,
+      "news_agency_portal": 5,
+      "broadcaster_news_portal": 1
     },
     "tone_without_each_language": {
-      "vie": 0.02888810371502219,
-      "eng": 3.1993846483361423,
-      "tha": 2.452530783624654,
-      "fra": 2.6245463839692253,
-      "deu": 2.317638074013771,
-      "ita": 2.423027867716379,
-      "spa": 2.413852448904556,
-      "zho": 2.5915446080290283
+      "eng": 2.1613882229180525,
+      "vie": 0.4864898747236543,
+      "tha": 2.117138348000392,
+      "fra": 2.3772543605531355,
+      "deu": 1.9444466260606497,
+      "ita": 2.034862803472018,
+      "spa": 2.0358502822068956,
+      "zho": 2.19473765966607
     },
     "tone_without_each_publisher": {
-      "vov.vn": 2.2061369279019423,
-      "english.news.cn": 3.046806501565077,
-      "vietstock.vn": 2.263070216242252,
-      "vtv.vn": 2.031981142477259,
-      "cambodiantimes.com": 2.32395767632374,
-      "japanherald.com": 2.32395767632374,
-      "southeastasiapost.com": 2.32395767632374,
-      "baomoi.com": 1.4776444522420722,
-      "serbian.cri.cn": 2.294370355646234,
-      "vietnamnet.vn": 2.257779992084382,
-      "dailynews.co.th": 2.452530783624654,
-      "leral.net": 2.3226437404281524,
-      "parisstaronline.com": 2.29118448900024,
-      "eng.chinamil.com.cn": 2.35290309296862,
-      "bignewsnetwork.com": 2.32395767632374,
-      "laosnews.net": 2.32395767632374,
-      "nypost.com": 2.324478997662844,
-      "unternehmen-heute.de": 2.317638074013771,
-      "freemalaysiatoday.com": 2.346975631955448,
-      "ilfattoquotidiano.it": 2.3489237841331074,
-      "zazoom.it": 2.3954546496072053,
-      "agroinformacion.com": 2.413852448904556,
-      "en.people.cn": 2.2925618565515475,
-      "soha.vn": 2.3933253120296074,
-      "orientaldaily.com.my": 2.4242748582821343,
-      "malaysiasun.com": 2.3728173593947286,
-      "franceinfo.fr": 2.5605530537708563,
-      "ici.fr": 2.3734444841205664,
-      "baotintuc.vn": 2.4585743911438165,
-      "tienphong.vn": 2.3636975063861505,
-      "chinapress.com.my": 2.4841856647099685,
-      "thanhtra.com.vn": 2.166125518076896,
-      "sggp.org.vn": 2.1554255217237808
+      "cambodiantimes.com": 1.9595601855250866,
+      "japanherald.com": 1.9595601855250866,
+      "southeastasiapost.com": 1.9595601855250866,
+      "baomoi.com": 1.1096536001703652,
+      "serbian.cri.cn": 1.9223422936114896,
+      "vietnamnet.vn": 1.88758144822773,
+      "dailynews.co.th": 2.117138348000392,
+      "leral.net": 1.9492020091543116,
+      "parisstaronline.com": 1.9193157202977953,
+      "eng.chinamil.com.cn": 1.9683341710190159,
+      "bignewsnetwork.com": 1.9595601855250866,
+      "laosnews.net": 1.9595601855250866,
+      "nypost.com": 1.950945503527269,
+      "unternehmen-heute.de": 1.9444466260606497,
+      "freemalaysiatoday.com": 1.9723173061052428,
+      "ilfattoquotidiano.it": 1.9741680506740191,
+      "zazoom.it": 2.018372372874412,
+      "agroinformacion.com": 2.0358502822068956,
+      "en.people.cn": 1.9206242194715373,
+      "english.news.cn": 2.344811910839357,
+      "soha.vn": 2.0163495021756943,
+      "orientaldaily.com.my": 2.045751571115595,
+      "malaysiasun.com": 1.9968669471725595,
+      "franceinfo.fr": 2.1752158568298805,
+      "ici.fr": 1.997462715662105,
+      "vov.vn": 1.8619011454704761,
+      "baotintuc.vn": 2.0876102313295495,
+      "tienphong.vn": 2.229113706292246,
+      "vtv.vn": 1.8315101397206235,
+      "chinapress.com.my": 2.102666837222037,
+      "thanhtra.com.vn": 1.8005096979206185,
+      "sggp.org.vn": 1.7903447013851588,
+      "insideretail.asia": 1.9070263475236198,
+      "20minutes.fr": 2.1027272723549943
     },
-    "positive_share": 74.35897435897436,
+    "positive_share": 65.85365853658537,
     "languages": {
-      "vie": 17,
-      "eng": 17,
-      "tha": 2,
-      "fra": 3,
+      "eng": 19,
+      "vie": 15,
+      "tha": 3,
+      "fra": 4,
       "deu": 1,
       "ita": 2,
       "spa": 1,
       "zho": 2
     },
     "publishers": {
-      "vov.vn": 2,
-      "english.news.cn": 4,
-      "vietstock.vn": 1,
-      "vtv.vn": 2,
       "cambodiantimes.com": 1,
       "japanherald.com": 1,
       "southeastasiapost.com": 1,
       "baomoi.com": 6,
       "serbian.cri.cn": 1,
       "vietnamnet.vn": 1,
-      "dailynews.co.th": 2,
+      "dailynews.co.th": 3,
       "leral.net": 1,
       "parisstaronline.com": 1,
       "eng.chinamil.com.cn": 2,
@@ -101,28 +98,33 @@
       "zazoom.it": 1,
       "agroinformacion.com": 1,
       "en.people.cn": 1,
+      "english.news.cn": 5,
       "soha.vn": 1,
       "orientaldaily.com.my": 1,
       "malaysiasun.com": 1,
       "franceinfo.fr": 1,
       "ici.fr": 1,
+      "vov.vn": 1,
       "baotintuc.vn": 1,
-      "tienphong.vn": 1,
+      "tienphong.vn": 2,
+      "vtv.vn": 1,
       "chinapress.com.my": 1,
       "thanhtra.com.vn": 1,
-      "sggp.org.vn": 1
+      "sggp.org.vn": 1,
+      "insideretail.asia": 1,
+      "20minutes.fr": 1
     },
     "excluded": {
-      "known_domestic": 5
+      "known_domestic": 4
     },
     "unverified_urls": 36,
     "largest_publisher": "baomoi.com",
-    "largest_publisher_share": 13.333333333333334,
-    "tone_without_largest_publisher": 1.4776444522420722,
+    "largest_publisher_share": 12.76595744680851,
+    "tone_without_largest_publisher": 1.1096536001703652,
     "topics": [
       {
         "label": "Economy & trade",
-        "urls": 17
+        "urls": 18
       },
       {
         "label": "Government",
@@ -134,7 +136,7 @@
       },
       {
         "label": "Borders",
-        "urls": 8
+        "urls": 7
       },
       {
         "label": "Conflict & violence",
@@ -142,10 +144,52 @@
       },
       {
         "label": "Tourism",
-        "urls": 2
+        "urls": 3
       }
     ],
     "headlines": [
+      {
+        "day": "2026-11-30",
+        "title": "กัมพูชาชูข้อดีอยู่ในรายชื่อ \"ประเทศด้อยพัฒนา\" ตั้งเป้าพ้นสถานะในปี 2572",
+        "url": "https://www.dailynews.co.th/news/6401531/",
+        "host": "dailynews.co.th",
+        "language": "tha"
+      },
+      {
+        "day": "2026-11-30",
+        "title": "« Des conditions inhumaines »… La famille de Nicolas Manuby se bat pour le sortir de l'enfer de la prison au Cambodge",
+        "url": "https://www.20minutes.fr/societe/4266976-20261130-conditions-inhumaines-famille-nicolas-manuby-bat-sortir-enfer-prison-cambodge",
+        "host": "20minutes.fr",
+        "language": "fra"
+      },
+      {
+        "day": "2026-11-30",
+        "title": "Quy tập thêm sáu hài cốt liệt sĩ tại Campuchia",
+        "url": "https://tienphong.vn/quy-tap-them-sau-hai-cot-liet-si-tai-campuchia-post1898802.tpo",
+        "host": "tienphong.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-11-30",
+        "title": "Marrybrown enters Cambodia with first outlet in Phnom Penh",
+        "url": "https://insideretail.asia/2026/11/30/marrybrown-enters-cambodia-with-first-outlet-in-phnom-penh/",
+        "host": "insideretail.asia",
+        "language": "eng"
+      },
+      {
+        "day": "2026-11-30",
+        "title": "Cambodian parliament passes 10.47 bln USD draft budget for 2027, up 3.9 pct-Xinhua",
+        "url": "https://english.news.cn/20261130/ec769ccbcb8b45f98638750f8d5b073c/c.html",
+        "host": "english.news.cn",
+        "language": "eng"
+      },
+      {
+        "day": "2026-11-30",
+        "title": "Cambodia's int'l tourist arrivals plunge 42.6 pct to 2.72 mln in Jan.-Oct. 2026-Xinhua",
+        "url": "https://english.news.cn/20261130/c6e32368379947e78af4d1d7d2fbdb29/c.html",
+        "host": "english.news.cn",
+        "language": "eng"
+      },
       {
         "day": "2026-11-29",
         "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Thủ tướng Campuchia Hun Manet",
@@ -187,48 +231,6 @@
         "url": "https://baotintuc.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-post1406523.html",
         "host": "baotintuc.vn",
         "language": "vie"
-      },
-      {
-        "day": "2026-11-28",
-        "title": "Thủ tướng đề xuất 'cơ sở sản xuất chung' với Lào, Campuchia và Myanmar",
-        "url": "https://baomoi.com/thu-tuong-de-xuat-co-so-san-xuat-chung-voi-lao-campuchia-va-myanmar-c56625773.epi",
-        "host": "baomoi.com",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-28",
-        "title": "Hình ảnh Thủ tướng Lê Minh Hưng đón lãnh đạo Lào, Campuchia, Myanmar tại Hà Nội",
-        "url": "https://baomoi.com/hinh-anh-thu-tuong-le-minh-hung-don-lanh-dao-lao-campuchia-myanmar-tai-ha-noi-c56622792.epi",
-        "host": "baomoi.com",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-28",
-        "title": "Việt Nam - Campuchia hướng tới thương mại 20 tỷ USD",
-        "url": "http://vov.vn/chinh-tri/viet-nam-campuchia-huong-toi-thuong-mai-20-ty-usd-post1353988.vov",
-        "host": "vov.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-27",
-        "title": "Sarika Sor, une cheffe qui mélange les saveurs du Cambodge et du Nord",
-        "url": "https://www.ici.fr/emissions/ici-ca-marche-avec-ici-nord/ici-ca-marche-avec-ici-nord-3157796",
-        "host": "ici.fr",
-        "language": "fra"
-      },
-      {
-        "day": "2026-11-27",
-        "title": "Une pétition lancée pour dénoncer les \"conditions de détention moyenâgeuses\" d'un Français au Cambodge",
-        "url": "https://www.franceinfo.fr/monde/asie/une-petition-lancee-pour-denoncer-les-conditions-de-detention-moyenageuses-d-un-francais-au-cambodge_8303580.html",
-        "host": "franceinfo.fr",
-        "language": "fra"
-      },
-      {
-        "day": "2026-11-27",
-        "title": "'ไทย-กัมพูชา' ตั้งคณะทำงานร่วมทางเทคนิคสางข้อพิพาททางทะเล เตรียมสำรวจพื้นที่จริง",
-        "url": "https://www.dailynews.co.th/news/6395541/",
-        "host": "dailynews.co.th",
-        "language": "tha"
       }
     ]
   },
@@ -4786,6 +4788,127 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-11-30",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 25829,
+      "rejected": 6,
+      "missing_titles": 54,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "tone": -1.74555958794833,
+        "urls": 6,
+        "groups": 6,
+        "content_review": {
+          "pending": 6
+        },
+        "publisher_types": {
+          "news_agency_portal": 2,
+          "unreviewed": 3,
+          "newspaper": 1
+        },
+        "tone_without_each_language": {
+          "eng": -3.6799501867995,
+          "vie": -0.6401260509925423,
+          "fra": -1.3412468480037503,
+          "tha": -2.0946715055379963
+        },
+        "tone_without_each_publisher": {
+          "english.news.cn": -1.7447342137036852,
+          "insideretail.asia": -2.9068542466547482,
+          "tienphong.vn": -0.6401260509925423,
+          "20minutes.fr": -1.3412468480037503,
+          "dailynews.co.th": -2.0946715055379963
+        },
+        "positive_share": 16.666666666666668,
+        "languages": {
+          "eng": 3,
+          "vie": 1,
+          "fra": 1,
+          "tha": 1
+        },
+        "publishers": {
+          "english.news.cn": 2,
+          "insideretail.asia": 1,
+          "tienphong.vn": 1,
+          "20minutes.fr": 1,
+          "dailynews.co.th": 1
+        },
+        "excluded": {},
+        "unverified_urls": 2,
+        "largest_publisher": "english.news.cn",
+        "largest_publisher_share": 33.333333333333336,
+        "tone_without_largest_publisher": -1.7447342137036852,
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 3
+          },
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ],
+        "headlines": [
+          {
+            "day": "2026-11-30",
+            "title": "กัมพูชาชูข้อดีอยู่ในรายชื่อ \"ประเทศด้อยพัฒนา\" ตั้งเป้าพ้นสถานะในปี 2572",
+            "url": "https://www.dailynews.co.th/news/6401531/",
+            "host": "dailynews.co.th",
+            "language": "tha"
+          },
+          {
+            "day": "2026-11-30",
+            "title": "« Des conditions inhumaines »… La famille de Nicolas Manuby se bat pour le sortir de l'enfer de la prison au Cambodge",
+            "url": "https://www.20minutes.fr/societe/4266976-20261130-conditions-inhumaines-famille-nicolas-manuby-bat-sortir-enfer-prison-cambodge",
+            "host": "20minutes.fr",
+            "language": "fra"
+          },
+          {
+            "day": "2026-11-30",
+            "title": "Quy tập thêm sáu hài cốt liệt sĩ tại Campuchia",
+            "url": "https://tienphong.vn/quy-tap-them-sau-hai-cot-liet-si-tai-campuchia-post1898802.tpo",
+            "host": "tienphong.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-11-30",
+            "title": "Marrybrown enters Cambodia with first outlet in Phnom Penh",
+            "url": "https://insideretail.asia/2026/11/30/marrybrown-enters-cambodia-with-first-outlet-in-phnom-penh/",
+            "host": "insideretail.asia",
+            "language": "eng"
+          },
+          {
+            "day": "2026-11-30",
+            "title": "Cambodian parliament passes 10.47 bln USD draft budget for 2027, up 3.9 pct-Xinhua",
+            "url": "https://english.news.cn/20261130/ec769ccbcb8b45f98638750f8d5b073c/c.html",
+            "host": "english.news.cn",
+            "language": "eng"
+          },
+          {
+            "day": "2026-11-30",
+            "title": "Cambodia's int'l tourist arrivals plunge 42.6 pct to 2.72 mln in Jan.-Oct. 2026-Xinhua",
+            "url": "https://english.news.cn/20261130/c6e32368379947e78af4d1d7d2fbdb29/c.html",
+            "host": "english.news.cn",
+            "language": "eng"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -4828,36 +4951,36 @@
       {
         "dimension": "language",
         "name": "vie",
-        "tone_without": 0.02888810371502219,
-        "absolute_change": 2.295069572608718,
-        "sign_reversal": false
-      },
-      {
-        "dimension": "language",
-        "name": "eng",
-        "tone_without": 3.1993846483361423,
-        "absolute_change": 0.8754269720124022,
+        "tone_without": 0.4864898747236543,
+        "absolute_change": 1.4730703108014322,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "baomoi.com",
-        "tone_without": 1.4776444522420722,
-        "absolute_change": 0.846313224081668,
-        "sign_reversal": false
-      },
-      {
-        "dimension": "publisher",
-        "name": "english.news.cn",
-        "tone_without": 3.046806501565077,
-        "absolute_change": 0.722848825241337,
+        "tone_without": 1.1096536001703652,
+        "absolute_change": 0.8499065853547214,
         "sign_reversal": false
       },
       {
         "dimension": "language",
         "name": "fra",
-        "tone_without": 2.6245463839692253,
-        "absolute_change": 0.3005887076454852,
+        "tone_without": 2.3772543605531355,
+        "absolute_change": 0.41769417502804895,
+        "sign_reversal": false
+      },
+      {
+        "dimension": "publisher",
+        "name": "english.news.cn",
+        "tone_without": 2.344811910839357,
+        "absolute_change": 0.3852517253142702,
+        "sign_reversal": false
+      },
+      {
+        "dimension": "publisher",
+        "name": "tienphong.vn",
+        "tone_without": 2.229113706292246,
+        "absolute_change": 0.2695535207671593,
         "sign_reversal": false
       }
     ],

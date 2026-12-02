@@ -1,93 +1,79 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-01T20:20:55.658296+00:00",
+  "generated_at": "2026-12-02T20:20:54.458415+00:00",
   "status": "current",
-  "latest_complete_day": "2026-11-30",
+  "latest_complete_day": "2026-12-01",
   "age_days": 1,
-  "window_start": "2026-11-24",
-  "window_end": "2026-11-30",
+  "window_start": "2026-11-25",
+  "window_end": "2026-12-01",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
-    "tone": 1.9595601855250866,
-    "urls": 47,
-    "groups": 41,
+    "tone": 0.7981790168729596,
+    "urls": 39,
+    "groups": 35,
     "content_review": {
-      "pending": 47
+      "pending": 39
     },
     "publisher_types": {
-      "unreviewed": 38,
-      "newspaper": 3,
+      "unreviewed": 31,
       "news_agency_portal": 5,
+      "newspaper": 2,
       "broadcaster_news_portal": 1
     },
     "tone_without_each_language": {
-      "eng": 2.1613882229180525,
-      "vie": 0.4864898747236543,
-      "tha": 2.117138348000392,
-      "fra": 2.3772543605531355,
-      "deu": 1.9444466260606497,
-      "ita": 2.034862803472018,
-      "spa": 2.0358502822068956,
-      "zho": 2.19473765966607
+      "eng": 0.6848248789585998,
+      "deu": 0.7462400890132654,
+      "ita": 0.8167862824070831,
+      "spa": 0.8537738021264958,
+      "vie": 0.011151707192316439,
+      "zho": 1.0057292942727807,
+      "tha": 0.8498653093345432,
+      "fra": 1.1918130454188514
     },
     "tone_without_each_publisher": {
-      "cambodiantimes.com": 1.9595601855250866,
-      "japanherald.com": 1.9595601855250866,
-      "southeastasiapost.com": 1.9595601855250866,
-      "baomoi.com": 1.1096536001703652,
-      "serbian.cri.cn": 1.9223422936114896,
-      "vietnamnet.vn": 1.88758144822773,
-      "dailynews.co.th": 2.117138348000392,
-      "leral.net": 1.9492020091543116,
-      "parisstaronline.com": 1.9193157202977953,
-      "eng.chinamil.com.cn": 1.9683341710190159,
-      "bignewsnetwork.com": 1.9595601855250866,
-      "laosnews.net": 1.9595601855250866,
-      "nypost.com": 1.950945503527269,
-      "unternehmen-heute.de": 1.9444466260606497,
-      "freemalaysiatoday.com": 1.9723173061052428,
-      "ilfattoquotidiano.it": 1.9741680506740191,
-      "zazoom.it": 2.018372372874412,
-      "agroinformacion.com": 2.0358502822068956,
-      "en.people.cn": 1.9206242194715373,
-      "english.news.cn": 2.344811910839357,
-      "soha.vn": 2.0163495021756943,
-      "orientaldaily.com.my": 2.045751571115595,
-      "malaysiasun.com": 1.9968669471725595,
-      "franceinfo.fr": 2.1752158568298805,
-      "ici.fr": 1.997462715662105,
-      "vov.vn": 1.8619011454704761,
-      "baotintuc.vn": 2.0876102313295495,
-      "tienphong.vn": 2.229113706292246,
-      "vtv.vn": 1.8315101397206235,
-      "chinapress.com.my": 2.102666837222037,
-      "thanhtra.com.vn": 1.8005096979206185,
-      "sggp.org.vn": 1.7903447013851588,
-      "insideretail.asia": 1.9070263475236198,
-      "20minutes.fr": 2.1027272723549943
+      "eng.chinamil.com.cn": 0.7381615349626259,
+      "bignewsnetwork.com": 0.7981790168729596,
+      "laosnews.net": 0.7981790168729596,
+      "nypost.com": 0.7538858272092881,
+      "unternehmen-heute.de": 0.7462400890132654,
+      "freemalaysiatoday.com": 0.7790291243598455,
+      "ilfattoquotidiano.it": 0.7812064709113472,
+      "zazoom.it": 0.8332115558529859,
+      "agroinformacion.com": 0.8537738021264958,
+      "baomoi.com": 0.5908044237520068,
+      "en.people.cn": 0.7182137283201919,
+      "english.news.cn": 1.108139957583266,
+      "soha.vn": 0.8308317079721413,
+      "orientaldaily.com.my": 0.8654223773132007,
+      "malaysiasun.com": 0.807911055027277,
+      "dailynews.co.th": 0.8498653093345432,
+      "franceinfo.fr": 1.0177333016829486,
+      "ici.fr": 0.8086119591326247,
+      "vov.vn": 0.649127758907179,
+      "baotintuc.vn": 0.9481804991010448,
+      "tienphong.vn": 1.081142536344555,
+      "vtv.vn": 0.6481775346448743,
+      "chinapress.com.my": 0.9323815139090155,
+      "thanhtra.com.vn": 0.5769025264955816,
+      "sggp.org.vn": 0.5649437070420996,
+      "insideretail.asia": 0.7022162319108772,
+      "20minutes.fr": 0.9324526140654358,
+      "kevesko.vn": 0.9054490717516599,
+      "sudouest.fr": 0.79281980687326
     },
-    "positive_share": 65.85365853658537,
+    "positive_share": 60.0,
     "languages": {
-      "eng": 19,
-      "vie": 15,
-      "tha": 3,
-      "fra": 4,
+      "eng": 14,
       "deu": 1,
       "ita": 2,
       "spa": 1,
-      "zho": 2
+      "vie": 13,
+      "zho": 2,
+      "tha": 2,
+      "fra": 4
     },
     "publishers": {
-      "cambodiantimes.com": 1,
-      "japanherald.com": 1,
-      "southeastasiapost.com": 1,
-      "baomoi.com": 6,
-      "serbian.cri.cn": 1,
-      "vietnamnet.vn": 1,
-      "dailynews.co.th": 3,
-      "leral.net": 1,
-      "parisstaronline.com": 1,
       "eng.chinamil.com.cn": 2,
       "bignewsnetwork.com": 1,
       "laosnews.net": 1,
@@ -97,11 +83,13 @@
       "ilfattoquotidiano.it": 1,
       "zazoom.it": 1,
       "agroinformacion.com": 1,
+      "baomoi.com": 4,
       "en.people.cn": 1,
       "english.news.cn": 5,
       "soha.vn": 1,
       "orientaldaily.com.my": 1,
       "malaysiasun.com": 1,
+      "dailynews.co.th": 2,
       "franceinfo.fr": 1,
       "ici.fr": 1,
       "vov.vn": 1,
@@ -112,27 +100,25 @@
       "thanhtra.com.vn": 1,
       "sggp.org.vn": 1,
       "insideretail.asia": 1,
-      "20minutes.fr": 1
+      "20minutes.fr": 1,
+      "kevesko.vn": 1,
+      "sudouest.fr": 1
     },
     "excluded": {
       "known_domestic": 4
     },
-    "unverified_urls": 36,
-    "largest_publisher": "baomoi.com",
-    "largest_publisher_share": 12.76595744680851,
-    "tone_without_largest_publisher": 1.1096536001703652,
+    "unverified_urls": 29,
+    "largest_publisher": "english.news.cn",
+    "largest_publisher_share": 12.820512820512821,
+    "tone_without_largest_publisher": 1.108139957583266,
     "topics": [
       {
         "label": "Economy & trade",
-        "urls": 18
+        "urls": 13
       },
       {
         "label": "Government",
-        "urls": 9
-      },
-      {
-        "label": "Education",
-        "urls": 9
+        "urls": 10
       },
       {
         "label": "Borders",
@@ -140,14 +126,39 @@
       },
       {
         "label": "Conflict & violence",
+        "urls": 5
+      },
+      {
+        "label": "Education",
         "urls": 4
       },
       {
         "label": "Tourism",
-        "urls": 3
+        "urls": 2
       }
     ],
     "headlines": [
+      {
+        "day": "2026-12-01",
+        "title": "Ces infirmières étudiantes veulent mettre le cap sur le Cambodge pour leur projet solidaire",
+        "url": "https://www.sudouest.fr/etudiant/ces-infirmieres-etudiantes-veulent-mettre-le-cap-sur-le-cambodge-pour-leur-projet-solidaire-31728015.php",
+        "host": "sudouest.fr",
+        "language": "fra"
+      },
+      {
+        "day": "2026-12-01",
+        "title": "Nhóm người Trung Quốc tuyển 283 người Việt sang Campuchia lừa đảo mạo danh VinFast",
+        "url": "https://kevesko.vn/20261201/nhom-nguoi-trung-quoc-tuyen-283-nguoi-viet-sang-campuchia-lua-dao-mao-danh-vinfast-45229603.html",
+        "host": "kevesko.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-12-01",
+        "title": "Campuchia cam kết chấm dứt HIV/AIDS vào năm 2030",
+        "url": "https://baomoi.com/campuchia-cam-ket-cham-dut-hiv-aids-vao-nam-2030-c56646728.epi",
+        "host": "baomoi.com",
+        "language": "vie"
+      },
       {
         "day": "2026-11-30",
         "title": "กัมพูชาชูข้อดีอยู่ในรายชื่อ \"ประเทศด้อยพัฒนา\" ตั้งเป้าพ้นสถานะในปี 2572",
@@ -210,27 +221,6 @@
         "url": "https://www.chinapress.com.my/20261128/%E6%B3%B0%E6%9F%AC%E4%BA%A4%E6%81%B6%E6%8C%81%E7%BB%AD-mama%E5%BF%AB%E7%86%9F%E9%9D%A2%E9%80%80%E5%87%BA%E6%9F%AC%E5%9F%94%E5%AF%A8/",
         "host": "chinapress.com.my",
         "language": "zho"
-      },
-      {
-        "day": "2026-11-28",
-        "title": "Thủ tướng Lê Minh Hưng tiếp Thủ tướng Campuchia Hun Manet",
-        "url": "https://vtv.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-100261128124014795.htm",
-        "host": "vtv.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-28",
-        "title": "Hình ảnh Thủ tướng Lê Minh Hưng đón lãnh đạo Lào, Campuchia, Myanmar tại Hà Nội",
-        "url": "https://tienphong.vn/hinh-anh-thu-tuong-le-minh-hung-don-lanh-dao-lao-campuchia-myanmar-tai-ha-noi-post1898316.tpo",
-        "host": "tienphong.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-28",
-        "title": "Thủ tướng Lê Minh Hưng tiếp Thủ tướng Campuchia Hun Manet",
-        "url": "https://baotintuc.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-post1406523.html",
-        "host": "baotintuc.vn",
-        "language": "vie"
       }
     ]
   },
@@ -4909,6 +4899,86 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-12-01",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 30517,
+      "rejected": 4,
+      "missing_titles": 50,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "tone": -0.4590700669132046,
+        "urls": 3,
+        "groups": 3,
+        "content_review": {
+          "pending": 3
+        },
+        "publisher_types": {
+          "unreviewed": 3
+        },
+        "tone_without_each_language": {
+          "vie": 0.980392156862745,
+          "fra": -1.1788011788011794
+        },
+        "tone_without_each_publisher": {
+          "baomoi.com": -0.9343053460700524,
+          "kevesko.vn": 0.735896324131618,
+          "sudouest.fr": -1.1788011788011794
+        },
+        "positive_share": 66.66666666666667,
+        "languages": {
+          "vie": 2,
+          "fra": 1
+        },
+        "publishers": {
+          "baomoi.com": 1,
+          "kevesko.vn": 1,
+          "sudouest.fr": 1
+        },
+        "excluded": {
+          "known_domestic": 1
+        },
+        "unverified_urls": 3,
+        "largest_publisher": "baomoi.com",
+        "largest_publisher_share": 33.333333333333336,
+        "tone_without_largest_publisher": -0.9343053460700524,
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ],
+        "headlines": [
+          {
+            "day": "2026-12-01",
+            "title": "Ces infirmières étudiantes veulent mettre le cap sur le Cambodge pour leur projet solidaire",
+            "url": "https://www.sudouest.fr/etudiant/ces-infirmieres-etudiantes-veulent-mettre-le-cap-sur-le-cambodge-pour-leur-projet-solidaire-31728015.php",
+            "host": "sudouest.fr",
+            "language": "fra"
+          },
+          {
+            "day": "2026-12-01",
+            "title": "Nhóm người Trung Quốc tuyển 283 người Việt sang Campuchia lừa đảo mạo danh VinFast",
+            "url": "https://kevesko.vn/20261201/nhom-nguoi-trung-quoc-tuyen-283-nguoi-viet-sang-campuchia-lua-dao-mao-danh-vinfast-45229603.html",
+            "host": "kevesko.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-12-01",
+            "title": "Campuchia cam kết chấm dứt HIV/AIDS vào năm 2030",
+            "url": "https://baomoi.com/campuchia-cam-ket-cham-dut-hiv-aids-vao-nam-2030-c56646728.epi",
+            "host": "baomoi.com",
+            "language": "vie"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -4951,36 +5021,36 @@
       {
         "dimension": "language",
         "name": "vie",
-        "tone_without": 0.4864898747236543,
-        "absolute_change": 1.4730703108014322,
-        "sign_reversal": false
-      },
-      {
-        "dimension": "publisher",
-        "name": "baomoi.com",
-        "tone_without": 1.1096536001703652,
-        "absolute_change": 0.8499065853547214,
+        "tone_without": 0.011151707192316439,
+        "absolute_change": 0.7870273096806432,
         "sign_reversal": false
       },
       {
         "dimension": "language",
         "name": "fra",
-        "tone_without": 2.3772543605531355,
-        "absolute_change": 0.41769417502804895,
+        "tone_without": 1.1918130454188514,
+        "absolute_change": 0.3936340285458918,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "english.news.cn",
-        "tone_without": 2.344811910839357,
-        "absolute_change": 0.3852517253142702,
+        "tone_without": 1.108139957583266,
+        "absolute_change": 0.30996094071030644,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "tienphong.vn",
-        "tone_without": 2.229113706292246,
-        "absolute_change": 0.2695535207671593,
+        "tone_without": 1.081142536344555,
+        "absolute_change": 0.2829635194715955,
+        "sign_reversal": false
+      },
+      {
+        "dimension": "publisher",
+        "name": "sggp.org.vn",
+        "tone_without": 0.5649437070420996,
+        "absolute_change": 0.23323530983085994,
         "sign_reversal": false
       }
     ],

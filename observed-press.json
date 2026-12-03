@@ -1,17 +1,17 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-02T20:20:54.458415+00:00",
+  "generated_at": "2026-12-03T20:20:56.838613+00:00",
   "status": "current",
-  "latest_complete_day": "2026-12-01",
+  "latest_complete_day": "2026-12-02",
   "age_days": 1,
-  "window_start": "2026-11-25",
-  "window_end": "2026-12-01",
+  "window_start": "2026-11-26",
+  "window_end": "2026-12-02",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
-    "tone": 0.7981790168729596,
+    "tone": -0.15414537200519243,
     "urls": 39,
-    "groups": 35,
+    "groups": 36,
     "content_review": {
       "pending": 39
     },
@@ -22,68 +22,61 @@
       "broadcaster_news_portal": 1
     },
     "tone_without_each_language": {
-      "eng": 0.6848248789585998,
-      "deu": 0.7462400890132654,
-      "ita": 0.8167862824070831,
-      "spa": 0.8537738021264958,
-      "vie": 0.011151707192316439,
-      "zho": 1.0057292942727807,
-      "tha": 0.8498653093345432,
-      "fra": 1.1918130454188514
+      "spa": -0.12734827744113306,
+      "vie": -1.38378229626501,
+      "eng": -0.10176279362614025,
+      "zho": -0.008718596227610226,
+      "tha": -0.15999834631472318,
+      "fra": 0.27731151893146133,
+      "ron": -0.26150962845115794,
+      "ind": -0.027085897094911358,
+      "swe": -0.022495103722347635
     },
     "tone_without_each_publisher": {
-      "eng.chinamil.com.cn": 0.7381615349626259,
-      "bignewsnetwork.com": 0.7981790168729596,
-      "laosnews.net": 0.7981790168729596,
-      "nypost.com": 0.7538858272092881,
-      "unternehmen-heute.de": 0.7462400890132654,
-      "freemalaysiatoday.com": 0.7790291243598455,
-      "ilfattoquotidiano.it": 0.7812064709113472,
-      "zazoom.it": 0.8332115558529859,
-      "agroinformacion.com": 0.8537738021264958,
-      "baomoi.com": 0.5908044237520068,
-      "en.people.cn": 0.7182137283201919,
-      "english.news.cn": 1.108139957583266,
-      "soha.vn": 0.8308317079721413,
-      "orientaldaily.com.my": 0.8654223773132007,
-      "malaysiasun.com": 0.807911055027277,
-      "dailynews.co.th": 0.8498653093345432,
-      "franceinfo.fr": 1.0177333016829486,
-      "ici.fr": 0.8086119591326247,
-      "vov.vn": 0.649127758907179,
-      "baotintuc.vn": 0.9481804991010448,
-      "tienphong.vn": 1.081142536344555,
-      "vtv.vn": 0.6481775346448743,
-      "chinapress.com.my": 0.9323815139090155,
-      "thanhtra.com.vn": 0.5769025264955816,
-      "sggp.org.vn": 0.5649437070420996,
-      "insideretail.asia": 0.7022162319108772,
-      "20minutes.fr": 0.9324526140654358,
-      "kevesko.vn": 0.9054490717516599,
-      "sudouest.fr": 0.79281980687326
+      "agroinformacion.com": -0.12734827744113306,
+      "baomoi.com": -0.2647213434749043,
+      "en.people.cn": -0.2590352062815425,
+      "english.news.cn": 0.02708874069814783,
+      "soha.vn": -0.14963488319107734,
+      "orientaldaily.com.my": -0.11603251868833393,
+      "malaysiasun.com": -0.171900660337517,
+      "dailynews.co.th": -0.15999834631472318,
+      "franceinfo.fr": 0.031926664985135494,
+      "ici.fr": -0.17121978206375066,
+      "vov.vn": -0.32614729085418365,
+      "baotintuc.vn": -0.008310597616776164,
+      "tienphong.vn": 0.09352420722783879,
+      "vtv.vn": -0.2999801463936087,
+      "chinapress.com.my": -0.05098650028097108,
+      "thanhtra.com.vn": -0.3963089451968782,
+      "sggp.org.vn": -0.4079260840945465,
+      "insideretail.asia": -0.2745756313648768,
+      "20minutes.fr": -0.05091743155759135,
+      "kevesko.vn": -0.07714944409097364,
+      "sudouest.fr": -0.18656072997284778,
+      "click.ro": -0.26150962845115794,
+      "kienthuc.net.vn": -0.10521619215772164,
+      "lampung.viva.co.id": -0.027085897094911358,
+      "thethaovanhoa.vn": -0.2751676012928042,
+      "gp.se": -0.022495103722347635,
+      "lessentiel.lu": -0.011808049444443061,
+      "news4jax.com": -0.034863687519502785
     },
-    "positive_share": 60.0,
+    "positive_share": 44.44444444444444,
     "languages": {
-      "eng": 14,
-      "deu": 1,
-      "ita": 2,
       "spa": 1,
-      "vie": 13,
+      "vie": 17,
+      "eng": 9,
       "zho": 2,
       "tha": 2,
-      "fra": 4
+      "fra": 5,
+      "ron": 1,
+      "ind": 1,
+      "swe": 1
     },
     "publishers": {
-      "eng.chinamil.com.cn": 2,
-      "bignewsnetwork.com": 1,
-      "laosnews.net": 1,
-      "nypost.com": 1,
-      "unternehmen-heute.de": 1,
-      "freemalaysiatoday.com": 1,
-      "ilfattoquotidiano.it": 1,
-      "zazoom.it": 1,
       "agroinformacion.com": 1,
-      "baomoi.com": 4,
+      "baomoi.com": 6,
       "en.people.cn": 1,
       "english.news.cn": 5,
       "soha.vn": 1,
@@ -102,31 +95,38 @@
       "insideretail.asia": 1,
       "20minutes.fr": 1,
       "kevesko.vn": 1,
-      "sudouest.fr": 1
+      "sudouest.fr": 1,
+      "click.ro": 1,
+      "kienthuc.net.vn": 1,
+      "lampung.viva.co.id": 1,
+      "thethaovanhoa.vn": 1,
+      "gp.se": 1,
+      "lessentiel.lu": 1,
+      "news4jax.com": 1
     },
     "excluded": {
       "known_domestic": 4
     },
     "unverified_urls": 29,
-    "largest_publisher": "english.news.cn",
-    "largest_publisher_share": 12.820512820512821,
-    "tone_without_largest_publisher": 1.108139957583266,
+    "largest_publisher": "baomoi.com",
+    "largest_publisher_share": 15.384615384615385,
+    "tone_without_largest_publisher": -0.2647213434749043,
     "topics": [
       {
         "label": "Economy & trade",
-        "urls": 13
+        "urls": 11
       },
       {
         "label": "Government",
-        "urls": 10
+        "urls": 11
       },
       {
         "label": "Borders",
-        "urls": 7
+        "urls": 8
       },
       {
         "label": "Conflict & violence",
-        "urls": 5
+        "urls": 7
       },
       {
         "label": "Education",
@@ -138,6 +138,69 @@
       }
     ],
     "headlines": [
+      {
+        "day": "2026-12-02",
+        "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine",
+        "url": "https://www.news4jax.com/news/world/2026/12/02/cambodia-to-investigate-viral-plea-purportedly-from-man-forced-to-fight-in-ukraine/",
+        "host": "news4jax.com",
+        "language": "eng"
+      },
+      {
+        "day": "2026-12-02",
+        "title": "Le Cambodge veut secourir des ressortissants forcés de combattre en Ukraine",
+        "url": "https://www.lessentiel.lu/fr/story/guerre-russie-ukraine-le-cambodge-veut-sauver-ses-citoyens-pieges-en-ukraine-103677504",
+        "host": "lessentiel.lu",
+        "language": "fra"
+      },
+      {
+        "day": "2026-12-02",
+        "title": "Kambodjaner tvångsrekryterade till Ukrainakriget",
+        "url": "https://www.gp.se/nyheter/varlden/kambodjaner-tvangsrekryterade-till-ukrainakriget.375e4b4f-7116-515f-8843-ceb5af7a9c1d",
+        "host": "gp.se",
+        "language": "swe"
+      },
+      {
+        "day": "2026-12-02",
+        "title": "UNESCO ghi danh di sản văn hóa phi vật thể của Thái Lan, Campuchia và Hàn Quốc",
+        "url": "https://thethaovanhoa.vn/unesco-ghi-danh-di-san-van-hoa-phi-vat-the-cua-thai-lan-campuchia-va-han-quoc-20261202201947652.htm",
+        "host": "thethaovanhoa.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-12-02",
+        "title": "Ditreskrimsus Polda Lampung Tangkap Dua Joki dan Telemarketing Judi Online Jebolan Kamboja",
+        "url": "https://lampung.viva.co.id/berita/10868-ditreskrimsus-polda-lampung-tangkap-dua-joki-dan-telemarketing-judi-online-jebolan-kamboja",
+        "host": "lampung.viva.co.id",
+        "language": "ind"
+      },
+      {
+        "day": "2026-12-02",
+        "title": "Tây Ninh đón 200 liệt sĩ hy sinh ở Campuchia trở về với đất mẹ",
+        "url": "https://kienthuc.net.vn/tay-ninh-don-200-liet-si-hy-sinh-o-campuchia-tro-ve-voi-dat-me-post1650106.html",
+        "host": "kienthuc.net.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-12-02",
+        "title": "De ce a călătorit Angelina Jolie în Filipine și Cambodgia. Ce legătură are actrița cu cele două țări",
+        "url": "https://click.ro/vedete/vedete-internationale/de-ce-a-calatorit-angelina-jolie-in-filipine-si-2575858.html",
+        "host": "click.ro",
+        "language": "ron"
+      },
+      {
+        "day": "2026-12-02",
+        "title": "Thanh niên mở nhiều tài khoản ngân hàng, giúp tội phạm ở Campuchia lừa đảo",
+        "url": "https://baomoi.com/thanh-nien-mo-nhieu-tai-khoan-ngan-hang-giup-toi-pham-o-campuchia-lua-dao-c56652440.epi",
+        "host": "baomoi.com",
+        "language": "vie"
+      },
+      {
+        "day": "2026-12-02",
+        "title": "Tây Ninh đón 200 hài cốt liệt sĩ từ Campuchia trở về",
+        "url": "https://baomoi.com/tay-ninh-don-200-hai-cot-liet-si-tu-campuchia-tro-ve-c56656090.epi",
+        "host": "baomoi.com",
+        "language": "vie"
+      },
       {
         "day": "2026-12-01",
         "title": "Ces infirmières étudiantes veulent mettre le cap sur le Cambodge pour leur projet solidaire",
@@ -158,69 +221,6 @@
         "url": "https://baomoi.com/campuchia-cam-ket-cham-dut-hiv-aids-vao-nam-2030-c56646728.epi",
         "host": "baomoi.com",
         "language": "vie"
-      },
-      {
-        "day": "2026-11-30",
-        "title": "กัมพูชาชูข้อดีอยู่ในรายชื่อ \"ประเทศด้อยพัฒนา\" ตั้งเป้าพ้นสถานะในปี 2572",
-        "url": "https://www.dailynews.co.th/news/6401531/",
-        "host": "dailynews.co.th",
-        "language": "tha"
-      },
-      {
-        "day": "2026-11-30",
-        "title": "« Des conditions inhumaines »… La famille de Nicolas Manuby se bat pour le sortir de l'enfer de la prison au Cambodge",
-        "url": "https://www.20minutes.fr/societe/4266976-20261130-conditions-inhumaines-famille-nicolas-manuby-bat-sortir-enfer-prison-cambodge",
-        "host": "20minutes.fr",
-        "language": "fra"
-      },
-      {
-        "day": "2026-11-30",
-        "title": "Quy tập thêm sáu hài cốt liệt sĩ tại Campuchia",
-        "url": "https://tienphong.vn/quy-tap-them-sau-hai-cot-liet-si-tai-campuchia-post1898802.tpo",
-        "host": "tienphong.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-30",
-        "title": "Marrybrown enters Cambodia with first outlet in Phnom Penh",
-        "url": "https://insideretail.asia/2026/11/30/marrybrown-enters-cambodia-with-first-outlet-in-phnom-penh/",
-        "host": "insideretail.asia",
-        "language": "eng"
-      },
-      {
-        "day": "2026-11-30",
-        "title": "Cambodian parliament passes 10.47 bln USD draft budget for 2027, up 3.9 pct-Xinhua",
-        "url": "https://english.news.cn/20261130/ec769ccbcb8b45f98638750f8d5b073c/c.html",
-        "host": "english.news.cn",
-        "language": "eng"
-      },
-      {
-        "day": "2026-11-30",
-        "title": "Cambodia's int'l tourist arrivals plunge 42.6 pct to 2.72 mln in Jan.-Oct. 2026-Xinhua",
-        "url": "https://english.news.cn/20261130/c6e32368379947e78af4d1d7d2fbdb29/c.html",
-        "host": "english.news.cn",
-        "language": "eng"
-      },
-      {
-        "day": "2026-11-29",
-        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Thủ tướng Campuchia Hun Manet",
-        "url": "https://www.sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-thu-tuong-campuchia-hun-manet-post884205.html",
-        "host": "sggp.org.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-29",
-        "title": "Thủ tướng Hun Manet: Campuchia coi trọng gìn giữ, vun đắp quan hệ hữu nghị với Việt Nam",
-        "url": "https://thanhtra.com.vn/doi-ngoai-97D2D2A31/thu-tuong-hun-manet-campuchia-coi-trong-gin-giu-vun-dap-quan-he-huu-nghi-voi-viet-nam-492b67b91.html",
-        "host": "thanhtra.com.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-11-28",
-        "title": "泰柬边境紧张冲击业务 Mama快熟面关闭柬埔寨工厂",
-        "url": "https://www.chinapress.com.my/20261128/%E6%B3%B0%E6%9F%AC%E4%BA%A4%E6%81%B6%E6%8C%81%E7%BB%AD-mama%E5%BF%AB%E7%86%9F%E9%9D%A2%E9%80%80%E5%87%BA%E6%9F%AC%E5%9F%94%E5%AF%A8/",
-        "host": "chinapress.com.my",
-        "language": "zho"
       }
     ]
   },
@@ -4979,6 +4979,148 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-12-02",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 29873,
+      "rejected": 16,
+      "missing_titles": 33,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "tone": -2.153657103484628,
+        "urls": 9,
+        "groups": 9,
+        "content_review": {
+          "pending": 9
+        },
+        "publisher_types": {
+          "unreviewed": 9
+        },
+        "tone_without_each_language": {
+          "vie": -3.044896828560388,
+          "ron": -2.8733146918706565,
+          "ind": -1.8477108671870774,
+          "swe": -1.8276261461821113,
+          "fra": -1.7808702837162786,
+          "eng": -1.881738700294665
+        },
+        "tone_without_each_publisher": {
+          "baomoi.com": -1.8585025937724842,
+          "click.ro": -2.8733146918706565,
+          "kienthuc.net.vn": -2.1895309080868723,
+          "lampung.viva.co.id": -1.8477108671870774,
+          "thethaovanhoa.vn": -2.9330683230528587,
+          "gp.se": -1.8276261461821113,
+          "lessentiel.lu": -1.7808702837162786,
+          "news4jax.com": -1.881738700294665
+        },
+        "positive_share": 22.22222222222222,
+        "languages": {
+          "vie": 4,
+          "ron": 1,
+          "ind": 1,
+          "swe": 1,
+          "fra": 1,
+          "eng": 1
+        },
+        "publishers": {
+          "baomoi.com": 2,
+          "click.ro": 1,
+          "kienthuc.net.vn": 1,
+          "lampung.viva.co.id": 1,
+          "thethaovanhoa.vn": 1,
+          "gp.se": 1,
+          "lessentiel.lu": 1,
+          "news4jax.com": 1
+        },
+        "excluded": {},
+        "unverified_urls": 9,
+        "largest_publisher": "baomoi.com",
+        "largest_publisher_share": 22.22222222222222,
+        "tone_without_largest_publisher": -1.8585025937724842,
+        "topics": [
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          }
+        ],
+        "headlines": [
+          {
+            "day": "2026-12-02",
+            "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine",
+            "url": "https://www.news4jax.com/news/world/2026/12/02/cambodia-to-investigate-viral-plea-purportedly-from-man-forced-to-fight-in-ukraine/",
+            "host": "news4jax.com",
+            "language": "eng"
+          },
+          {
+            "day": "2026-12-02",
+            "title": "Le Cambodge veut secourir des ressortissants forcés de combattre en Ukraine",
+            "url": "https://www.lessentiel.lu/fr/story/guerre-russie-ukraine-le-cambodge-veut-sauver-ses-citoyens-pieges-en-ukraine-103677504",
+            "host": "lessentiel.lu",
+            "language": "fra"
+          },
+          {
+            "day": "2026-12-02",
+            "title": "Kambodjaner tvångsrekryterade till Ukrainakriget",
+            "url": "https://www.gp.se/nyheter/varlden/kambodjaner-tvangsrekryterade-till-ukrainakriget.375e4b4f-7116-515f-8843-ceb5af7a9c1d",
+            "host": "gp.se",
+            "language": "swe"
+          },
+          {
+            "day": "2026-12-02",
+            "title": "UNESCO ghi danh di sản văn hóa phi vật thể của Thái Lan, Campuchia và Hàn Quốc",
+            "url": "https://thethaovanhoa.vn/unesco-ghi-danh-di-san-van-hoa-phi-vat-the-cua-thai-lan-campuchia-va-han-quoc-20261202201947652.htm",
+            "host": "thethaovanhoa.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-12-02",
+            "title": "Ditreskrimsus Polda Lampung Tangkap Dua Joki dan Telemarketing Judi Online Jebolan Kamboja",
+            "url": "https://lampung.viva.co.id/berita/10868-ditreskrimsus-polda-lampung-tangkap-dua-joki-dan-telemarketing-judi-online-jebolan-kamboja",
+            "host": "lampung.viva.co.id",
+            "language": "ind"
+          },
+          {
+            "day": "2026-12-02",
+            "title": "Tây Ninh đón 200 liệt sĩ hy sinh ở Campuchia trở về với đất mẹ",
+            "url": "https://kienthuc.net.vn/tay-ninh-don-200-liet-si-hy-sinh-o-campuchia-tro-ve-voi-dat-me-post1650106.html",
+            "host": "kienthuc.net.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-12-02",
+            "title": "De ce a călătorit Angelina Jolie în Filipine și Cambodgia. Ce legătură are actrița cu cele două țări",
+            "url": "https://click.ro/vedete/vedete-internationale/de-ce-a-calatorit-angelina-jolie-in-filipine-si-2575858.html",
+            "host": "click.ro",
+            "language": "ron"
+          },
+          {
+            "day": "2026-12-02",
+            "title": "Thanh niên mở nhiều tài khoản ngân hàng, giúp tội phạm ở Campuchia lừa đảo",
+            "url": "https://baomoi.com/thanh-nien-mo-nhieu-tai-khoan-ngan-hang-giup-toi-pham-o-campuchia-lua-dao-c56652440.epi",
+            "host": "baomoi.com",
+            "language": "vie"
+          },
+          {
+            "day": "2026-12-02",
+            "title": "Tây Ninh đón 200 hài cốt liệt sĩ từ Campuchia trở về",
+            "url": "https://baomoi.com/tay-ninh-don-200-hai-cot-liet-si-tu-campuchia-tro-ve-c56656090.epi",
+            "host": "baomoi.com",
+            "language": "vie"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -5016,41 +5158,43 @@
   },
   "quality_watch": {
     "version": "press-quality-watch-v1",
-    "review_triggers": [],
+    "review_triggers": [
+      "composition_sign_reversal"
+    ],
     "largest_composition_changes": [
       {
         "dimension": "language",
         "name": "vie",
-        "tone_without": 0.011151707192316439,
-        "absolute_change": 0.7870273096806432,
+        "tone_without": -1.38378229626501,
+        "absolute_change": 1.2296369242598175,
         "sign_reversal": false
       },
       {
         "dimension": "language",
         "name": "fra",
-        "tone_without": 1.1918130454188514,
-        "absolute_change": 0.3936340285458918,
-        "sign_reversal": false
+        "tone_without": 0.27731151893146133,
+        "absolute_change": 0.43145689093665374,
+        "sign_reversal": true
       },
       {
         "dimension": "publisher",
-        "name": "english.news.cn",
-        "tone_without": 1.108139957583266,
-        "absolute_change": 0.30996094071030644,
+        "name": "sggp.org.vn",
+        "tone_without": -0.4079260840945465,
+        "absolute_change": 0.25378071208935404,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "tienphong.vn",
-        "tone_without": 1.081142536344555,
-        "absolute_change": 0.2829635194715955,
-        "sign_reversal": false
+        "tone_without": 0.09352420722783879,
+        "absolute_change": 0.24766957923303123,
+        "sign_reversal": true
       },
       {
         "dimension": "publisher",
-        "name": "sggp.org.vn",
-        "tone_without": 0.5649437070420996,
-        "absolute_change": 0.23323530983085994,
+        "name": "thanhtra.com.vn",
+        "tone_without": -0.3963089451968782,
+        "absolute_change": 0.24216357319168577,
         "sign_reversal": false
       }
     ],

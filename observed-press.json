@@ -1,83 +1,82 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-04T20:20:57.999111+00:00",
+  "generated_at": "2026-12-05T20:20:53.864716+00:00",
   "status": "current",
-  "latest_complete_day": "2026-12-03",
+  "latest_complete_day": "2026-12-04",
   "age_days": 1,
-  "window_start": "2026-11-27",
-  "window_end": "2026-12-03",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-04",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
-    "tone": -0.22468000662702617,
+    "tone": -0.1466074621686817,
     "urls": 35,
-    "groups": 32,
+    "groups": 33,
     "content_review": {
       "pending": 35
     },
     "publisher_types": {
-      "unreviewed": 28,
-      "news_agency_portal": 4,
-      "newspaper": 2,
-      "broadcaster_news_portal": 1
+      "broadcaster_news_portal": 1,
+      "unreviewed": 30,
+      "news_agency_portal": 2,
+      "newspaper": 2
     },
     "tone_without_each_language": {
-      "eng": -0.11547653452256149,
-      "tha": -0.23601568648594992,
-      "fra": 0.25763445433323673,
-      "vie": -1.5454901190589356,
-      "zho": -0.11048562353909346,
-      "ron": -0.34817302631188507,
-      "ind": -0.0835010715548325,
-      "swe": -0.07831791774709926,
-      "spa": -0.19057125580688894
+      "vie": -1.0021947729505927,
+      "zho": -0.11582267227772376,
+      "eng": -0.20453993399086828,
+      "fra": 0.10282121802911363,
+      "tha": -0.151188945361453,
+      "ron": -0.2638015579740655,
+      "ind": -0.007400601803170825,
+      "swe": -0.0023794215519292554,
+      "spa": -0.1111248427973505,
+      "slv": -0.07907356074606832
     },
     "tone_without_each_publisher": {
-      "malaysiasun.com": -0.24700161069970983,
-      "english.news.cn": -0.14338974145353653,
-      "dailynews.co.th": -0.23601568648594992,
-      "franceinfo.fr": -0.016873985335424755,
-      "ici.fr": -0.24623287716481235,
-      "vov.vn": -0.42115103225078504,
-      "baomoi.com": -0.29282975742062084,
-      "baotintuc.vn": -0.06061588544005786,
-      "tienphong.vn": 0.052671626874078954,
-      "vtv.vn": -0.3887441278139944,
-      "chinapress.com.my": -0.11048562353909346,
-      "thanhtra.com.vn": -0.5003658032828596,
-      "sggp.org.vn": -0.5134819278447431,
-      "insideretail.asia": -0.3629249650854386,
-      "20minutes.fr": -0.11040764272237441,
-      "kevesko.vn": -0.14002443106651571,
-      "sudouest.fr": -0.2635533022234704,
-      "click.ro": -0.34817302631188507,
-      "kienthuc.net.vn": -0.17171269501284409,
-      "lampung.viva.co.id": -0.0835010715548325,
-      "thethaovanhoa.vn": -0.3635933182298728,
-      "gp.se": -0.07831791774709926,
-      "lessentiel.lu": -0.0662518887236586,
-      "news4jax.com": -0.09228244784066152,
-      "laosnews.net": -0.184489418605507,
-      "world.kbs.co.kr": -0.19057125580688894
+      "vov.vn": -0.33449900122737486,
+      "baomoi.com": -0.20163859473376008,
+      "baotintuc.vn": 0.012485018982317854,
+      "tienphong.vn": 0.12451669979983714,
+      "vtv.vn": -0.30569994331968126,
+      "chinapress.com.my": -0.03354188653792364,
+      "thanhtra.com.vn": -0.41123831066469707,
+      "sggp.org.vn": -0.4239445563340217,
+      "english.news.cn": -0.043342760602943724,
+      "insideretail.asia": -0.5642809663596857,
+      "20minutes.fr": -0.03346634262172707,
+      "dailynews.co.th": -0.151188945361453,
+      "kevesko.vn": -0.062157606330113954,
+      "sudouest.fr": -0.18182620026341378,
+      "click.ro": -0.2638015579740655,
+      "kienthuc.net.vn": -0.09285561202811957,
+      "lampung.viva.co.id": -0.007400601803170825,
+      "thethaovanhoa.vn": -0.2787399657696161,
+      "gp.se": -0.0023794215519292554,
+      "lessentiel.lu": 0.009309544064528875,
+      "news4jax.com": -0.0159075600800677,
+      "laosnews.net": -0.10523306300851176,
+      "world.kbs.co.kr": -0.1111248427973505,
+      "thepeninsulaqatar.com": -0.06116836922976582,
+      "baijiahao.baidu.com": -0.22985027259257426,
+      "thanhnien.vn": -0.013365359551289879,
+      "tuoitre.vn": -0.008603394030654559,
+      "vecer.com": -0.07907356074606832
     },
-    "positive_share": 43.75,
+    "positive_share": 39.39393939393939,
     "languages": {
-      "eng": 8,
-      "tha": 2,
-      "fra": 5,
-      "vie": 15,
-      "zho": 1,
+      "vie": 17,
+      "zho": 2,
+      "eng": 7,
+      "fra": 3,
+      "tha": 1,
       "ron": 1,
       "ind": 1,
       "swe": 1,
-      "spa": 1
+      "spa": 1,
+      "slv": 1
     },
     "publishers": {
-      "malaysiasun.com": 1,
-      "english.news.cn": 4,
-      "dailynews.co.th": 2,
-      "franceinfo.fr": 1,
-      "ici.fr": 1,
       "vov.vn": 1,
       "baomoi.com": 5,
       "baotintuc.vn": 1,
@@ -86,8 +85,10 @@
       "chinapress.com.my": 1,
       "thanhtra.com.vn": 1,
       "sggp.org.vn": 1,
-      "insideretail.asia": 1,
+      "english.news.cn": 2,
+      "insideretail.asia": 2,
       "20minutes.fr": 1,
+      "dailynews.co.th": 1,
       "kevesko.vn": 1,
       "sudouest.fr": 1,
       "click.ro": 1,
@@ -98,31 +99,36 @@
       "lessentiel.lu": 1,
       "news4jax.com": 1,
       "laosnews.net": 1,
-      "world.kbs.co.kr": 1
+      "world.kbs.co.kr": 1,
+      "thepeninsulaqatar.com": 1,
+      "baijiahao.baidu.com": 1,
+      "thanhnien.vn": 1,
+      "tuoitre.vn": 1,
+      "vecer.com": 1
     },
     "excluded": {
-      "known_domestic": 1
+      "known_domestic": 2
     },
-    "unverified_urls": 26,
+    "unverified_urls": 28,
     "largest_publisher": "baomoi.com",
     "largest_publisher_share": 14.285714285714286,
-    "tone_without_largest_publisher": -0.29282975742062084,
+    "tone_without_largest_publisher": -0.20163859473376008,
     "topics": [
       {
         "label": "Government",
-        "urls": 10
+        "urls": 12
       },
       {
         "label": "Economy & trade",
-        "urls": 8
+        "urls": 9
       },
       {
         "label": "Borders",
-        "urls": 7
+        "urls": 8
       },
       {
         "label": "Conflict & violence",
-        "urls": 5
+        "urls": 6
       },
       {
         "label": "Education",
@@ -134,6 +140,48 @@
       }
     ],
     "headlines": [
+      {
+        "day": "2026-12-04",
+        "title": "Tekmovalka za mis Kambodže umrla pri 24 letih, njen fant je nekaj ur pred tragedijo objavil skupni posnetek",
+        "url": "https://vecer.com/kronika/selenda-grande-smrt-prometna-nesreca-10501868",
+        "host": "vecer.com",
+        "language": "slv"
+      },
+      {
+        "day": "2026-12-04",
+        "title": "Ông Hun Sen công bố số tiền Campuchia mua vũ khí",
+        "url": "https://tuoitre.vn/ong-hun-sen-cong-bo-so-tien-campuchia-mua-vu-khi-100261204214234768.htm",
+        "host": "tuoitre.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-12-04",
+        "title": "26 năm tìm kiếm hài cốt liệt sĩ Việt Nam ở Campuchia: Chạy đua với thời gian",
+        "url": "https://thanhnien.vn/26-nam-tim-kiem-hai-cot-liet-si-viet-nam-o-campuchia-chay-dua-voi-thoi-gian-18526120408480789.htm",
+        "host": "thanhnien.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-12-04",
+        "title": "DFI partners with Carrefour to expand supermarket offerings in Cambodia",
+        "url": "https://insideretail.asia/2026/12/04/dfi-partners-with-carrefour-to-expand-supermarket-offerings-in-cambodia/",
+        "host": "insideretail.asia",
+        "language": "eng"
+      },
+      {
+        "day": "2026-12-04",
+        "title": "第十一届世界潮商大会在柬埔寨举行",
+        "url": "https://baijiahao.baidu.com/s?id=1883607279151272845",
+        "host": "baijiahao.baidu.com",
+        "language": "zho"
+      },
+      {
+        "day": "2026-12-04",
+        "title": "Cambodia opens new peace museum shaped like a landmine to highlight UXO risks",
+        "url": "http://thepeninsulaqatar.com/article/04/12/2026/cambodia-opens-new-peace-museum-shaped-like-a-landmine-to-highlight-uxo-risks",
+        "host": "thepeninsulaqatar.com",
+        "language": "eng"
+      },
       {
         "day": "2026-12-03",
         "title": "Camboya incautó tres buques que transportaban carga norcoreana, en violación de las sanciones de la ONU",
@@ -175,48 +223,6 @@
         "url": "https://thethaovanhoa.vn/unesco-ghi-danh-di-san-van-hoa-phi-vat-the-cua-thai-lan-campuchia-va-han-quoc-20261202201947652.htm",
         "host": "thethaovanhoa.vn",
         "language": "vie"
-      },
-      {
-        "day": "2026-12-02",
-        "title": "Ditreskrimsus Polda Lampung Tangkap Dua Joki dan Telemarketing Judi Online Jebolan Kamboja",
-        "url": "https://lampung.viva.co.id/berita/10868-ditreskrimsus-polda-lampung-tangkap-dua-joki-dan-telemarketing-judi-online-jebolan-kamboja",
-        "host": "lampung.viva.co.id",
-        "language": "ind"
-      },
-      {
-        "day": "2026-12-02",
-        "title": "Tây Ninh đón 200 liệt sĩ hy sinh ở Campuchia trở về với đất mẹ",
-        "url": "https://kienthuc.net.vn/tay-ninh-don-200-liet-si-hy-sinh-o-campuchia-tro-ve-voi-dat-me-post1650106.html",
-        "host": "kienthuc.net.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-12-02",
-        "title": "De ce a călătorit Angelina Jolie în Filipine și Cambodgia. Ce legătură are actrița cu cele două țări",
-        "url": "https://click.ro/vedete/vedete-internationale/de-ce-a-calatorit-angelina-jolie-in-filipine-si-2575858.html",
-        "host": "click.ro",
-        "language": "ron"
-      },
-      {
-        "day": "2026-12-02",
-        "title": "Thanh niên mở nhiều tài khoản ngân hàng, giúp tội phạm ở Campuchia lừa đảo",
-        "url": "https://baomoi.com/thanh-nien-mo-nhieu-tai-khoan-ngan-hang-giup-toi-pham-o-campuchia-lua-dao-c56652440.epi",
-        "host": "baomoi.com",
-        "language": "vie"
-      },
-      {
-        "day": "2026-12-02",
-        "title": "Tây Ninh đón 200 hài cốt liệt sĩ từ Campuchia trở về",
-        "url": "https://baomoi.com/tay-ninh-don-200-hai-cot-liet-si-tu-campuchia-tro-ve-c56656090.epi",
-        "host": "baomoi.com",
-        "language": "vie"
-      },
-      {
-        "day": "2026-12-01",
-        "title": "Ces infirmières étudiantes veulent mettre le cap sur le Cambodge pour leur projet solidaire",
-        "url": "https://www.sudouest.fr/etudiant/ces-infirmieres-etudiantes-veulent-mettre-le-cap-sur-le-cambodge-pour-leur-projet-solidaire-31728015.php",
-        "host": "sudouest.fr",
-        "language": "fra"
       }
     ]
   },
@@ -5177,6 +5183,130 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-12-04",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 27633,
+      "rejected": 10,
+      "missing_titles": 67,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "tone": -0.5084217768368652,
+        "urls": 6,
+        "groups": 6,
+        "content_review": {
+          "pending": 6
+        },
+        "publisher_types": {
+          "unreviewed": 5,
+          "newspaper": 1
+        },
+        "tone_without_each_language": {
+          "eng": -2.1909055562018,
+          "zho": -1.1135386264834142,
+          "vie": 1.480640431872395,
+          "slv": -0.14856767066577614
+        },
+        "tone_without_each_publisher": {
+          "thepeninsulaqatar.com": -0.03397444496144013,
+          "baijiahao.baidu.com": -1.1135386264834142,
+          "insideretail.asia": -2.3288561322042383,
+          "thanhnien.vn": 0.2719648169808059,
+          "tuoitre.vn": 0.3024413963128719,
+          "vecer.com": -0.14856767066577614
+        },
+        "positive_share": 33.333333333333336,
+        "languages": {
+          "eng": 2,
+          "zho": 1,
+          "vie": 2,
+          "slv": 1
+        },
+        "publishers": {
+          "thepeninsulaqatar.com": 1,
+          "baijiahao.baidu.com": 1,
+          "insideretail.asia": 1,
+          "thanhnien.vn": 1,
+          "tuoitre.vn": 1,
+          "vecer.com": 1
+        },
+        "excluded": {
+          "known_domestic": 1
+        },
+        "unverified_urls": 5,
+        "largest_publisher": "thepeninsulaqatar.com",
+        "largest_publisher_share": 16.666666666666668,
+        "tone_without_largest_publisher": -0.03397444496144013,
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ],
+        "headlines": [
+          {
+            "day": "2026-12-04",
+            "title": "Tekmovalka za mis Kambodže umrla pri 24 letih, njen fant je nekaj ur pred tragedijo objavil skupni posnetek",
+            "url": "https://vecer.com/kronika/selenda-grande-smrt-prometna-nesreca-10501868",
+            "host": "vecer.com",
+            "language": "slv"
+          },
+          {
+            "day": "2026-12-04",
+            "title": "Ông Hun Sen công bố số tiền Campuchia mua vũ khí",
+            "url": "https://tuoitre.vn/ong-hun-sen-cong-bo-so-tien-campuchia-mua-vu-khi-100261204214234768.htm",
+            "host": "tuoitre.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-12-04",
+            "title": "26 năm tìm kiếm hài cốt liệt sĩ Việt Nam ở Campuchia: Chạy đua với thời gian",
+            "url": "https://thanhnien.vn/26-nam-tim-kiem-hai-cot-liet-si-viet-nam-o-campuchia-chay-dua-voi-thoi-gian-18526120408480789.htm",
+            "host": "thanhnien.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-12-04",
+            "title": "DFI partners with Carrefour to expand supermarket offerings in Cambodia",
+            "url": "https://insideretail.asia/2026/12/04/dfi-partners-with-carrefour-to-expand-supermarket-offerings-in-cambodia/",
+            "host": "insideretail.asia",
+            "language": "eng"
+          },
+          {
+            "day": "2026-12-04",
+            "title": "第十一届世界潮商大会在柬埔寨举行",
+            "url": "https://baijiahao.baidu.com/s?id=1883607279151272845",
+            "host": "baijiahao.baidu.com",
+            "language": "zho"
+          },
+          {
+            "day": "2026-12-04",
+            "title": "Cambodia opens new peace museum shaped like a landmine to highlight UXO risks",
+            "url": "http://thepeninsulaqatar.com/article/04/12/2026/cambodia-opens-new-peace-museum-shaped-like-a-landmine-to-highlight-uxo-risks",
+            "host": "thepeninsulaqatar.com",
+            "language": "eng"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -5221,36 +5351,36 @@
       {
         "dimension": "language",
         "name": "vie",
-        "tone_without": -1.5454901190589356,
-        "absolute_change": 1.3208101124319094,
+        "tone_without": -1.0021947729505927,
+        "absolute_change": 0.855587310781911,
         "sign_reversal": false
       },
       {
-        "dimension": "language",
-        "name": "fra",
-        "tone_without": 0.25763445433323673,
-        "absolute_change": 0.48231446096026287,
-        "sign_reversal": true
+        "dimension": "publisher",
+        "name": "insideretail.asia",
+        "tone_without": -0.5642809663596857,
+        "absolute_change": 0.417673504191004,
+        "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "sggp.org.vn",
-        "tone_without": -0.5134819278447431,
-        "absolute_change": 0.288801921217717,
+        "tone_without": -0.4239445563340217,
+        "absolute_change": 0.27733709416534,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "tienphong.vn",
-        "tone_without": 0.052671626874078954,
-        "absolute_change": 0.27735163350110514,
+        "tone_without": 0.12451669979983714,
+        "absolute_change": 0.27112416196851885,
         "sign_reversal": true
       },
       {
         "dimension": "publisher",
         "name": "thanhtra.com.vn",
-        "tone_without": -0.5003658032828596,
-        "absolute_change": 0.2756857966558335,
+        "tone_without": -0.41123831066469707,
+        "absolute_change": 0.26463084849601537,
         "sign_reversal": false
       }
     ],

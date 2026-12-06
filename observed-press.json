@@ -1,94 +1,86 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-05T20:20:53.864716+00:00",
+  "generated_at": "2026-12-06T20:20:49.723775+00:00",
   "status": "current",
-  "latest_complete_day": "2026-12-04",
+  "latest_complete_day": "2026-12-05",
   "age_days": 1,
-  "window_start": "2026-11-28",
-  "window_end": "2026-12-04",
+  "window_start": "2026-11-29",
+  "window_end": "2026-12-05",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
-    "tone": -0.1466074621686817,
-    "urls": 35,
-    "groups": 33,
+    "tone": -0.8005997691933575,
+    "urls": 30,
+    "groups": 30,
     "content_review": {
-      "pending": 35
+      "pending": 30
     },
     "publisher_types": {
-      "broadcaster_news_portal": 1,
-      "unreviewed": 30,
+      "unreviewed": 26,
       "news_agency_portal": 2,
       "newspaper": 2
     },
     "tone_without_each_language": {
-      "vie": -1.0021947729505927,
-      "zho": -0.11582267227772376,
-      "eng": -0.20453993399086828,
-      "fra": 0.10282121802911363,
-      "tha": -0.151188945361453,
-      "ron": -0.2638015579740655,
-      "ind": -0.007400601803170825,
-      "swe": -0.0023794215519292554,
-      "spa": -0.1111248427973505,
-      "slv": -0.07907356074606832
+      "vie": -0.963468447854033,
+      "eng": -1.0618918850742347,
+      "fra": -0.5077143631252139,
+      "tha": -0.8282066577862319,
+      "ron": -0.9524688510139423,
+      "ind": -0.6695436579977826,
+      "swe": -0.6640030453067575,
+      "spa": -0.7839979928879119,
+      "zho": -0.9150053636964347,
+      "slv": -0.7486310609692557
     },
     "tone_without_each_publisher": {
-      "vov.vn": -0.33449900122737486,
-      "baomoi.com": -0.20163859473376008,
-      "baotintuc.vn": 0.012485018982317854,
-      "tienphong.vn": 0.12451669979983714,
-      "vtv.vn": -0.30569994331968126,
-      "chinapress.com.my": -0.03354188653792364,
-      "thanhtra.com.vn": -0.41123831066469707,
-      "sggp.org.vn": -0.4239445563340217,
-      "english.news.cn": -0.043342760602943724,
-      "insideretail.asia": -0.5642809663596857,
-      "20minutes.fr": -0.03346634262172707,
-      "dailynews.co.th": -0.151188945361453,
-      "kevesko.vn": -0.062157606330113954,
-      "sudouest.fr": -0.18182620026341378,
-      "click.ro": -0.2638015579740655,
-      "kienthuc.net.vn": -0.09285561202811957,
-      "lampung.viva.co.id": -0.007400601803170825,
-      "thethaovanhoa.vn": -0.2787399657696161,
-      "gp.se": -0.0023794215519292554,
-      "lessentiel.lu": 0.009309544064528875,
-      "news4jax.com": -0.0159075600800677,
-      "laosnews.net": -0.10523306300851176,
-      "world.kbs.co.kr": -0.1111248427973505,
-      "thepeninsulaqatar.com": -0.06116836922976582,
-      "baijiahao.baidu.com": -0.22985027259257426,
-      "thanhnien.vn": -0.013365359551289879,
-      "tuoitre.vn": -0.008603394030654559,
-      "vecer.com": -0.07907356074606832
+      "thanhtra.com.vn": -1.115157681569122,
+      "sggp.org.vn": -1.129178366445618,
+      "english.news.cn": -0.7329847286759102,
+      "insideretail.asia": -1.309737742192303,
+      "tienphong.vn": -0.5774229587266709,
+      "20minutes.fr": -0.698305854763086,
+      "dailynews.co.th": -0.8282066577862319,
+      "baomoi.com": -0.6717036219350725,
+      "kevesko.vn": -0.7299651802344095,
+      "sudouest.fr": -0.8620132838849472,
+      "click.ro": -0.9524688510139423,
+      "kienthuc.net.vn": -0.7638388416942778,
+      "lampung.viva.co.id": -0.6695436579977826,
+      "thethaovanhoa.vn": -0.9689526113400672,
+      "gp.se": -0.6640030453067575,
+      "lessentiel.lu": -0.6511048763506657,
+      "news4jax.com": -0.678930646441255,
+      "laosnews.net": -0.764680043005106,
+      "world.kbs.co.kr": -0.7839979928879119,
+      "thepeninsulaqatar.com": -0.7288736082616116,
+      "baijiahao.baidu.com": -0.9150053636964347,
+      "thanhnien.vn": -0.6761254596508796,
+      "tuoitre.vn": -0.6708708770074199,
+      "vecer.com": -0.7486310609692557,
+      "french.xinhuanet.com": -0.7283881459894989
     },
-    "positive_share": 39.39393939393939,
+    "positive_share": 30.0,
     "languages": {
-      "vie": 17,
-      "zho": 2,
-      "eng": 7,
-      "fra": 3,
+      "vie": 11,
+      "eng": 8,
+      "fra": 4,
       "tha": 1,
       "ron": 1,
       "ind": 1,
       "swe": 1,
       "spa": 1,
+      "zho": 1,
       "slv": 1
     },
     "publishers": {
-      "vov.vn": 1,
-      "baomoi.com": 5,
-      "baotintuc.vn": 1,
-      "tienphong.vn": 2,
-      "vtv.vn": 1,
-      "chinapress.com.my": 1,
       "thanhtra.com.vn": 1,
       "sggp.org.vn": 1,
       "english.news.cn": 2,
       "insideretail.asia": 2,
+      "tienphong.vn": 1,
       "20minutes.fr": 1,
       "dailynews.co.th": 1,
+      "baomoi.com": 3,
       "kevesko.vn": 1,
       "sudouest.fr": 1,
       "click.ro": 1,
@@ -98,48 +90,63 @@
       "gp.se": 1,
       "lessentiel.lu": 1,
       "news4jax.com": 1,
-      "laosnews.net": 1,
+      "laosnews.net": 2,
       "world.kbs.co.kr": 1,
       "thepeninsulaqatar.com": 1,
       "baijiahao.baidu.com": 1,
       "thanhnien.vn": 1,
       "tuoitre.vn": 1,
-      "vecer.com": 1
+      "vecer.com": 1,
+      "french.xinhuanet.com": 1
     },
     "excluded": {
       "known_domestic": 2
     },
-    "unverified_urls": 28,
+    "unverified_urls": 25,
     "largest_publisher": "baomoi.com",
-    "largest_publisher_share": 14.285714285714286,
-    "tone_without_largest_publisher": -0.20163859473376008,
+    "largest_publisher_share": 10.0,
+    "tone_without_largest_publisher": -0.6717036219350725,
     "topics": [
       {
         "label": "Government",
-        "urls": 12
-      },
-      {
-        "label": "Economy & trade",
-        "urls": 9
-      },
-      {
-        "label": "Borders",
         "urls": 8
       },
       {
-        "label": "Conflict & violence",
+        "label": "Economy & trade",
         "urls": 6
       },
       {
+        "label": "Borders",
+        "urls": 5
+      },
+      {
+        "label": "Conflict & violence",
+        "urls": 5
+      },
+      {
         "label": "Education",
-        "urls": 3
+        "urls": 2
       },
       {
         "label": "Tourism",
-        "urls": 2
+        "urls": 1
       }
     ],
     "headlines": [
+      {
+        "day": "2026-12-05",
+        "title": "CAMBODIA-SIEM REAP-TA PROHM TEMPLE-GATE-RESTORATION-COMPLETION",
+        "url": "http://www.laosnews.net/news/279484977/cambodia-siem-reap-ta-prohm-temple-gate-restoration-completion",
+        "host": "laosnews.net",
+        "language": "eng"
+      },
+      {
+        "day": "2026-12-05",
+        "title": "Cambodge : distribution de riz fourni par la Chine au titre de l'aide d'urgence - Xinhua",
+        "url": "http://french.xinhuanet.com/20261205/2bbf5550738449f58e18ab89c8fd8346/c.html",
+        "host": "french.xinhuanet.com",
+        "language": "fra"
+      },
       {
         "day": "2026-12-04",
         "title": "Tekmovalka za mis Kambodže umrla pri 24 letih, njen fant je nekaj ur pred tragedijo objavil skupni posnetek",
@@ -209,20 +216,6 @@
         "url": "https://www.lessentiel.lu/fr/story/guerre-russie-ukraine-le-cambodge-veut-sauver-ses-citoyens-pieges-en-ukraine-103677504",
         "host": "lessentiel.lu",
         "language": "fra"
-      },
-      {
-        "day": "2026-12-02",
-        "title": "Kambodjaner tvångsrekryterade till Ukrainakriget",
-        "url": "https://www.gp.se/nyheter/varlden/kambodjaner-tvangsrekryterade-till-ukrainakriget.375e4b4f-7116-515f-8843-ceb5af7a9c1d",
-        "host": "gp.se",
-        "language": "swe"
-      },
-      {
-        "day": "2026-12-02",
-        "title": "UNESCO ghi danh di sản văn hóa phi vật thể của Thái Lan, Campuchia và Hàn Quốc",
-        "url": "https://thethaovanhoa.vn/unesco-ghi-danh-di-san-van-hoa-phi-vat-the-cua-thai-lan-campuchia-va-han-quoc-20261202201947652.htm",
-        "host": "thethaovanhoa.vn",
-        "language": "vie"
       }
     ]
   },
@@ -5307,6 +5300,66 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-12-05",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 17046,
+      "rejected": 3,
+      "missing_titles": 70,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "tone": -2.01555023923445,
+        "urls": 2,
+        "groups": 2,
+        "content_review": {
+          "pending": 2
+        },
+        "publisher_types": {
+          "unreviewed": 2
+        },
+        "tone_without_each_language": {
+          "fra": -1.13636363636364,
+          "eng": -2.89473684210526
+        },
+        "tone_without_each_publisher": {
+          "french.xinhuanet.com": -1.13636363636364,
+          "laosnews.net": -2.89473684210526
+        },
+        "positive_share": 0.0,
+        "languages": {
+          "fra": 1,
+          "eng": 1
+        },
+        "publishers": {
+          "french.xinhuanet.com": 1,
+          "laosnews.net": 1
+        },
+        "excluded": {},
+        "unverified_urls": 2,
+        "largest_publisher": "french.xinhuanet.com",
+        "largest_publisher_share": 50.0,
+        "tone_without_largest_publisher": -1.13636363636364,
+        "topics": [],
+        "headlines": [
+          {
+            "day": "2026-12-05",
+            "title": "CAMBODIA-SIEM REAP-TA PROHM TEMPLE-GATE-RESTORATION-COMPLETION",
+            "url": "http://www.laosnews.net/news/279484977/cambodia-siem-reap-ta-prohm-temple-gate-restoration-completion",
+            "host": "laosnews.net",
+            "language": "eng"
+          },
+          {
+            "day": "2026-12-05",
+            "title": "Cambodge : distribution de riz fourni par la Chine au titre de l'aide d'urgence - Xinhua",
+            "url": "http://french.xinhuanet.com/20261205/2bbf5550738449f58e18ab89c8fd8346/c.html",
+            "host": "french.xinhuanet.com",
+            "language": "fra"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -5344,43 +5397,41 @@
   },
   "quality_watch": {
     "version": "press-quality-watch-v1",
-    "review_triggers": [
-      "composition_sign_reversal"
-    ],
+    "review_triggers": [],
     "largest_composition_changes": [
-      {
-        "dimension": "language",
-        "name": "vie",
-        "tone_without": -1.0021947729505927,
-        "absolute_change": 0.855587310781911,
-        "sign_reversal": false
-      },
       {
         "dimension": "publisher",
         "name": "insideretail.asia",
-        "tone_without": -0.5642809663596857,
-        "absolute_change": 0.417673504191004,
+        "tone_without": -1.309737742192303,
+        "absolute_change": 0.5091379729989456,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "sggp.org.vn",
-        "tone_without": -0.4239445563340217,
-        "absolute_change": 0.27733709416534,
+        "tone_without": -1.129178366445618,
+        "absolute_change": 0.3285785972522606,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
-        "name": "tienphong.vn",
-        "tone_without": 0.12451669979983714,
-        "absolute_change": 0.27112416196851885,
-        "sign_reversal": true
+        "name": "thanhtra.com.vn",
+        "tone_without": -1.115157681569122,
+        "absolute_change": 0.31455791237576447,
+        "sign_reversal": false
       },
       {
-        "dimension": "publisher",
-        "name": "thanhtra.com.vn",
-        "tone_without": -0.41123831066469707,
-        "absolute_change": 0.26463084849601537,
+        "dimension": "language",
+        "name": "fra",
+        "tone_without": -0.5077143631252139,
+        "absolute_change": 0.2928854060681436,
+        "sign_reversal": false
+      },
+      {
+        "dimension": "language",
+        "name": "eng",
+        "tone_without": -1.0618918850742347,
+        "absolute_change": 0.2612921158808772,
         "sign_reversal": false
       }
     ],

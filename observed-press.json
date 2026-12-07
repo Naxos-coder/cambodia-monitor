@@ -1,14 +1,241 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-06T20:20:49.723775+00:00",
+  "generated_at": "2026-12-07T01:35:20.808545+00:00",
   "status": "current",
   "latest_complete_day": "2026-12-05",
-  "age_days": 1,
+  "age_days": 2,
   "window_start": "2026-11-29",
   "window_end": "2026-12-05",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
+    "publisher_details": {
+      "thanhtra.com.vn": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "sggp.org.vn": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "english.news.cn": {
+        "country": "CN",
+        "estimated_country": null,
+        "publisher_type": "news_agency_portal",
+        "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+        "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+        "confidence": null,
+        "assessment_status": "verified"
+      },
+      "insideretail.asia": {
+        "country": "AU",
+        "estimated_country": null,
+        "publisher_type": "trade_publication",
+        "evidence_url": "https://insideretail.asia/2023/09/27/inside-retail-launches-us-edition-expands-team/",
+        "evidence_note": "Publisher identifies Sydney-based Octomedia; international newsroom. Country describes publisher, not all authors or audience.",
+        "confidence": "high",
+        "assessment_status": "verified"
+      },
+      "tienphong.vn": {
+        "country": "VN",
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+        "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+        "confidence": null,
+        "assessment_status": "verified"
+      },
+      "20minutes.fr": {
+        "country": "FR",
+        "estimated_country": null,
+        "publisher_type": "newspaper",
+        "evidence_url": "https://visions.20minutes.fr/mentions-legales.html",
+        "evidence_note": "Official publisher subsite identifies 20 Minutes France SAS and French headquarters; address dated, country supported.",
+        "confidence": "high",
+        "assessment_status": "verified"
+      },
+      "dailynews.co.th": {
+        "country": "TH",
+        "estimated_country": null,
+        "publisher_type": "newspaper",
+        "evidence_url": "https://www.dailynews.co.th/contact-us/",
+        "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+        "confidence": null,
+        "assessment_status": "verified"
+      },
+      "baomoi.com": {
+        "country": null,
+        "estimated_country": "VN",
+        "publisher_type": "news_aggregator",
+        "evidence_url": "https://baomoi.com/",
+        "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+        "confidence": "low",
+        "assessment_status": "estimated"
+      },
+      "kevesko.vn": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "sudouest.fr": {
+        "country": "FR",
+        "estimated_country": null,
+        "publisher_type": "regional_newspaper",
+        "evidence_url": "https://www.sudouest-publicite.com/mentions-legales/",
+        "evidence_note": "Publisher group legal notice identifies SAPESO in Bordeaux; official group site lists Sud Ouest.",
+        "confidence": "high",
+        "assessment_status": "verified"
+      },
+      "click.ro": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "kienthuc.net.vn": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "lampung.viva.co.id": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "thethaovanhoa.vn": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "gp.se": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "lessentiel.lu": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "news4jax.com": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "laosnews.net": {
+        "country": null,
+        "estimated_country": "AE",
+        "publisher_type": "news_aggregator",
+        "evidence_url": "https://www.laosnews.net/about",
+        "evidence_note": "Indexed official About page identifies UAE-incorporated Big News Network, Australian ownership and UK administrator. Full page inaccessible in this review; estimate refers to legal owner, not Laos readership.",
+        "confidence": "medium",
+        "assessment_status": "estimated"
+      },
+      "world.kbs.co.kr": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "thepeninsulaqatar.com": {
+        "country": "QA",
+        "estimated_country": null,
+        "publisher_type": "newspaper",
+        "evidence_url": "https://thepeninsulaqatar.com/about-us",
+        "evidence_note": "Publisher describes itself as a Qatar daily and identifies Dar Al-Sharq.",
+        "confidence": "high",
+        "assessment_status": "verified"
+      },
+      "baijiahao.baidu.com": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "thanhnien.vn": {
+        "country": "VN",
+        "estimated_country": null,
+        "publisher_type": "newspaper",
+        "evidence_url": "https://thanhnien.vn/thong-tin-toa-soan.html",
+        "evidence_note": "La page de la rédaction indique son adresse principale à Ho Chi Minh Ville.",
+        "confidence": null,
+        "assessment_status": "verified"
+      },
+      "tuoitre.vn": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "vecer.com": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "french.xinhuanet.com": {
+        "country": "CN",
+        "estimated_country": null,
+        "publisher_type": "news_agency",
+        "evidence_url": "https://french.xinhuanet.com/",
+        "evidence_note": "French Xinhua edition, news.cn links and editorial address; same agency as the verified English edition.",
+        "confidence": "high",
+        "assessment_status": "verified"
+      }
+    },
     "tone": -0.8005997691933575,
     "urls": 30,
     "groups": 30,
@@ -16,9 +243,13 @@
       "pending": 30
     },
     "publisher_types": {
-      "unreviewed": 26,
+      "unreviewed": 15,
       "news_agency_portal": 2,
-      "newspaper": 2
+      "trade_publication": 2,
+      "newspaper": 4,
+      "news_aggregator": 5,
+      "regional_newspaper": 1,
+      "news_agency": 1
     },
     "tone_without_each_language": {
       "vie": -0.963468447854033,
@@ -102,7 +333,7 @@
     "excluded": {
       "known_domestic": 2
     },
-    "unverified_urls": 25,
+    "unverified_urls": 19,
     "largest_publisher": "baomoi.com",
     "largest_publisher_share": 10.0,
     "tone_without_largest_publisher": -0.6717036219350725,
@@ -230,6 +461,35 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "vov.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "broadcaster_news_portal",
+            "evidence_url": "https://vov.vn/",
+            "evidence_note": "Le pied de page situe la rédaction au 37 Bà Triệu à Hanoi et nomme Voice of Vietnam comme organisme de tutelle.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "romatoday.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "zazoom.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 0.9875018701733087,
         "urls": 4,
         "groups": 4,
@@ -312,6 +572,35 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "english.news.cn": {
+            "country": "CN",
+            "estimated_country": null,
+            "publisher_type": "news_agency_portal",
+            "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+            "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "tienphong.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+            "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "libertas.sm": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 2.1804494336287332,
         "urls": 4,
         "groups": 3,
@@ -408,6 +697,53 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "baocantho.com.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "lecourrier.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "rg.ru": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "163.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "nakanune.ru": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -4.303067515078314,
         "urls": 5,
         "groups": 5,
@@ -524,6 +860,17 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "bignewsnetwork.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 5.19480519480519,
         "urls": 1,
         "groups": 1,
@@ -573,6 +920,7 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {},
         "tone": null,
         "urls": 0,
         "groups": 0,
@@ -602,6 +950,17 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "vov.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "broadcaster_news_portal",
+            "evidence_url": "https://vov.vn/",
+            "evidence_note": "Le pied de page situe la rédaction au 37 Bà Triệu à Hanoi et nomme Voice of Vietnam comme organisme de tutelle.",
+            "confidence": null,
+            "assessment_status": "verified"
+          }
+        },
         "tone": -0.411522633744855,
         "urls": 1,
         "groups": 1,
@@ -664,6 +1023,71 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "lanueva.com": {
+            "country": "AR",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.lanueva.com/quienes-somos",
+            "evidence_note": "Le propriétaire et la rédaction sont indiqués à Bahía Blanca.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "nepalnational.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "agensir.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "daily.co.jp": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "rionegro.com.ar": {
+            "country": "AR",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.rionegro.com.ar/comunicate/",
+            "evidence_note": "La rédaction principale indique 9 de Julio 733, General Roca ; agences en Argentine.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "ryt9.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 0.5877393480343255,
         "urls": 7,
         "groups": 7,
@@ -673,7 +1097,8 @@
         },
         "publisher_types": {
           "newspaper": 2,
-          "unreviewed": 5
+          "unreviewed": 4,
+          "news_aggregator": 1
         },
         "tone_without_each_language": {
           "spa": -1.167079046594114,
@@ -804,6 +1229,161 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "vov.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "broadcaster_news_portal",
+            "evidence_url": "https://vov.vn/",
+            "evidence_note": "Le pied de page situe la rédaction au 37 Bà Triệu à Hanoi et nomme Voice of Vietnam comme organisme de tutelle.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "laosnews.net": {
+            "country": null,
+            "estimated_country": "AE",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://www.laosnews.net/about",
+            "evidence_note": "Indexed official About page identifies UAE-incorporated Big News Network, Australian ownership and UK administrator. Full page inaccessible in this review; estimate refers to legal owner, not Laos readership.",
+            "confidence": "medium",
+            "assessment_status": "estimated"
+          },
+          "daily.com.ua": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "drimble.nl": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "english.news.cn": {
+            "country": "CN",
+            "estimated_country": null,
+            "publisher_type": "news_agency_portal",
+            "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+            "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "jyllands-posten.dk": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "nieuws.nl": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "vnexpress.net": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "online_news",
+            "evidence_url": "https://vnexpress.net/lien-he-toa-soan?p=video",
+            "evidence_note": "La page de contact indique la rédaction à FPT Tower, Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "bbc.co.uk": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "dailymail.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "dailymirror.lk": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "dailynews.co.th": {
+            "country": "TH",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.dailynews.co.th/contact-us/",
+            "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "eurasiareview.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "foxnews.com": {
+            "country": "US",
+            "estimated_country": null,
+            "publisher_type": "broadcaster_news_portal",
+            "evidence_url": "https://help.foxnews.com/hc/en-us/articles/233193468-How-can-I-work-at-Fox-News-Channel-or-Fox-Business-Network",
+            "evidence_note": "La page officielle Fox News Channel donne une adresse à New York. Page ancienne (2021), localisation consultée le 1 novembre 2026.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "ksta.de": {
+            "country": "DE",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://abo-shop.ksta.de/impressum",
+            "evidence_note": "Mentions légales du journal et lien vers ksta.de ; éditeur à Cologne.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "nbcwashington.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "wenxuecity.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -1.7432859758426316,
         "urls": 18,
         "groups": 16,
@@ -813,7 +1393,8 @@
         },
         "publisher_types": {
           "broadcaster_news_portal": 2,
-          "unreviewed": 11,
+          "news_aggregator": 1,
+          "unreviewed": 10,
           "news_agency_portal": 2,
           "online_news": 1,
           "newspaper": 2
@@ -998,6 +1579,242 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "chinaqw.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "english.pravda.ru": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "news.finance.ua": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "nypost.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "soha.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "thanhnien.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://thanhnien.vn/thong-tin-toa-soan.html",
+            "evidence_note": "La page de la rédaction indique son adresse principale à Ho Chi Minh Ville.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "amnesty.org.au": {
+            "country": "AU",
+            "estimated_country": null,
+            "publisher_type": "advocacy_organization",
+            "evidence_url": "https://www.amnesty.org.au/contact-us/",
+            "evidence_note": "La section australienne publie son adresse postale à Broadway NSW, Australie. Source associative de plaidoyer, pas une rédaction de presse.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "cna.com.tw": {
+            "country": "TW",
+            "estimated_country": null,
+            "publisher_type": "news_agency",
+            "evidence_url": "https://focustaiwan.tw/contactus",
+            "evidence_note": "La page officielle de Central News Agency donne son adresse à Taipei et relie son édition chinoise cna.com.tw.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "hd.se": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "idowa.de": {
+            "country": "DE",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.idowa.de/impressum/",
+            "evidence_note": "Mentions légales : éditeur et rédaction à Straubing.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "independent.co.uk": {
+            "country": "GB",
+            "estimated_country": null,
+            "publisher_type": "online_news",
+            "evidence_url": "https://www.independent.co.uk/service/contact-us-759589.html",
+            "evidence_note": "La société éditrice est domiciliée à Londres.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "jawapos.com": {
+            "country": "ID",
+            "estimated_country": null,
+            "publisher_type": "online_news",
+            "evidence_url": "https://www.jawapos.com/page/kontak",
+            "evidence_note": "La page du site situe sa rédaction à Jakarta et le rattache à Jawa Pos Group.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "kommersant.ru": {
+            "country": "RU",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.kommersant.ru/contacts",
+            "evidence_note": "Coordonnées officielles de la société : Moscou.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "lafm.com.co": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "lavanguardia.com": {
+            "country": "ES",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.lavanguardia.com/avisolegal.html",
+            "evidence_note": "Le siège de La Vanguardia Ediciones est à Barcelone.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "moz.de": {
+            "country": "DE",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.moz.de/impressum/",
+            "evidence_note": "Mentions légales : éditeur et rédaction à Francfort-sur-Oder.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "news.de": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "noz.de": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "schwaebische.de": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "shz.de": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "sueddeutsche.de": {
+            "country": "DE",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://hilfe.sueddeutsche.de/kontakt/",
+            "evidence_note": "La page contact situe les rédactions et la société à Munich.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "tgcom24.mediaset.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "thestar.com.my": {
+            "country": "MY",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.thestar.com.my/ContactUs/",
+            "evidence_note": "La page contact du groupe situe Menara Star à Petaling Jaya, Selangor.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "traunsteiner-tagblatt.de": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "wnd.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "zazoom.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -0.4446458918227225,
         "urls": 26,
         "groups": 22,
@@ -1222,6 +2039,35 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "bangkokbiznews.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "focus.de": {
+            "country": "DE",
+            "estimated_country": null,
+            "publisher_type": "online_news",
+            "evidence_url": "https://www.focus.de/intern/impressum/",
+            "evidence_note": "BurdaForward situe son adresse à Munich.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "ohmynews.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -2.941002907267563,
         "urls": 3,
         "groups": 3,
@@ -1316,6 +2162,80 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "metrohk.com.hk": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "thanhnien.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://thanhnien.vn/thong-tin-toa-soan.html",
+            "evidence_note": "La page de la rédaction indique son adresse principale à Ho Chi Minh Ville.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "tienphong.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+            "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "udn.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "dailynews.co.th": {
+            "country": "TH",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.dailynews.co.th/contact-us/",
+            "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "kwongwah.com.my": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "standardmedia.co.ke": {
+            "country": "KE",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.standardmedia.co.ke/corporate/public/contact-us",
+            "evidence_note": "Le siège officiel de Standard Group est à Nairobi, Kenya.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "thestar.com.my": {
+            "country": "MY",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.thestar.com.my/ContactUs/",
+            "evidence_note": "La page contact du groupe situe Menara Star à Petaling Jaya, Selangor.",
+            "confidence": null,
+            "assessment_status": "verified"
+          }
+        },
         "tone": -3.249286003730431,
         "urls": 8,
         "groups": 8,
@@ -1453,6 +2373,26 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "baotintuc.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "ohmynews.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 1.8232608662625496,
         "urls": 2,
         "groups": 2,
@@ -1534,6 +2474,62 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "cambodiantimes.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "nepalnational.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "asia.nikkei.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "kevesko.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "antaranews.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "nbcnews.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -2.452262255416295,
         "urls": 6,
         "groups": 5,
@@ -1649,6 +2645,62 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "lecourrier.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "tienphong.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+            "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "voh.com.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "divyabhaskar.co.in": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "munhwa.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "zazoom.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -1.9145151465327968,
         "urls": 6,
         "groups": 6,
@@ -1760,6 +2812,125 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "clickondetroit.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "ilmessaggero.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "index.hr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "ksat.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "latimes.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "mercurynews.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "reporterherald.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "tanjug.rs": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "the-messenger.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "thestar.com.my": {
+            "country": "MY",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.thestar.com.my/ContactUs/",
+            "evidence_note": "La page contact du groupe situe Menara Star à Petaling Jaya, Selangor.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "thetimes-tribune.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "winnipegfreepress.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "zaobao.com.sg": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -2.2194326636613173,
         "urls": 14,
         "groups": 7,
@@ -1940,6 +3111,62 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "idahopress.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "vnexpress.net": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "online_news",
+            "evidence_url": "https://vnexpress.net/lien-he-toa-soan?p=video",
+            "evidence_note": "La page de contact indique la rédaction à FPT Tower, Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "cochranetimes.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "ledevoir.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "philstar.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "winnipegfreepress.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -5.391754573971637,
         "urls": 6,
         "groups": 6,
@@ -2060,6 +3287,35 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "thefrontierpost.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "asiaone.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "setn.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -4.90493940972918,
         "urls": 3,
         "groups": 3,
@@ -2138,6 +3394,7 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {},
         "tone": null,
         "urls": 0,
         "groups": 0,
@@ -2167,6 +3424,26 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "myanmarnews.net": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          }
+        },
         "tone": 6.298627925746571,
         "urls": 2,
         "groups": 2,
@@ -2174,7 +3451,8 @@
           "pending": 2
         },
         "publisher_types": {
-          "unreviewed": 2
+          "unreviewed": 1,
+          "news_aggregator": 1
         },
         "tone_without_each_language": {
           "eng": 7.26392251815981,
@@ -2236,6 +3514,44 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "vov.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "broadcaster_news_portal",
+            "evidence_url": "https://vov.vn/",
+            "evidence_note": "Le pied de page situe la rédaction au 37 Bà Triệu à Hanoi et nomme Voice of Vietnam comme organisme de tutelle.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "baotintuc.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "caravan.kz": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "prensa-latina.cu": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 6.082057929906601,
         "urls": 4,
         "groups": 4,
@@ -2334,6 +3650,53 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "malaysiasun.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "nepalnational.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "ibtimes.co.uk": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "jagran.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "thestar.com.my": {
+            "country": "MY",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.thestar.com.my/ContactUs/",
+            "evidence_note": "La page contact du groupe situe Menara Star à Petaling Jaya, Selangor.",
+            "confidence": null,
+            "assessment_status": "verified"
+          }
+        },
         "tone": -5.314180427576092,
         "urls": 5,
         "groups": 4,
@@ -2431,6 +3794,71 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "bola.okezone.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "english.news.cn": {
+            "country": "CN",
+            "estimated_country": null,
+            "publisher_type": "news_agency_portal",
+            "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+            "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "rapsinews.ru": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "lechodemaskinonge.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "manilatimes.net": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "morungexpress.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "sankei.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 1.1902519190011658,
         "urls": 8,
         "groups": 7,
@@ -2571,6 +3999,89 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "asia.nikkei.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "mymotherlode.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "theshillongtimes.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "tienphong.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+            "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "courrierfrontenac.qc.ca": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "edaily.co.kr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "journal-news.net": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "sb.by": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "telerama.fr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -1.4538729558800212,
         "urls": 9,
         "groups": 9,
@@ -2721,6 +4232,62 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "rnanews.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baotintuc.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "fr.allafrica.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "lesoleil.sn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "ledevoir.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "sudouest.fr": {
+            "country": "FR",
+            "estimated_country": null,
+            "publisher_type": "regional_newspaper",
+            "evidence_url": "https://www.sudouest-publicite.com/mentions-legales/",
+            "evidence_note": "Publisher group legal notice identifies SAPESO in Bordeaux; official group site lists Sud Ouest.",
+            "confidence": "high",
+            "assessment_status": "verified"
+          }
+        },
         "tone": 2.211477458510457,
         "urls": 7,
         "groups": 7,
@@ -2728,7 +4295,8 @@
           "pending": 7
         },
         "publisher_types": {
-          "unreviewed": 7
+          "unreviewed": 6,
+          "regional_newspaper": 1
         },
         "tone_without_each_language": {
           "eng": 1.648754392327864,
@@ -2758,7 +4326,7 @@
           "sudouest.fr": 1
         },
         "excluded": {},
-        "unverified_urls": 7,
+        "unverified_urls": 6,
         "largest_publisher": "rnanews.com",
         "largest_publisher_share": 28.571428571428573,
         "tone_without_largest_publisher": 1.648754392327864,
@@ -2847,6 +4415,143 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "thegazette.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baodautu.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "baophapluat.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "libe.ma": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "tienphong.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+            "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "vtv.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "antaranews.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "clickorlando.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "federalna.ba": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "liputan6.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "moldpres.md": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "sggp.org.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "sudouest.fr": {
+            "country": "FR",
+            "estimated_country": null,
+            "publisher_type": "regional_newspaper",
+            "evidence_url": "https://www.sudouest-publicite.com/mentions-legales/",
+            "evidence_note": "Publisher group legal notice identifies SAPESO in Bordeaux; official group site lists Sud Ouest.",
+            "confidence": "high",
+            "assessment_status": "verified"
+          },
+          "vesti.bg": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 2.999375561707344,
         "urls": 21,
         "groups": 18,
@@ -2854,7 +4559,9 @@
           "pending": 21
         },
         "publisher_types": {
-          "unreviewed": 21
+          "unreviewed": 18,
+          "news_aggregator": 2,
+          "regional_newspaper": 1
         },
         "tone_without_each_language": {
           "eng": 3.609296237826664,
@@ -2910,7 +4617,7 @@
           "vesti.bg": 1
         },
         "excluded": {},
-        "unverified_urls": 20,
+        "unverified_urls": 19,
         "largest_publisher": "liputan6.com",
         "largest_publisher_share": 14.285714285714286,
         "tone_without_largest_publisher": 3.0215065444300495,
@@ -3038,6 +4745,152 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "diariodelsur.com.co": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baotintuc.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "bongda24h.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "cedarnews.net": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "kevesko.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "news.china.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "northafricapost.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "vietnam.vnanet.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "vovgiaothong.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "aol.co.uk": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "bfmtv.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "brandonsun.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "latribune.fr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "leral.net": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "prensa-latina.cu": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "thailand-business-news.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 1.805959304832484,
         "urls": 16,
         "groups": 16,
@@ -3229,6 +5082,152 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "hna.de": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baochinhphu.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "duma.bg": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "fr.allafrica.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "genk.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "giadinh.suckhoedoisong.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "golosarmenii.am": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "lnt.ma": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "tienphong.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+            "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "vietbao.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "elysee.fr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "laprovence.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "merkur.de": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "owensoundsuntimes.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "recorder.ca": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 2.0024326049586714,
         "urls": 16,
         "groups": 13,
@@ -3236,7 +5235,8 @@
           "pending": 16
         },
         "publisher_types": {
-          "unreviewed": 16
+          "unreviewed": 15,
+          "news_aggregator": 1
         },
         "tone_without_each_language": {
           "deu": 2.8538257982290367,
@@ -3420,6 +5420,35 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "cambodiantimes.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "dailynews.co.th": {
+            "country": "TH",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.dailynews.co.th/contact-us/",
+            "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "voici.fr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 0.5947129863413754,
         "urls": 3,
         "groups": 3,
@@ -3497,6 +5526,44 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "cambodiantimes.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "rexburgstandardjournal.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "lbc.co.uk": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "thestar.com.my": {
+            "country": "MY",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.thestar.com.my/ContactUs/",
+            "evidence_note": "La page contact du groupe situe Menara Star à Petaling Jaya, Selangor.",
+            "confidence": null,
+            "assessment_status": "verified"
+          }
+        },
         "tone": 0.09684196879849005,
         "urls": 5,
         "groups": 5,
@@ -3602,6 +5669,44 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "eva.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "la1ere.franceinfo.fr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "opinione.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 4.76560117188258,
         "urls": 4,
         "groups": 4,
@@ -3609,7 +5714,8 @@
           "pending": 4
         },
         "publisher_types": {
-          "unreviewed": 4
+          "news_aggregator": 1,
+          "unreviewed": 3
         },
         "tone_without_each_language": {
           "vie": 3.55984555984556,
@@ -3703,6 +5809,71 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "cambodiantimes.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "vietnamtribune.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "argumenti.ru": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "dailynews.co.th": {
+            "country": "TH",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.dailynews.co.th/contact-us/",
+            "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "ledevoir.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "travelwires.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -0.19633729405381564,
         "urls": 7,
         "groups": 7,
@@ -3710,7 +5881,8 @@
           "pending": 7
         },
         "publisher_types": {
-          "unreviewed": 6,
+          "unreviewed": 5,
+          "news_aggregator": 1,
           "newspaper": 1
         },
         "tone_without_each_language": {
@@ -3838,6 +6010,35 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "bignewsnetwork.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baotintuc.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "cafebiz.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 2.3385566150177133,
         "urls": 3,
         "groups": 3,
@@ -3918,6 +6119,17 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "english.news.cn": {
+            "country": "CN",
+            "estimated_country": null,
+            "publisher_type": "news_agency_portal",
+            "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+            "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+            "confidence": null,
+            "assessment_status": "verified"
+          }
+        },
         "tone": -4.31034482758621,
         "urls": 1,
         "groups": 1,
@@ -3969,6 +6181,44 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "vov.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "broadcaster_news_portal",
+            "evidence_url": "https://vov.vn/",
+            "evidence_note": "Le pied de page situe la rédaction au 37 Bà Triệu à Hanoi et nomme Voice of Vietnam comme organisme de tutelle.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "english.news.cn": {
+            "country": "CN",
+            "estimated_country": null,
+            "publisher_type": "news_agency_portal",
+            "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+            "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "vietstock.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "vtv.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -0.045243939398166955,
         "urls": 4,
         "groups": 4,
@@ -4068,6 +6318,89 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "cambodiantimes.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "japanherald.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "southeastasiapost.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "serbian.cri.cn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "vietnamnet.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "dailynews.co.th": {
+            "country": "TH",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.dailynews.co.th/contact-us/",
+            "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "leral.net": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "parisstaronline.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 5.669832423915039,
         "urls": 11,
         "groups": 9,
@@ -4075,7 +6408,8 @@
           "pending": 11
         },
         "publisher_types": {
-          "unreviewed": 10,
+          "unreviewed": 7,
+          "news_aggregator": 3,
           "newspaper": 1
         },
         "tone_without_each_language": {
@@ -4225,6 +6559,80 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "eng.chinamil.com.cn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "bignewsnetwork.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "laosnews.net": {
+            "country": null,
+            "estimated_country": "AE",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://www.laosnews.net/about",
+            "evidence_note": "Indexed official About page identifies UAE-incorporated Big News Network, Australian ownership and UK administrator. Full page inaccessible in this review; estimate refers to legal owner, not Laos readership.",
+            "confidence": "medium",
+            "assessment_status": "estimated"
+          },
+          "nypost.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "unternehmen-heute.de": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "freemalaysiatoday.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "ilfattoquotidiano.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "zazoom.it": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 1.762823131422358,
         "urls": 9,
         "groups": 8,
@@ -4232,7 +6640,8 @@
           "pending": 9
         },
         "publisher_types": {
-          "unreviewed": 9
+          "unreviewed": 8,
+          "news_aggregator": 1
         },
         "tone_without_each_language": {
           "eng": 1.1821402784074677,
@@ -4353,6 +6762,62 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "agroinformacion.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "en.people.cn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "english.news.cn": {
+            "country": "CN",
+            "estimated_country": null,
+            "publisher_type": "news_agency_portal",
+            "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+            "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "soha.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "orientaldaily.com.my": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -0.1853521162445817,
         "urls": 6,
         "groups": 6,
@@ -4360,7 +6825,8 @@
           "pending": 6
         },
         "publisher_types": {
-          "unreviewed": 5,
+          "unreviewed": 4,
+          "news_aggregator": 1,
           "news_agency_portal": 1
         },
         "tone_without_each_language": {
@@ -4477,6 +6943,53 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "malaysiasun.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "english.news.cn": {
+            "country": "CN",
+            "estimated_country": null,
+            "publisher_type": "news_agency_portal",
+            "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+            "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "dailynews.co.th": {
+            "country": "TH",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.dailynews.co.th/contact-us/",
+            "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "franceinfo.fr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "ici.fr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -1.0804489243039064,
         "urls": 6,
         "groups": 5,
@@ -4580,6 +7093,62 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "vov.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "broadcaster_news_portal",
+            "evidence_url": "https://vov.vn/",
+            "evidence_note": "Le pied de page situe la rédaction au 37 Bà Triệu à Hanoi et nomme Voice of Vietnam comme organisme de tutelle.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "baotintuc.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "tienphong.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+            "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "vtv.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "chinapress.com.my": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 3.029769269153066,
         "urls": 7,
         "groups": 5,
@@ -4588,7 +7157,8 @@
         },
         "publisher_types": {
           "broadcaster_news_portal": 1,
-          "unreviewed": 6
+          "news_aggregator": 2,
+          "unreviewed": 4
         },
         "tone_without_each_language": {
           "vie": -3.76470588235294,
@@ -4709,6 +7279,26 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "thanhtra.com.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "sggp.org.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": 8.524879620413005,
         "urls": 2,
         "groups": 2,
@@ -4784,6 +7374,53 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "english.news.cn": {
+            "country": "CN",
+            "estimated_country": null,
+            "publisher_type": "news_agency_portal",
+            "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+            "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "insideretail.asia": {
+            "country": "AU",
+            "estimated_country": null,
+            "publisher_type": "trade_publication",
+            "evidence_url": "https://insideretail.asia/2023/09/27/inside-retail-launches-us-edition-expands-team/",
+            "evidence_note": "Publisher identifies Sydney-based Octomedia; international newsroom. Country describes publisher, not all authors or audience.",
+            "confidence": "high",
+            "assessment_status": "verified"
+          },
+          "tienphong.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+            "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "20minutes.fr": {
+            "country": "FR",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://visions.20minutes.fr/mentions-legales.html",
+            "evidence_note": "Official publisher subsite identifies 20 Minutes France SAS and French headquarters; address dated, country supported.",
+            "confidence": "high",
+            "assessment_status": "verified"
+          },
+          "dailynews.co.th": {
+            "country": "TH",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.dailynews.co.th/contact-us/",
+            "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+            "confidence": null,
+            "assessment_status": "verified"
+          }
+        },
         "tone": -1.74555958794833,
         "urls": 6,
         "groups": 6,
@@ -4792,8 +7429,9 @@
         },
         "publisher_types": {
           "news_agency_portal": 2,
-          "unreviewed": 3,
-          "newspaper": 1
+          "trade_publication": 1,
+          "unreviewed": 1,
+          "newspaper": 2
         },
         "tone_without_each_language": {
           "eng": -3.6799501867995,
@@ -4823,7 +7461,7 @@
           "dailynews.co.th": 1
         },
         "excluded": {},
-        "unverified_urls": 2,
+        "unverified_urls": 0,
         "largest_publisher": "english.news.cn",
         "largest_publisher_share": 33.333333333333336,
         "tone_without_largest_publisher": -1.7447342137036852,
@@ -4905,6 +7543,35 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "kevesko.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "sudouest.fr": {
+            "country": "FR",
+            "estimated_country": null,
+            "publisher_type": "regional_newspaper",
+            "evidence_url": "https://www.sudouest-publicite.com/mentions-legales/",
+            "evidence_note": "Publisher group legal notice identifies SAPESO in Bordeaux; official group site lists Sud Ouest.",
+            "confidence": "high",
+            "assessment_status": "verified"
+          }
+        },
         "tone": -0.4590700669132046,
         "urls": 3,
         "groups": 3,
@@ -4912,7 +7579,9 @@
           "pending": 3
         },
         "publisher_types": {
-          "unreviewed": 3
+          "news_aggregator": 1,
+          "unreviewed": 1,
+          "regional_newspaper": 1
         },
         "tone_without_each_language": {
           "vie": 0.980392156862745,
@@ -4936,7 +7605,7 @@
         "excluded": {
           "known_domestic": 1
         },
-        "unverified_urls": 3,
+        "unverified_urls": 2,
         "largest_publisher": "baomoi.com",
         "largest_publisher_share": 33.333333333333336,
         "tone_without_largest_publisher": -0.9343053460700524,
@@ -4985,6 +7654,80 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "click.ro": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "kienthuc.net.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "lampung.viva.co.id": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "thethaovanhoa.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "gp.se": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "lessentiel.lu": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "news4jax.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -2.153657103484628,
         "urls": 9,
         "groups": 9,
@@ -4992,7 +7735,8 @@
           "pending": 9
         },
         "publisher_types": {
-          "unreviewed": 9
+          "news_aggregator": 2,
+          "unreviewed": 7
         },
         "tone_without_each_language": {
           "vie": -3.044896828560388,
@@ -5127,6 +7871,26 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "laosnews.net": {
+            "country": null,
+            "estimated_country": "AE",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://www.laosnews.net/about",
+            "evidence_note": "Indexed official About page identifies UAE-incorporated Big News Network, Australian ownership and UK administrator. Full page inaccessible in this review; estimate refers to legal owner, not Laos readership.",
+            "confidence": "medium",
+            "assessment_status": "estimated"
+          },
+          "world.kbs.co.kr": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -1.3763197586726998,
         "urls": 2,
         "groups": 2,
@@ -5134,7 +7898,8 @@
           "pending": 2
         },
         "publisher_types": {
-          "unreviewed": 2
+          "news_aggregator": 1,
+          "unreviewed": 1
         },
         "tone_without_each_language": {
           "eng": -1.28205128205128,
@@ -5187,6 +7952,62 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "thepeninsulaqatar.com": {
+            "country": "QA",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://thepeninsulaqatar.com/about-us",
+            "evidence_note": "Publisher describes itself as a Qatar daily and identifies Dar Al-Sharq.",
+            "confidence": "high",
+            "assessment_status": "verified"
+          },
+          "baijiahao.baidu.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "insideretail.asia": {
+            "country": "AU",
+            "estimated_country": null,
+            "publisher_type": "trade_publication",
+            "evidence_url": "https://insideretail.asia/2023/09/27/inside-retail-launches-us-edition-expands-team/",
+            "evidence_note": "Publisher identifies Sydney-based Octomedia; international newsroom. Country describes publisher, not all authors or audience.",
+            "confidence": "high",
+            "assessment_status": "verified"
+          },
+          "thanhnien.vn": {
+            "country": "VN",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://thanhnien.vn/thong-tin-toa-soan.html",
+            "evidence_note": "La page de la rédaction indique son adresse principale à Ho Chi Minh Ville.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "tuoitre.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "vecer.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
         "tone": -0.5084217768368652,
         "urls": 6,
         "groups": 6,
@@ -5194,8 +8015,9 @@
           "pending": 6
         },
         "publisher_types": {
-          "unreviewed": 5,
-          "newspaper": 1
+          "newspaper": 2,
+          "unreviewed": 3,
+          "trade_publication": 1
         },
         "tone_without_each_language": {
           "eng": -2.1909055562018,
@@ -5229,7 +8051,7 @@
         "excluded": {
           "known_domestic": 1
         },
-        "unverified_urls": 5,
+        "unverified_urls": 3,
         "largest_publisher": "thepeninsulaqatar.com",
         "largest_publisher_share": 16.666666666666668,
         "tone_without_largest_publisher": -0.03397444496144013,
@@ -5311,6 +8133,26 @@
       "complete_sample": true,
       "expected_files": 16,
       "metrics": {
+        "publisher_details": {
+          "french.xinhuanet.com": {
+            "country": "CN",
+            "estimated_country": null,
+            "publisher_type": "news_agency",
+            "evidence_url": "https://french.xinhuanet.com/",
+            "evidence_note": "French Xinhua edition, news.cn links and editorial address; same agency as the verified English edition.",
+            "confidence": "high",
+            "assessment_status": "verified"
+          },
+          "laosnews.net": {
+            "country": null,
+            "estimated_country": "AE",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://www.laosnews.net/about",
+            "evidence_note": "Indexed official About page identifies UAE-incorporated Big News Network, Australian ownership and UK administrator. Full page inaccessible in this review; estimate refers to legal owner, not Laos readership.",
+            "confidence": "medium",
+            "assessment_status": "estimated"
+          }
+        },
         "tone": -2.01555023923445,
         "urls": 2,
         "groups": 2,
@@ -5318,7 +8160,8 @@
           "pending": 2
         },
         "publisher_types": {
-          "unreviewed": 2
+          "news_agency": 1,
+          "news_aggregator": 1
         },
         "tone_without_each_language": {
           "fra": -1.13636363636364,
@@ -5338,7 +8181,7 @@
           "laosnews.net": 1
         },
         "excluded": {},
-        "unverified_urls": 2,
+        "unverified_urls": 1,
         "largest_publisher": "french.xinhuanet.com",
         "largest_publisher_share": 50.0,
         "tone_without_largest_publisher": -1.13636363636364,
@@ -5364,7 +8207,7 @@
   ],
   "stop_reason": null,
   "quality_alerts": [],
-  "registry_sha256": "632a2e643b93d432da0fc9b0a830b22633fe8bb7d534bc293cb3ef99833e9b01",
+  "registry_sha256": "ae13292f1866d02af7c9f98652db72b07af462370a0b182b0d18c24ad495bf7f",
   "content_reviews_sha256": "5c2a6b69c694ec2303f90088d354138b8954fefaf645f97cdb1acac6406b6dff",
   "sample": "16 fixed files out of 192 per UTC day: 00,03,06,09,12,15,18,21; English and translated streams",
   "grouping": "Exact normalized title + language + UTC observation day; short titles use URL. One median document tone per group.",

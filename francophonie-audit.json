@@ -1,0 +1,6376 @@
+{
+  "audit_date": "2026-11-24",
+  "source_sha256": "9d4630cbc5cbda8e85414c2c2094eedb79712ff2e99daea90d5f45f491a86ba6",
+  "registry_sha256": "632a2e643b93d432da0fc9b0a830b22633fe8bb7d534bc293cb3ef99833e9b01",
+  "classifier": "francoph|frankoph|francof|francotech|phap ngu|french[- ]speaking|франкофон|法语|法語|프랑스어|フランコ|ภาษาฝรั่งเศส",
+  "scope": "Title keyword subset, not exhaustive event tagging. Observation UTC day, not publication day. Exact existing production estimator; no collection or production edits.",
+  "daily": [
+    {
+      "start": "2026-11-01",
+      "end": "2026-11-01",
+      "days": 1,
+      "candidates": 2,
+      "all": {
+        "urls": 2,
+        "groups": 2,
+        "tone": 1.8232608662625496,
+        "positive_share": 50.0,
+        "excluded": {},
+        "languages": {
+          "vie": 1,
+          "kor": 1
+        },
+        "publishers": {
+          "baotintuc.vn": 1,
+          "ohmynews.com": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 2,
+        "groups": 2,
+        "tone": 1.8232608662625496,
+        "positive_share": 50.0,
+        "excluded": {},
+        "languages": {
+          "vie": 1,
+          "kor": 1
+        },
+        "publishers": {
+          "baotintuc.vn": 1,
+          "ohmynews.com": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 15006,
+      "rejected": 24,
+      "missing_titles": 44,
+      "last_ingestion": "2026-11-02T20:20:54.839857+00:00"
+    },
+    {
+      "start": "2026-11-02",
+      "end": "2026-11-02",
+      "days": 1,
+      "candidates": 6,
+      "all": {
+        "urls": 6,
+        "groups": 5,
+        "tone": -2.452262255416295,
+        "positive_share": 20.0,
+        "excluded": {},
+        "languages": {
+          "eng": 4,
+          "vie": 1,
+          "ind": 1
+        },
+        "publishers": {
+          "cambodiantimes.com": 1,
+          "nepalnational.com": 1,
+          "asia.nikkei.com": 1,
+          "kevesko.vn": 1,
+          "antaranews.com": 1,
+          "nbcnews.com": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 6,
+        "groups": 5,
+        "tone": -2.452262255416295,
+        "positive_share": 20.0,
+        "excluded": {},
+        "languages": {
+          "eng": 4,
+          "vie": 1,
+          "ind": 1
+        },
+        "publishers": {
+          "cambodiantimes.com": 1,
+          "nepalnational.com": 1,
+          "asia.nikkei.com": 1,
+          "kevesko.vn": 1,
+          "antaranews.com": 1,
+          "nbcnews.com": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 24941,
+      "rejected": 0,
+      "missing_titles": 40,
+      "last_ingestion": "2026-11-03T20:20:56.224018+00:00"
+    },
+    {
+      "start": "2026-11-03",
+      "end": "2026-11-03",
+      "days": 1,
+      "candidates": 6,
+      "all": {
+        "urls": 6,
+        "groups": 6,
+        "tone": -1.9145151465327968,
+        "positive_share": 16.666666666666668,
+        "excluded": {},
+        "languages": {
+          "fra": 1,
+          "vie": 2,
+          "guj": 1,
+          "kor": 1,
+          "ita": 1
+        },
+        "publishers": {
+          "lecourrier.vn": 1,
+          "tienphong.vn": 1,
+          "voh.com.vn": 1,
+          "divyabhaskar.co.in": 1,
+          "munhwa.com": 1,
+          "zazoom.it": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 6,
+        "groups": 6,
+        "tone": -1.9145151465327968,
+        "positive_share": 16.666666666666668,
+        "excluded": {},
+        "languages": {
+          "fra": 1,
+          "vie": 2,
+          "guj": 1,
+          "kor": 1,
+          "ita": 1
+        },
+        "publishers": {
+          "lecourrier.vn": 1,
+          "tienphong.vn": 1,
+          "voh.com.vn": 1,
+          "divyabhaskar.co.in": 1,
+          "munhwa.com": 1,
+          "zazoom.it": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 27519,
+      "rejected": 50,
+      "missing_titles": 60,
+      "last_ingestion": "2026-11-04T20:21:00.652653+00:00"
+    },
+    {
+      "start": "2026-11-04",
+      "end": "2026-11-04",
+      "days": 1,
+      "candidates": 14,
+      "all": {
+        "urls": 14,
+        "groups": 7,
+        "tone": -2.2194326636613173,
+        "positive_share": 0.0,
+        "excluded": {},
+        "languages": {
+          "eng": 9,
+          "ita": 1,
+          "hrv": 2,
+          "srp": 1,
+          "zho": 1
+        },
+        "publishers": {
+          "clickondetroit.com": 1,
+          "ilmessaggero.it": 1,
+          "index.hr": 2,
+          "ksat.com": 1,
+          "latimes.com": 1,
+          "mercurynews.com": 1,
+          "reporterherald.com": 1,
+          "tanjug.rs": 1,
+          "the-messenger.com": 1,
+          "thestar.com.my": 1,
+          "thetimes-tribune.com": 1,
+          "winnipegfreepress.com": 1,
+          "zaobao.com.sg": 1
+        },
+        "topics": [
+          {
+            "label": "Tourism",
+            "urls": 14
+          },
+          {
+            "label": "Education",
+            "urls": 4
+          },
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 14,
+        "groups": 7,
+        "tone": -2.2194326636613173,
+        "positive_share": 0.0,
+        "excluded": {},
+        "languages": {
+          "eng": 9,
+          "ita": 1,
+          "hrv": 2,
+          "srp": 1,
+          "zho": 1
+        },
+        "publishers": {
+          "clickondetroit.com": 1,
+          "ilmessaggero.it": 1,
+          "index.hr": 2,
+          "ksat.com": 1,
+          "latimes.com": 1,
+          "mercurynews.com": 1,
+          "reporterherald.com": 1,
+          "tanjug.rs": 1,
+          "the-messenger.com": 1,
+          "thestar.com.my": 1,
+          "thetimes-tribune.com": 1,
+          "winnipegfreepress.com": 1,
+          "zaobao.com.sg": 1
+        },
+        "topics": [
+          {
+            "label": "Tourism",
+            "urls": 14
+          },
+          {
+            "label": "Education",
+            "urls": 4
+          },
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 28411,
+      "rejected": 19,
+      "missing_titles": 96,
+      "last_ingestion": "2026-11-05T20:20:57.767406+00:00"
+    },
+    {
+      "start": "2026-11-05",
+      "end": "2026-11-05",
+      "days": 1,
+      "candidates": 6,
+      "all": {
+        "urls": 6,
+        "groups": 6,
+        "tone": -5.391754573971637,
+        "positive_share": 33.333333333333336,
+        "excluded": {},
+        "languages": {
+          "eng": 4,
+          "vie": 1,
+          "fra": 1
+        },
+        "publishers": {
+          "idahopress.com": 1,
+          "vnexpress.net": 1,
+          "cochranetimes.com": 1,
+          "ledevoir.com": 1,
+          "philstar.com": 1,
+          "winnipegfreepress.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 4
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 6,
+        "groups": 6,
+        "tone": -5.391754573971637,
+        "positive_share": 33.333333333333336,
+        "excluded": {},
+        "languages": {
+          "eng": 4,
+          "vie": 1,
+          "fra": 1
+        },
+        "publishers": {
+          "idahopress.com": 1,
+          "vnexpress.net": 1,
+          "cochranetimes.com": 1,
+          "ledevoir.com": 1,
+          "philstar.com": 1,
+          "winnipegfreepress.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 4
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 1,
+        "groups": 1,
+        "tone": -2.64976958525346,
+        "positive_share": 0.0,
+        "excluded": {},
+        "languages": {
+          "fra": 1
+        },
+        "publishers": {
+          "ledevoir.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 28599,
+      "rejected": 53,
+      "missing_titles": 44,
+      "last_ingestion": "2026-11-06T20:20:57.339697+00:00"
+    },
+    {
+      "start": "2026-11-06",
+      "end": "2026-11-06",
+      "days": 1,
+      "candidates": 3,
+      "all": {
+        "urls": 3,
+        "groups": 3,
+        "tone": -4.90493940972918,
+        "positive_share": 0.0,
+        "excluded": {},
+        "languages": {
+          "eng": 2,
+          "zho": 1
+        },
+        "publishers": {
+          "thefrontierpost.com": 1,
+          "asiaone.com": 1,
+          "setn.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 3,
+        "groups": 3,
+        "tone": -4.90493940972918,
+        "positive_share": 0.0,
+        "excluded": {},
+        "languages": {
+          "eng": 2,
+          "zho": 1
+        },
+        "publishers": {
+          "thefrontierpost.com": 1,
+          "asiaone.com": 1,
+          "setn.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 26971,
+      "rejected": 45,
+      "missing_titles": 56,
+      "last_ingestion": "2026-11-07T20:21:01.034330+00:00"
+    },
+    {
+      "start": "2026-11-07",
+      "end": "2026-11-07",
+      "days": 1,
+      "candidates": 0,
+      "all": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": null,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 18089,
+      "rejected": 66,
+      "missing_titles": 62,
+      "last_ingestion": "2026-11-08T20:20:52.226838+00:00"
+    },
+    {
+      "start": "2026-11-08",
+      "end": "2026-11-08",
+      "days": 1,
+      "candidates": 2,
+      "all": {
+        "urls": 2,
+        "groups": 2,
+        "tone": 6.298627925746571,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "eng": 1,
+          "vie": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 1
+        },
+        "topics": [
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 2,
+        "groups": 2,
+        "tone": 6.298627925746571,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "eng": 1,
+          "vie": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 1
+        },
+        "topics": [
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 16547,
+      "rejected": 5,
+      "missing_titles": 49,
+      "last_ingestion": "2026-11-09T20:20:49.259913+00:00"
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-09",
+      "days": 1,
+      "candidates": 4,
+      "all": {
+        "urls": 4,
+        "groups": 4,
+        "tone": 6.082057929906601,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "vie": 2,
+          "rus": 1,
+          "spa": 1
+        },
+        "publishers": {
+          "vov.vn": 1,
+          "baotintuc.vn": 1,
+          "caravan.kz": 1,
+          "prensa-latina.cu": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 1,
+        "groups": 1,
+        "tone": 0.284900284900285,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "spa": 1
+        },
+        "publishers": {
+          "prensa-latina.cu": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 8.014443811575374,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "vie": 2,
+          "rus": 1
+        },
+        "publishers": {
+          "vov.vn": 1,
+          "baotintuc.vn": 1,
+          "caravan.kz": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": -1.9323858816687727,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 24738,
+      "rejected": 24,
+      "missing_titles": 29,
+      "last_ingestion": "2026-11-10T20:20:52.741984+00:00"
+    },
+    {
+      "start": "2026-11-10",
+      "end": "2026-11-10",
+      "days": 1,
+      "candidates": 5,
+      "all": {
+        "urls": 5,
+        "groups": 4,
+        "tone": -5.314180427576092,
+        "positive_share": 25.0,
+        "excluded": {},
+        "languages": {
+          "eng": 4,
+          "hin": 1
+        },
+        "publishers": {
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 5,
+        "groups": 4,
+        "tone": -5.314180427576092,
+        "positive_share": 25.0,
+        "excluded": {},
+        "languages": {
+          "eng": 4,
+          "hin": 1
+        },
+        "publishers": {
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 28776,
+      "rejected": 19,
+      "missing_titles": 46,
+      "last_ingestion": "2026-11-11T20:20:56.753520+00:00"
+    },
+    {
+      "start": "2026-11-11",
+      "end": "2026-11-11",
+      "days": 1,
+      "candidates": 8,
+      "all": {
+        "urls": 8,
+        "groups": 7,
+        "tone": 1.1902519190011658,
+        "positive_share": 71.42857142857143,
+        "excluded": {},
+        "languages": {
+          "ind": 1,
+          "eng": 4,
+          "rus": 1,
+          "fra": 1,
+          "jpn": 1
+        },
+        "publishers": {
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1
+        },
+        "topics": [
+          {
+            "label": "Education",
+            "urls": 5
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 4
+          },
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 8,
+        "groups": 7,
+        "tone": 1.1902519190011658,
+        "positive_share": 71.42857142857143,
+        "excluded": {},
+        "languages": {
+          "ind": 1,
+          "eng": 4,
+          "rus": 1,
+          "fra": 1,
+          "jpn": 1
+        },
+        "publishers": {
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1
+        },
+        "topics": [
+          {
+            "label": "Education",
+            "urls": 5
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 4
+          },
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 28279,
+      "rejected": 10,
+      "missing_titles": 63,
+      "last_ingestion": "2026-11-12T20:21:01.740009+00:00"
+    },
+    {
+      "start": "2026-11-12",
+      "end": "2026-11-12",
+      "days": 1,
+      "candidates": 9,
+      "all": {
+        "urls": 9,
+        "groups": 9,
+        "tone": -1.4538729558800212,
+        "positive_share": 33.333333333333336,
+        "excluded": {},
+        "languages": {
+          "eng": 4,
+          "vie": 1,
+          "fra": 2,
+          "kor": 1,
+          "rus": 1
+        },
+        "publishers": {
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 1,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 5
+          },
+          {
+            "label": "Borders",
+            "urls": 5
+          },
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Education",
+            "urls": 3
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 9,
+        "groups": 9,
+        "tone": -1.4538729558800212,
+        "positive_share": 33.333333333333336,
+        "excluded": {},
+        "languages": {
+          "eng": 4,
+          "vie": 1,
+          "fra": 2,
+          "kor": 1,
+          "rus": 1
+        },
+        "publishers": {
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 1,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 5
+          },
+          {
+            "label": "Borders",
+            "urls": 5
+          },
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Education",
+            "urls": 3
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 28563,
+      "rejected": 43,
+      "missing_titles": 92,
+      "last_ingestion": "2026-11-13T20:21:06.416605+00:00"
+    },
+    {
+      "start": "2026-11-13",
+      "end": "2026-11-13",
+      "days": 1,
+      "candidates": 7,
+      "all": {
+        "urls": 7,
+        "groups": 7,
+        "tone": 2.211477458510457,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "eng": 2,
+          "vie": 1,
+          "fra": 4
+        },
+        "publishers": {
+          "rnanews.com": 2,
+          "baotintuc.vn": 1,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 6
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 3
+          },
+          {
+            "label": "Education",
+            "urls": 3
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 4,
+        "groups": 4,
+        "tone": 0.99560208131892,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "fra": 4
+        },
+        "publishers": {
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 4
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 3.8326446280991733,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "eng": 2,
+          "vie": 1
+        },
+        "publishers": {
+          "rnanews.com": 2,
+          "baotintuc.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 2,
+        "groups": 2,
+        "tone": 1.1388520716878952,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "fra": 2
+        },
+        "publishers": {
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": -1.6211671695887162,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 26924,
+      "rejected": 19,
+      "missing_titles": 71,
+      "last_ingestion": "2026-11-14T20:21:04.995649+00:00"
+    },
+    {
+      "start": "2026-11-14",
+      "end": "2026-11-14",
+      "days": 1,
+      "candidates": 21,
+      "all": {
+        "urls": 21,
+        "groups": 18,
+        "tone": 2.999375561707344,
+        "positive_share": 83.33333333333333,
+        "excluded": {},
+        "languages": {
+          "eng": 2,
+          "vie": 10,
+          "fra": 2,
+          "ind": 4,
+          "bos": 1,
+          "ron": 1,
+          "bul": 1
+        },
+        "publishers": {
+          "thegazette.com": 1,
+          "baodautu.vn": 2,
+          "baomoi.com": 2,
+          "baophapluat.vn": 2,
+          "libe.ma": 1,
+          "tienphong.vn": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "clickorlando.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "moldpres.md": 1,
+          "sggp.org.vn": 2,
+          "sudouest.fr": 1,
+          "vesti.bg": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 11
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 6
+          },
+          {
+            "label": "Education",
+            "urls": 6
+          },
+          {
+            "label": "Borders",
+            "urls": 4
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 8,
+        "groups": 6,
+        "tone": 1.4278245414219284,
+        "positive_share": 66.66666666666667,
+        "excluded": {},
+        "languages": {
+          "eng": 2,
+          "vie": 3,
+          "fra": 2,
+          "ron": 1
+        },
+        "publishers": {
+          "thegazette.com": 1,
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "clickorlando.com": 1,
+          "moldpres.md": 1,
+          "sggp.org.vn": 1,
+          "sudouest.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 8
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          }
+        ]
+      },
+      "other": {
+        "urls": 13,
+        "groups": 12,
+        "tone": 3.7851510718500516,
+        "positive_share": 91.66666666666667,
+        "excluded": {},
+        "languages": {
+          "vie": 7,
+          "ind": 4,
+          "bos": 1,
+          "bul": 1
+        },
+        "publishers": {
+          "baodautu.vn": 2,
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "tienphong.vn": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "sggp.org.vn": 1,
+          "vesti.bg": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 4
+          },
+          {
+            "label": "Education",
+            "urls": 4
+          },
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 2.934550972768297,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "vie": 1,
+          "fra": 1,
+          "ron": 1
+        },
+        "publishers": {
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "moldpres.md": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": -0.7857755101427077,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 18011,
+      "rejected": 34,
+      "missing_titles": 43,
+      "last_ingestion": "2026-11-15T20:20:58.314759+00:00"
+    },
+    {
+      "start": "2026-11-15",
+      "end": "2026-11-15",
+      "days": 1,
+      "candidates": 16,
+      "all": {
+        "urls": 16,
+        "groups": 16,
+        "tone": 1.805959304832484,
+        "positive_share": 81.25,
+        "excluded": {},
+        "languages": {
+          "spa": 3,
+          "vie": 4,
+          "ron": 1,
+          "zho": 1,
+          "eng": 4,
+          "fra": 3
+        },
+        "publishers": {
+          "diariodelsur.com.co": 1,
+          "baotintuc.vn": 1,
+          "bongda24h.vn": 1,
+          "cedarnews.net": 1,
+          "kevesko.vn": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "vovgiaothong.vn": 1,
+          "aol.co.uk": 1,
+          "bfmtv.com": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "prensa-latina.cu": 1,
+          "thailand-business-news.com": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 8
+          },
+          {
+            "label": "Government",
+            "urls": 8
+          },
+          {
+            "label": "Education",
+            "urls": 4
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 4
+          },
+          {
+            "label": "Borders",
+            "urls": 3
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 9,
+        "groups": 9,
+        "tone": 1.417820675744653,
+        "positive_share": 77.77777777777777,
+        "excluded": {},
+        "languages": {
+          "vie": 1,
+          "ron": 1,
+          "zho": 1,
+          "eng": 3,
+          "spa": 2,
+          "fra": 1
+        },
+        "publishers": {
+          "baotintuc.vn": 1,
+          "cedarnews.net": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "aol.co.uk": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "prensa-latina.cu": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 6
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 4
+          },
+          {
+            "label": "Education",
+            "urls": 4
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 4
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 7,
+        "groups": 7,
+        "tone": 2.3049946850882668,
+        "positive_share": 85.71428571428571,
+        "excluded": {},
+        "languages": {
+          "spa": 1,
+          "vie": 3,
+          "fra": 2,
+          "eng": 1
+        },
+        "publishers": {
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "kevesko.vn": 1,
+          "vovgiaothong.vn": 1,
+          "bfmtv.com": 1,
+          "leral.net": 1,
+          "thailand-business-news.com": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 4
+          },
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 1.0200499006469166,
+        "positive_share": 66.66666666666667,
+        "excluded": {},
+        "languages": {
+          "eng": 1,
+          "fra": 2
+        },
+        "publishers": {
+          "northafricapost.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": -0.49903538025578276,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 15501,
+      "rejected": 15,
+      "missing_titles": 25,
+      "last_ingestion": "2026-11-16T20:20:59.157181+00:00"
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-16",
+      "days": 1,
+      "candidates": 16,
+      "all": {
+        "urls": 16,
+        "groups": 13,
+        "tone": 2.0024326049586714,
+        "positive_share": 76.92307692307692,
+        "excluded": {},
+        "languages": {
+          "deu": 2,
+          "vie": 6,
+          "bul": 1,
+          "fra": 4,
+          "rus": 1,
+          "eng": 2
+        },
+        "publishers": {
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "genk.vn": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 11
+          },
+          {
+            "label": "Education",
+            "urls": 6
+          },
+          {
+            "label": "Government",
+            "urls": 5
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 3,
+        "groups": 2,
+        "tone": 2.6253916469083,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "vie": 2,
+          "fra": 1
+        },
+        "publishers": {
+          "genk.vn": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          }
+        ]
+      },
+      "other": {
+        "urls": 13,
+        "groups": 11,
+        "tone": 1.8891673246041936,
+        "positive_share": 72.72727272727273,
+        "excluded": {},
+        "languages": {
+          "deu": 2,
+          "vie": 4,
+          "bul": 1,
+          "fra": 3,
+          "rus": 1,
+          "eng": 2
+        },
+        "publishers": {
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 9
+          },
+          {
+            "label": "Government",
+            "urls": 5
+          },
+          {
+            "label": "Education",
+            "urls": 4
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 2.61021316472283,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "bul": 1,
+          "fra": 2
+        },
+        "publishers": {
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "lnt.ma": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": 0.1132652803544778,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 24938,
+      "rejected": 4,
+      "missing_titles": 80,
+      "last_ingestion": "2026-11-17T20:21:00.829031+00:00"
+    },
+    {
+      "start": "2026-11-17",
+      "end": "2026-11-17",
+      "days": 1,
+      "candidates": 3,
+      "all": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 0.5947129863413754,
+        "positive_share": 66.66666666666667,
+        "excluded": {},
+        "languages": {
+          "eng": 1,
+          "tha": 1,
+          "fra": 1
+        },
+        "publishers": {
+          "cambodiantimes.com": 1,
+          "dailynews.co.th": 1,
+          "voici.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 0.5947129863413754,
+        "positive_share": 66.66666666666667,
+        "excluded": {},
+        "languages": {
+          "eng": 1,
+          "tha": 1,
+          "fra": 1
+        },
+        "publishers": {
+          "cambodiantimes.com": 1,
+          "dailynews.co.th": 1,
+          "voici.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 28379,
+      "rejected": 2,
+      "missing_titles": 37,
+      "last_ingestion": "2026-11-18T20:21:20.714477+00:00"
+    },
+    {
+      "start": "2026-11-18",
+      "end": "2026-11-18",
+      "days": 1,
+      "candidates": 5,
+      "all": {
+        "urls": 5,
+        "groups": 5,
+        "tone": 0.09684196879849005,
+        "positive_share": 40.0,
+        "excluded": {},
+        "languages": {
+          "eng": 5
+        },
+        "publishers": {
+          "cambodiantimes.com": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 5,
+        "groups": 5,
+        "tone": 0.09684196879849005,
+        "positive_share": 40.0,
+        "excluded": {},
+        "languages": {
+          "eng": 5
+        },
+        "publishers": {
+          "cambodiantimes.com": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 1,
+        "groups": 1,
+        "tone": 3.0,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "eng": 1
+        },
+        "publishers": {
+          "rexburgstandardjournal.com": 1
+        },
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 28965,
+      "rejected": 5,
+      "missing_titles": 48,
+      "last_ingestion": "2026-11-19T20:21:02.325328+00:00"
+    },
+    {
+      "start": "2026-11-19",
+      "end": "2026-11-19",
+      "days": 1,
+      "candidates": 4,
+      "all": {
+        "urls": 4,
+        "groups": 4,
+        "tone": 4.76560117188258,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "vie": 2,
+          "fra": 1,
+          "ita": 1
+        },
+        "publishers": {
+          "baomoi.com": 1,
+          "eva.vn": 1,
+          "la1ere.franceinfo.fr": 1,
+          "opinione.it": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 1,
+        "groups": 1,
+        "tone": 1.71428571428571,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "fra": 1
+        },
+        "publishers": {
+          "la1ere.franceinfo.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 5.78270632441487,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "vie": 2,
+          "ita": 1
+        },
+        "publishers": {
+          "baomoi.com": 1,
+          "eva.vn": 1,
+          "opinione.it": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": -1.0171051525322898,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 29351,
+      "rejected": 6,
+      "missing_titles": 65,
+      "last_ingestion": "2026-11-20T20:20:57.863515+00:00"
+    },
+    {
+      "start": "2026-11-20",
+      "end": "2026-11-20",
+      "days": 1,
+      "candidates": 11,
+      "all": {
+        "urls": 7,
+        "groups": 7,
+        "tone": -0.19633729405381564,
+        "positive_share": 42.857142857142854,
+        "excluded": {
+          "known_domestic": 4
+        },
+        "languages": {
+          "eng": 3,
+          "rus": 1,
+          "vie": 1,
+          "tha": 1,
+          "fra": 1
+        },
+        "publishers": {
+          "cambodiantimes.com": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "baomoi.com": 1,
+          "dailynews.co.th": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1
+        },
+        "topics": [
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 7,
+        "groups": 7,
+        "tone": -0.19633729405381564,
+        "positive_share": 42.857142857142854,
+        "excluded": {
+          "known_domestic": 4
+        },
+        "languages": {
+          "eng": 3,
+          "rus": 1,
+          "vie": 1,
+          "tha": 1,
+          "fra": 1
+        },
+        "publishers": {
+          "cambodiantimes.com": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "baomoi.com": 1,
+          "dailynews.co.th": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1
+        },
+        "topics": [
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 27244,
+      "rejected": 126,
+      "missing_titles": 68,
+      "last_ingestion": "2026-11-21T20:20:54.594519+00:00"
+    },
+    {
+      "start": "2026-11-21",
+      "end": "2026-11-21",
+      "days": 1,
+      "candidates": 4,
+      "all": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 2.3385566150177133,
+        "positive_share": 66.66666666666667,
+        "excluded": {
+          "known_domestic": 1
+        },
+        "languages": {
+          "eng": 1,
+          "vie": 2
+        },
+        "publishers": {
+          "bignewsnetwork.com": 1,
+          "baotintuc.vn": 1,
+          "cafebiz.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 3,
+        "groups": 3,
+        "tone": 2.3385566150177133,
+        "positive_share": 66.66666666666667,
+        "excluded": {
+          "known_domestic": 1
+        },
+        "languages": {
+          "eng": 1,
+          "vie": 2
+        },
+        "publishers": {
+          "bignewsnetwork.com": 1,
+          "baotintuc.vn": 1,
+          "cafebiz.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 17925,
+      "rejected": 22,
+      "missing_titles": 40,
+      "last_ingestion": "2026-11-22T20:20:50.360219+00:00"
+    },
+    {
+      "start": "2026-11-22",
+      "end": "2026-11-22",
+      "days": 1,
+      "candidates": 2,
+      "all": {
+        "urls": 1,
+        "groups": 1,
+        "tone": -4.31034482758621,
+        "positive_share": 0.0,
+        "excluded": {
+          "known_domestic": 1
+        },
+        "languages": {
+          "eng": 1
+        },
+        "publishers": {
+          "english.news.cn": 1
+        },
+        "topics": []
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 1,
+        "groups": 1,
+        "tone": -4.31034482758621,
+        "positive_share": 0.0,
+        "excluded": {
+          "known_domestic": 1
+        },
+        "languages": {
+          "eng": 1
+        },
+        "publishers": {
+          "english.news.cn": 1
+        },
+        "topics": []
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0,
+      "files_ok": 16,
+      "errors": 0,
+      "gkg_rows": 15264,
+      "rejected": 10,
+      "missing_titles": 17,
+      "last_ingestion": "2026-11-23T20:20:48.067077+00:00"
+    }
+  ],
+  "windows": {
+    "early": {
+      "start": "2026-11-01",
+      "end": "2026-11-07",
+      "days": 7,
+      "candidates": 37,
+      "all": {
+        "urls": 37,
+        "groups": 29,
+        "tone": -2.851836370427577,
+        "positive_share": 17.24137931034483,
+        "excluded": {},
+        "languages": {
+          "vie": 5,
+          "kor": 2,
+          "eng": 19,
+          "ind": 1,
+          "fra": 2,
+          "guj": 1,
+          "ita": 2,
+          "hrv": 2,
+          "srp": 1,
+          "zho": 2
+        },
+        "publishers": {
+          "baotintuc.vn": 1,
+          "ohmynews.com": 1,
+          "cambodiantimes.com": 1,
+          "nepalnational.com": 1,
+          "asia.nikkei.com": 1,
+          "kevesko.vn": 1,
+          "antaranews.com": 1,
+          "nbcnews.com": 1,
+          "lecourrier.vn": 1,
+          "tienphong.vn": 1,
+          "voh.com.vn": 1,
+          "divyabhaskar.co.in": 1,
+          "munhwa.com": 1,
+          "zazoom.it": 1,
+          "clickondetroit.com": 1,
+          "ilmessaggero.it": 1,
+          "index.hr": 2,
+          "ksat.com": 1,
+          "latimes.com": 1,
+          "mercurynews.com": 1,
+          "reporterherald.com": 1,
+          "tanjug.rs": 1,
+          "the-messenger.com": 1,
+          "thestar.com.my": 1,
+          "thetimes-tribune.com": 1,
+          "winnipegfreepress.com": 2,
+          "zaobao.com.sg": 1,
+          "idahopress.com": 1,
+          "vnexpress.net": 1,
+          "cochranetimes.com": 1,
+          "ledevoir.com": 1,
+          "philstar.com": 1,
+          "thefrontierpost.com": 1,
+          "asiaone.com": 1,
+          "setn.com": 1
+        },
+        "topics": [
+          {
+            "label": "Tourism",
+            "urls": 15
+          },
+          {
+            "label": "Government",
+            "urls": 12
+          },
+          {
+            "label": "Education",
+            "urls": 8
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 8
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 6
+          },
+          {
+            "label": "Borders",
+            "urls": 5
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "other": {
+        "urls": 37,
+        "groups": 29,
+        "tone": -2.851836370427577,
+        "positive_share": 17.24137931034483,
+        "excluded": {},
+        "languages": {
+          "vie": 5,
+          "kor": 2,
+          "eng": 19,
+          "ind": 1,
+          "fra": 2,
+          "guj": 1,
+          "ita": 2,
+          "hrv": 2,
+          "srp": 1,
+          "zho": 2
+        },
+        "publishers": {
+          "baotintuc.vn": 1,
+          "ohmynews.com": 1,
+          "cambodiantimes.com": 1,
+          "nepalnational.com": 1,
+          "asia.nikkei.com": 1,
+          "kevesko.vn": 1,
+          "antaranews.com": 1,
+          "nbcnews.com": 1,
+          "lecourrier.vn": 1,
+          "tienphong.vn": 1,
+          "voh.com.vn": 1,
+          "divyabhaskar.co.in": 1,
+          "munhwa.com": 1,
+          "zazoom.it": 1,
+          "clickondetroit.com": 1,
+          "ilmessaggero.it": 1,
+          "index.hr": 2,
+          "ksat.com": 1,
+          "latimes.com": 1,
+          "mercurynews.com": 1,
+          "reporterherald.com": 1,
+          "tanjug.rs": 1,
+          "the-messenger.com": 1,
+          "thestar.com.my": 1,
+          "thetimes-tribune.com": 1,
+          "winnipegfreepress.com": 2,
+          "zaobao.com.sg": 1,
+          "idahopress.com": 1,
+          "vnexpress.net": 1,
+          "cochranetimes.com": 1,
+          "ledevoir.com": 1,
+          "philstar.com": 1,
+          "thefrontierpost.com": 1,
+          "asiaone.com": 1,
+          "setn.com": 1
+        },
+        "topics": [
+          {
+            "label": "Tourism",
+            "urls": 15
+          },
+          {
+            "label": "Government",
+            "urls": 12
+          },
+          {
+            "label": "Education",
+            "urls": 8
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 8
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 6
+          },
+          {
+            "label": "Borders",
+            "urls": 5
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 1,
+        "groups": 1,
+        "tone": -2.64976958525346,
+        "positive_share": 0.0,
+        "excluded": {},
+        "languages": {
+          "fra": 1
+        },
+        "publishers": {
+          "ledevoir.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": 0.0
+    },
+    "before": {
+      "start": "2026-11-07",
+      "end": "2026-11-13",
+      "days": 7,
+      "candidates": 35,
+      "all": {
+        "urls": 35,
+        "groups": 33,
+        "tone": 0.7998792394083741,
+        "positive_share": 66.66666666666667,
+        "excluded": {},
+        "languages": {
+          "eng": 15,
+          "vie": 5,
+          "rus": 3,
+          "spa": 1,
+          "hin": 1,
+          "ind": 1,
+          "fra": 7,
+          "jpn": 1,
+          "kor": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 1,
+          "vov.vn": 1,
+          "baotintuc.vn": 2,
+          "caravan.kz": 1,
+          "prensa-latina.cu": 1,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 1,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 18
+          },
+          {
+            "label": "Education",
+            "urls": 14
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 13
+          },
+          {
+            "label": "Borders",
+            "urls": 8
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 7
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 5,
+        "groups": 5,
+        "tone": 0.853461722035193,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "spa": 1,
+          "fra": 4
+        },
+        "publishers": {
+          "prensa-latina.cu": 1,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 5
+          },
+          {
+            "label": "Education",
+            "urls": 3
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 30,
+        "groups": 28,
+        "tone": 0.7903109389392993,
+        "positive_share": 60.714285714285715,
+        "excluded": {},
+        "languages": {
+          "eng": 15,
+          "vie": 5,
+          "rus": 3,
+          "hin": 1,
+          "ind": 1,
+          "fra": 3,
+          "jpn": 1,
+          "kor": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 1,
+          "vov.vn": 1,
+          "baotintuc.vn": 2,
+          "caravan.kz": 1,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 1,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 13
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 12
+          },
+          {
+            "label": "Education",
+            "urls": 11
+          },
+          {
+            "label": "Borders",
+            "urls": 7
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 5
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 2,
+        "groups": 2,
+        "tone": 1.1388520716878952,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "fra": 2
+        },
+        "publishers": {
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": 0.009568300469074864
+    },
+    "event": {
+      "start": "2026-11-14",
+      "end": "2026-11-16",
+      "days": 3,
+      "candidates": 53,
+      "all": {
+        "urls": 53,
+        "groups": 47,
+        "tone": 2.31735601813861,
+        "positive_share": 80.85106382978724,
+        "excluded": {},
+        "languages": {
+          "eng": 8,
+          "vie": 20,
+          "fra": 9,
+          "ind": 4,
+          "bos": 1,
+          "ron": 2,
+          "bul": 2,
+          "spa": 3,
+          "zho": 1,
+          "deu": 2,
+          "rus": 1
+        },
+        "publishers": {
+          "thegazette.com": 1,
+          "baodautu.vn": 2,
+          "baomoi.com": 3,
+          "baophapluat.vn": 2,
+          "libe.ma": 1,
+          "tienphong.vn": 2,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "clickorlando.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "moldpres.md": 1,
+          "sggp.org.vn": 2,
+          "sudouest.fr": 1,
+          "vesti.bg": 1,
+          "diariodelsur.com.co": 1,
+          "baotintuc.vn": 1,
+          "bongda24h.vn": 1,
+          "cedarnews.net": 1,
+          "kevesko.vn": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "vovgiaothong.vn": 1,
+          "aol.co.uk": 1,
+          "bfmtv.com": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "prensa-latina.cu": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "genk.vn": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "lnt.ma": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 25
+          },
+          {
+            "label": "Government",
+            "urls": 24
+          },
+          {
+            "label": "Education",
+            "urls": 16
+          },
+          {
+            "label": "Borders",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 9
+          },
+          {
+            "label": "Tourism",
+            "urls": 5
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 20,
+        "groups": 17,
+        "tone": 1.5634186249441204,
+        "positive_share": 76.47058823529412,
+        "excluded": {},
+        "languages": {
+          "eng": 5,
+          "vie": 6,
+          "fra": 4,
+          "ron": 2,
+          "zho": 1,
+          "spa": 2
+        },
+        "publishers": {
+          "thegazette.com": 1,
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "clickorlando.com": 1,
+          "moldpres.md": 1,
+          "sggp.org.vn": 1,
+          "sudouest.fr": 1,
+          "baotintuc.vn": 1,
+          "cedarnews.net": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "aol.co.uk": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "prensa-latina.cu": 1,
+          "genk.vn": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 14
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 8
+          },
+          {
+            "label": "Education",
+            "urls": 8
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 6
+          },
+          {
+            "label": "Borders",
+            "urls": 4
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "other": {
+        "urls": 33,
+        "groups": 30,
+        "tone": 2.744587207615487,
+        "positive_share": 83.33333333333333,
+        "excluded": {},
+        "languages": {
+          "vie": 14,
+          "ind": 4,
+          "bos": 1,
+          "bul": 2,
+          "spa": 1,
+          "fra": 5,
+          "eng": 3,
+          "deu": 2,
+          "rus": 1
+        },
+        "publishers": {
+          "baodautu.vn": 2,
+          "baomoi.com": 2,
+          "baophapluat.vn": 1,
+          "tienphong.vn": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "sggp.org.vn": 1,
+          "vesti.bg": 1,
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "kevesko.vn": 1,
+          "vovgiaothong.vn": 1,
+          "bfmtv.com": 1,
+          "leral.net": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 17
+          },
+          {
+            "label": "Government",
+            "urls": 10
+          },
+          {
+            "label": "Education",
+            "urls": 8
+          },
+          {
+            "label": "Borders",
+            "urls": 5
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 9,
+        "groups": 9,
+        "tone": 2.1882713460460144,
+        "positive_share": 88.88888888888889,
+        "excluded": {},
+        "languages": {
+          "vie": 1,
+          "fra": 5,
+          "ron": 1,
+          "eng": 1,
+          "bul": 1
+        },
+        "publishers": {
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "moldpres.md": 1,
+          "northafricapost.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "lnt.ma": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 7
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": -0.4272311894768772
+    },
+    "summit_only": {
+      "start": "2026-11-15",
+      "end": "2026-11-16",
+      "days": 2,
+      "candidates": 32,
+      "all": {
+        "urls": 32,
+        "groups": 29,
+        "tone": 1.8940335428200852,
+        "positive_share": 79.3103448275862,
+        "excluded": {},
+        "languages": {
+          "spa": 3,
+          "vie": 10,
+          "ron": 1,
+          "zho": 1,
+          "eng": 6,
+          "fra": 7,
+          "deu": 2,
+          "bul": 1,
+          "rus": 1
+        },
+        "publishers": {
+          "diariodelsur.com.co": 1,
+          "baotintuc.vn": 1,
+          "bongda24h.vn": 1,
+          "cedarnews.net": 1,
+          "kevesko.vn": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "vovgiaothong.vn": 1,
+          "aol.co.uk": 1,
+          "bfmtv.com": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "prensa-latina.cu": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "genk.vn": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 19
+          },
+          {
+            "label": "Government",
+            "urls": 13
+          },
+          {
+            "label": "Education",
+            "urls": 10
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 7
+          },
+          {
+            "label": "Borders",
+            "urls": 5
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 12,
+        "groups": 11,
+        "tone": 1.6373790341380434,
+        "positive_share": 81.81818181818181,
+        "excluded": {},
+        "languages": {
+          "vie": 3,
+          "ron": 1,
+          "zho": 1,
+          "eng": 3,
+          "spa": 2,
+          "fra": 2
+        },
+        "publishers": {
+          "baotintuc.vn": 1,
+          "cedarnews.net": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "aol.co.uk": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "prensa-latina.cu": 1,
+          "genk.vn": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 6
+          },
+          {
+            "label": "Government",
+            "urls": 6
+          },
+          {
+            "label": "Education",
+            "urls": 6
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 4
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 20,
+        "groups": 18,
+        "tone": 2.0508779647924444,
+        "positive_share": 77.77777777777777,
+        "excluded": {},
+        "languages": {
+          "spa": 1,
+          "vie": 7,
+          "fra": 5,
+          "eng": 3,
+          "deu": 2,
+          "bul": 1,
+          "rus": 1
+        },
+        "publishers": {
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "kevesko.vn": 1,
+          "vovgiaothong.vn": 1,
+          "bfmtv.com": 1,
+          "leral.net": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 13
+          },
+          {
+            "label": "Government",
+            "urls": 7
+          },
+          {
+            "label": "Education",
+            "urls": 4
+          },
+          {
+            "label": "Borders",
+            "urls": 3
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 6,
+        "groups": 6,
+        "tone": 1.8151315326848734,
+        "positive_share": 83.33333333333333,
+        "excluded": {},
+        "languages": {
+          "eng": 1,
+          "fra": 4,
+          "bul": 1
+        },
+        "publishers": {
+          "northafricapost.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "lnt.ma": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 5
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": -0.15684442197235926
+    },
+    "after": {
+      "start": "2026-11-17",
+      "end": "2026-11-22",
+      "days": 6,
+      "candidates": 29,
+      "all": {
+        "urls": 23,
+        "groups": 23,
+        "tone": 0.9852920630277008,
+        "positive_share": 56.52173913043478,
+        "excluded": {
+          "known_domestic": 6
+        },
+        "languages": {
+          "eng": 11,
+          "tha": 2,
+          "fra": 3,
+          "vie": 5,
+          "ita": 1,
+          "rus": 1
+        },
+        "publishers": {
+          "cambodiantimes.com": 3,
+          "dailynews.co.th": 2,
+          "voici.fr": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2,
+          "baomoi.com": 2,
+          "eva.vn": 1,
+          "la1ere.franceinfo.fr": 1,
+          "opinione.it": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1,
+          "bignewsnetwork.com": 1,
+          "baotintuc.vn": 1,
+          "cafebiz.vn": 1,
+          "english.news.cn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 7
+          },
+          {
+            "label": "Education",
+            "urls": 6
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 6
+          },
+          {
+            "label": "Borders",
+            "urls": 3
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 1,
+        "groups": 1,
+        "tone": 1.71428571428571,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "fra": 1
+        },
+        "publishers": {
+          "la1ere.franceinfo.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 22,
+        "groups": 22,
+        "tone": 0.9521559879705185,
+        "positive_share": 54.54545454545455,
+        "excluded": {
+          "known_domestic": 6
+        },
+        "languages": {
+          "eng": 11,
+          "tha": 2,
+          "fra": 2,
+          "vie": 5,
+          "ita": 1,
+          "rus": 1
+        },
+        "publishers": {
+          "cambodiantimes.com": 3,
+          "dailynews.co.th": 2,
+          "voici.fr": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2,
+          "baomoi.com": 2,
+          "eva.vn": 1,
+          "opinione.it": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1,
+          "bignewsnetwork.com": 1,
+          "baotintuc.vn": 1,
+          "cafebiz.vn": 1,
+          "english.news.cn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 6
+          },
+          {
+            "label": "Education",
+            "urls": 5
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 5
+          },
+          {
+            "label": "Borders",
+            "urls": 3
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 1,
+        "groups": 1,
+        "tone": 3.0,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "eng": 1
+        },
+        "publishers": {
+          "rexburgstandardjournal.com": 1
+        },
+        "topics": []
+      },
+      "observed_tone_difference_without_event": 0.0331360750571823
+    },
+    "same_weekdays_before": {
+      "start": "2026-11-07",
+      "end": "2026-11-09",
+      "days": 3,
+      "candidates": 6,
+      "all": {
+        "urls": 6,
+        "groups": 6,
+        "tone": 6.154247928519924,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "eng": 1,
+          "vie": 3,
+          "rus": 1,
+          "spa": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 1,
+          "vov.vn": 1,
+          "baotintuc.vn": 1,
+          "caravan.kz": 1,
+          "prensa-latina.cu": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 1,
+        "groups": 1,
+        "tone": 0.284900284900285,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "spa": 1
+        },
+        "publishers": {
+          "prensa-latina.cu": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 5,
+        "groups": 5,
+        "tone": 7.328117457243852,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "eng": 1,
+          "vie": 3,
+          "rus": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 1,
+          "vov.vn": 1,
+          "baotintuc.vn": 1,
+          "caravan.kz": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 0,
+        "groups": 0,
+        "tone": null,
+        "positive_share": null,
+        "excluded": {},
+        "languages": {},
+        "publishers": {},
+        "topics": []
+      },
+      "observed_tone_difference_without_event": -1.1738695287239285
+    },
+    "week_before": {
+      "start": "2026-11-08",
+      "end": "2026-11-14",
+      "days": 7,
+      "candidates": 56,
+      "all": {
+        "urls": 56,
+        "groups": 51,
+        "tone": 1.5761720590433046,
+        "positive_share": 72.54901960784314,
+        "excluded": {},
+        "languages": {
+          "eng": 17,
+          "vie": 15,
+          "rus": 3,
+          "spa": 1,
+          "hin": 1,
+          "ind": 5,
+          "fra": 9,
+          "jpn": 1,
+          "kor": 1,
+          "bos": 1,
+          "ron": 1,
+          "bul": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 3,
+          "vov.vn": 1,
+          "baotintuc.vn": 2,
+          "caravan.kz": 1,
+          "prensa-latina.cu": 1,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 2,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baodautu.vn": 2,
+          "baophapluat.vn": 2,
+          "libe.ma": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "clickorlando.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "moldpres.md": 1,
+          "sggp.org.vn": 2,
+          "vesti.bg": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 29
+          },
+          {
+            "label": "Education",
+            "urls": 20
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 19
+          },
+          {
+            "label": "Borders",
+            "urls": 12
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 9
+          },
+          {
+            "label": "Tourism",
+            "urls": 4
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 13,
+        "groups": 11,
+        "tone": 1.1667505326097758,
+        "positive_share": 81.81818181818181,
+        "excluded": {},
+        "languages": {
+          "spa": 1,
+          "fra": 6,
+          "eng": 2,
+          "vie": 3,
+          "ron": 1
+        },
+        "publishers": {
+          "prensa-latina.cu": 1,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "clickorlando.com": 1,
+          "moldpres.md": 1,
+          "sggp.org.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 13
+          },
+          {
+            "label": "Education",
+            "urls": 5
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 4
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 3
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          }
+        ]
+      },
+      "other": {
+        "urls": 43,
+        "groups": 40,
+        "tone": 1.688762978812525,
+        "positive_share": 70.0,
+        "excluded": {},
+        "languages": {
+          "eng": 15,
+          "vie": 12,
+          "rus": 3,
+          "hin": 1,
+          "ind": 5,
+          "fra": 3,
+          "jpn": 1,
+          "kor": 1,
+          "bos": 1,
+          "bul": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 2,
+          "vov.vn": 1,
+          "baotintuc.vn": 2,
+          "caravan.kz": 1,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 2,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "baodautu.vn": 2,
+          "baophapluat.vn": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "sggp.org.vn": 1,
+          "vesti.bg": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 16
+          },
+          {
+            "label": "Government",
+            "urls": 16
+          },
+          {
+            "label": "Education",
+            "urls": 15
+          },
+          {
+            "label": "Borders",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 5
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 5,
+        "groups": 5,
+        "tone": 2.216271412336136,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "fra": 3,
+          "vie": 1,
+          "ron": 1
+        },
+        "publishers": {
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "moldpres.md": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 4
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": -0.11259091976922031
+    },
+    "week_after": {
+      "start": "2026-11-15",
+      "end": "2026-11-21",
+      "days": 7,
+      "candidates": 59,
+      "all": {
+        "urls": 54,
+        "groups": 51,
+        "tone": 1.6058634317452118,
+        "positive_share": 70.58823529411765,
+        "excluded": {
+          "known_domestic": 5
+        },
+        "languages": {
+          "spa": 3,
+          "vie": 15,
+          "ron": 1,
+          "zho": 1,
+          "eng": 16,
+          "fra": 10,
+          "deu": 2,
+          "bul": 1,
+          "rus": 2,
+          "tha": 2,
+          "ita": 1
+        },
+        "publishers": {
+          "diariodelsur.com.co": 1,
+          "baotintuc.vn": 2,
+          "bongda24h.vn": 1,
+          "cedarnews.net": 1,
+          "kevesko.vn": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "vovgiaothong.vn": 1,
+          "aol.co.uk": 1,
+          "bfmtv.com": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "prensa-latina.cu": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 3,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "genk.vn": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1,
+          "cambodiantimes.com": 3,
+          "dailynews.co.th": 2,
+          "voici.fr": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2,
+          "eva.vn": 1,
+          "la1ere.franceinfo.fr": 1,
+          "opinione.it": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1,
+          "bignewsnetwork.com": 1,
+          "cafebiz.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 21
+          },
+          {
+            "label": "Government",
+            "urls": 20
+          },
+          {
+            "label": "Education",
+            "urls": 16
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 13
+          },
+          {
+            "label": "Borders",
+            "urls": 8
+          },
+          {
+            "label": "Tourism",
+            "urls": 4
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 13,
+        "groups": 12,
+        "tone": 1.6437879241503488,
+        "positive_share": 83.33333333333333,
+        "excluded": {},
+        "languages": {
+          "vie": 3,
+          "ron": 1,
+          "zho": 1,
+          "eng": 3,
+          "spa": 2,
+          "fra": 3
+        },
+        "publishers": {
+          "baotintuc.vn": 1,
+          "cedarnews.net": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "aol.co.uk": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "prensa-latina.cu": 1,
+          "genk.vn": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1,
+          "la1ere.franceinfo.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 7
+          },
+          {
+            "label": "Education",
+            "urls": 7
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 6
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 5
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 41,
+        "groups": 39,
+        "tone": 1.5941943571590158,
+        "positive_share": 66.66666666666667,
+        "excluded": {
+          "known_domestic": 5
+        },
+        "languages": {
+          "spa": 1,
+          "vie": 12,
+          "fra": 7,
+          "eng": 13,
+          "deu": 2,
+          "bul": 1,
+          "rus": 2,
+          "tha": 2,
+          "ita": 1
+        },
+        "publishers": {
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "kevesko.vn": 1,
+          "vovgiaothong.vn": 1,
+          "bfmtv.com": 1,
+          "leral.net": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 3,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1,
+          "cambodiantimes.com": 3,
+          "dailynews.co.th": 2,
+          "voici.fr": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2,
+          "eva.vn": 1,
+          "opinione.it": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1,
+          "bignewsnetwork.com": 1,
+          "baotintuc.vn": 1,
+          "cafebiz.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 15
+          },
+          {
+            "label": "Government",
+            "urls": 13
+          },
+          {
+            "label": "Education",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 8
+          },
+          {
+            "label": "Borders",
+            "urls": 6
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 7,
+        "groups": 7,
+        "tone": 1.9843984565870343,
+        "positive_share": 85.71428571428571,
+        "excluded": {},
+        "languages": {
+          "eng": 2,
+          "fra": 4,
+          "bul": 1
+        },
+        "publishers": {
+          "northafricapost.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "lnt.ma": 1,
+          "rexburgstandardjournal.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 5
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": 0.011669074586196038
+    }
+  },
+  "rolling": [
+    {
+      "start": "2026-11-07",
+      "end": "2026-11-13",
+      "days": 7,
+      "candidates": 35,
+      "all": {
+        "urls": 35,
+        "groups": 33,
+        "tone": 0.7998792394083741,
+        "positive_share": 66.66666666666667,
+        "excluded": {},
+        "languages": {
+          "eng": 15,
+          "vie": 5,
+          "rus": 3,
+          "spa": 1,
+          "hin": 1,
+          "ind": 1,
+          "fra": 7,
+          "jpn": 1,
+          "kor": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 1,
+          "vov.vn": 1,
+          "baotintuc.vn": 2,
+          "caravan.kz": 1,
+          "prensa-latina.cu": 1,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 1,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 18
+          },
+          {
+            "label": "Education",
+            "urls": 14
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 13
+          },
+          {
+            "label": "Borders",
+            "urls": 8
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 7
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 5,
+        "groups": 5,
+        "tone": 0.853461722035193,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "spa": 1,
+          "fra": 4
+        },
+        "publishers": {
+          "prensa-latina.cu": 1,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 5
+          },
+          {
+            "label": "Education",
+            "urls": 3
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Borders",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 30,
+        "groups": 28,
+        "tone": 0.7903109389392993,
+        "positive_share": 60.714285714285715,
+        "excluded": {},
+        "languages": {
+          "eng": 15,
+          "vie": 5,
+          "rus": 3,
+          "hin": 1,
+          "ind": 1,
+          "fra": 3,
+          "jpn": 1,
+          "kor": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 1,
+          "vov.vn": 1,
+          "baotintuc.vn": 2,
+          "caravan.kz": 1,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 1,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 13
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 12
+          },
+          {
+            "label": "Education",
+            "urls": 11
+          },
+          {
+            "label": "Borders",
+            "urls": 7
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 5
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 2,
+        "groups": 2,
+        "tone": 1.1388520716878952,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "fra": 2
+        },
+        "publishers": {
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": 0.009568300469074864
+    },
+    {
+      "start": "2026-11-08",
+      "end": "2026-11-14",
+      "days": 7,
+      "candidates": 56,
+      "all": {
+        "urls": 56,
+        "groups": 51,
+        "tone": 1.5761720590433046,
+        "positive_share": 72.54901960784314,
+        "excluded": {},
+        "languages": {
+          "eng": 17,
+          "vie": 15,
+          "rus": 3,
+          "spa": 1,
+          "hin": 1,
+          "ind": 5,
+          "fra": 9,
+          "jpn": 1,
+          "kor": 1,
+          "bos": 1,
+          "ron": 1,
+          "bul": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 3,
+          "vov.vn": 1,
+          "baotintuc.vn": 2,
+          "caravan.kz": 1,
+          "prensa-latina.cu": 1,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 2,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baodautu.vn": 2,
+          "baophapluat.vn": 2,
+          "libe.ma": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "clickorlando.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "moldpres.md": 1,
+          "sggp.org.vn": 2,
+          "vesti.bg": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 29
+          },
+          {
+            "label": "Education",
+            "urls": 20
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 19
+          },
+          {
+            "label": "Borders",
+            "urls": 12
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 9
+          },
+          {
+            "label": "Tourism",
+            "urls": 4
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 13,
+        "groups": 11,
+        "tone": 1.1667505326097758,
+        "positive_share": 81.81818181818181,
+        "excluded": {},
+        "languages": {
+          "spa": 1,
+          "fra": 6,
+          "eng": 2,
+          "vie": 3,
+          "ron": 1
+        },
+        "publishers": {
+          "prensa-latina.cu": 1,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "clickorlando.com": 1,
+          "moldpres.md": 1,
+          "sggp.org.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 13
+          },
+          {
+            "label": "Education",
+            "urls": 5
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 4
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 3
+          },
+          {
+            "label": "Borders",
+            "urls": 3
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          }
+        ]
+      },
+      "other": {
+        "urls": 43,
+        "groups": 40,
+        "tone": 1.688762978812525,
+        "positive_share": 70.0,
+        "excluded": {},
+        "languages": {
+          "eng": 15,
+          "vie": 12,
+          "rus": 3,
+          "hin": 1,
+          "ind": 5,
+          "fra": 3,
+          "jpn": 1,
+          "kor": 1,
+          "bos": 1,
+          "bul": 1
+        },
+        "publishers": {
+          "myanmarnews.net": 1,
+          "baomoi.com": 2,
+          "vov.vn": 1,
+          "baotintuc.vn": 2,
+          "caravan.kz": 1,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 2,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "baodautu.vn": 2,
+          "baophapluat.vn": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "sggp.org.vn": 1,
+          "vesti.bg": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 16
+          },
+          {
+            "label": "Government",
+            "urls": 16
+          },
+          {
+            "label": "Education",
+            "urls": 15
+          },
+          {
+            "label": "Borders",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 5
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 5,
+        "groups": 5,
+        "tone": 2.216271412336136,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "fra": 3,
+          "vie": 1,
+          "ron": 1
+        },
+        "publishers": {
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "moldpres.md": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 4
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": -0.11259091976922031
+    },
+    {
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "days": 7,
+      "candidates": 70,
+      "all": {
+        "urls": 70,
+        "groups": 65,
+        "tone": 1.48742873903131,
+        "positive_share": 73.84615384615384,
+        "excluded": {},
+        "languages": {
+          "vie": 18,
+          "rus": 3,
+          "spa": 4,
+          "eng": 20,
+          "hin": 1,
+          "ind": 5,
+          "fra": 12,
+          "jpn": 1,
+          "kor": 1,
+          "bos": 1,
+          "ron": 2,
+          "bul": 1,
+          "zho": 1
+        },
+        "publishers": {
+          "vov.vn": 1,
+          "baotintuc.vn": 3,
+          "caravan.kz": 1,
+          "prensa-latina.cu": 2,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 2,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baodautu.vn": 2,
+          "baomoi.com": 2,
+          "baophapluat.vn": 2,
+          "libe.ma": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "clickorlando.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "moldpres.md": 1,
+          "sggp.org.vn": 2,
+          "vesti.bg": 1,
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "cedarnews.net": 1,
+          "kevesko.vn": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "vovgiaothong.vn": 1,
+          "aol.co.uk": 1,
+          "bfmtv.com": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "thailand-business-news.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 37
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 27
+          },
+          {
+            "label": "Education",
+            "urls": 24
+          },
+          {
+            "label": "Borders",
+            "urls": 14
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 12
+          },
+          {
+            "label": "Tourism",
+            "urls": 5
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 22,
+        "groups": 20,
+        "tone": 1.2797320970204706,
+        "positive_share": 80.0,
+        "excluded": {},
+        "languages": {
+          "spa": 3,
+          "fra": 7,
+          "eng": 5,
+          "vie": 4,
+          "ron": 2,
+          "zho": 1
+        },
+        "publishers": {
+          "prensa-latina.cu": 2,
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "clickorlando.com": 1,
+          "moldpres.md": 1,
+          "sggp.org.vn": 1,
+          "baotintuc.vn": 1,
+          "cedarnews.net": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "aol.co.uk": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 19
+          },
+          {
+            "label": "Education",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 8
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 7
+          },
+          {
+            "label": "Borders",
+            "urls": 5
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "other": {
+        "urls": 48,
+        "groups": 45,
+        "tone": 1.579738357702794,
+        "positive_share": 71.11111111111111,
+        "excluded": {},
+        "languages": {
+          "vie": 14,
+          "rus": 3,
+          "eng": 15,
+          "hin": 1,
+          "ind": 5,
+          "fra": 5,
+          "jpn": 1,
+          "kor": 1,
+          "bos": 1,
+          "bul": 1,
+          "spa": 1
+        },
+        "publishers": {
+          "vov.vn": 1,
+          "baotintuc.vn": 2,
+          "caravan.kz": 1,
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 2,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "baodautu.vn": 2,
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "sggp.org.vn": 1,
+          "vesti.bg": 1,
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "kevesko.vn": 1,
+          "vovgiaothong.vn": 1,
+          "bfmtv.com": 1,
+          "leral.net": 1,
+          "thailand-business-news.com": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 20
+          },
+          {
+            "label": "Government",
+            "urls": 18
+          },
+          {
+            "label": "Education",
+            "urls": 15
+          },
+          {
+            "label": "Borders",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 4
+          },
+          {
+            "label": "Tourism",
+            "urls": 2
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 8,
+        "groups": 8,
+        "tone": 1.7676883454526788,
+        "positive_share": 87.5,
+        "excluded": {},
+        "languages": {
+          "fra": 5,
+          "vie": 1,
+          "ron": 1,
+          "eng": 1
+        },
+        "publishers": {
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "moldpres.md": 1,
+          "northafricapost.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 7
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": -0.09230961867148402
+    },
+    {
+      "start": "2026-11-10",
+      "end": "2026-11-16",
+      "days": 7,
+      "candidates": 82,
+      "all": {
+        "urls": 82,
+        "groups": 74,
+        "tone": 1.3295440565117764,
+        "positive_share": 72.97297297297297,
+        "excluded": {},
+        "languages": {
+          "eng": 22,
+          "hin": 1,
+          "ind": 5,
+          "rus": 3,
+          "fra": 16,
+          "jpn": 1,
+          "vie": 22,
+          "kor": 1,
+          "bos": 1,
+          "ron": 2,
+          "bul": 2,
+          "spa": 3,
+          "zho": 1,
+          "deu": 2
+        },
+        "publishers": {
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 3,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "baotintuc.vn": 2,
+          "fr.allafrica.com": 2,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baodautu.vn": 2,
+          "baomoi.com": 3,
+          "baophapluat.vn": 2,
+          "libe.ma": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "clickorlando.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "moldpres.md": 1,
+          "sggp.org.vn": 2,
+          "vesti.bg": 1,
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "cedarnews.net": 1,
+          "kevesko.vn": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "vovgiaothong.vn": 1,
+          "aol.co.uk": 1,
+          "bfmtv.com": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "prensa-latina.cu": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "duma.bg": 1,
+          "genk.vn": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "lnt.ma": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 39
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 37
+          },
+          {
+            "label": "Education",
+            "urls": 29
+          },
+          {
+            "label": "Borders",
+            "urls": 15
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 15
+          },
+          {
+            "label": "Tourism",
+            "urls": 6
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 24,
+        "groups": 21,
+        "tone": 1.4552630928250345,
+        "positive_share": 80.95238095238095,
+        "excluded": {},
+        "languages": {
+          "fra": 8,
+          "eng": 5,
+          "vie": 6,
+          "ron": 2,
+          "zho": 1,
+          "spa": 2
+        },
+        "publishers": {
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "clickorlando.com": 1,
+          "moldpres.md": 1,
+          "sggp.org.vn": 1,
+          "baotintuc.vn": 1,
+          "cedarnews.net": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "aol.co.uk": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "prensa-latina.cu": 1,
+          "genk.vn": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 18
+          },
+          {
+            "label": "Education",
+            "urls": 10
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 8
+          },
+          {
+            "label": "Borders",
+            "urls": 4
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "other": {
+        "urls": 58,
+        "groups": 53,
+        "tone": 1.279730853444259,
+        "positive_share": 69.81132075471699,
+        "excluded": {},
+        "languages": {
+          "eng": 17,
+          "hin": 1,
+          "ind": 5,
+          "rus": 3,
+          "fra": 8,
+          "jpn": 1,
+          "vie": 16,
+          "kor": 1,
+          "bos": 1,
+          "bul": 2,
+          "spa": 1,
+          "deu": 2
+        },
+        "publishers": {
+          "malaysiasun.com": 1,
+          "nepalnational.com": 1,
+          "ibtimes.co.uk": 1,
+          "jagran.com": 1,
+          "thestar.com.my": 1,
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 2,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "baotintuc.vn": 1,
+          "baodautu.vn": 2,
+          "baomoi.com": 2,
+          "baophapluat.vn": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "sggp.org.vn": 1,
+          "vesti.bg": 1,
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "kevesko.vn": 1,
+          "vovgiaothong.vn": 1,
+          "bfmtv.com": 1,
+          "leral.net": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 28
+          },
+          {
+            "label": "Government",
+            "urls": 21
+          },
+          {
+            "label": "Education",
+            "urls": 19
+          },
+          {
+            "label": "Borders",
+            "urls": 11
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 7
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 11,
+        "groups": 11,
+        "tone": 1.9974678416172655,
+        "positive_share": 90.9090909090909,
+        "excluded": {},
+        "languages": {
+          "fra": 7,
+          "vie": 1,
+          "ron": 1,
+          "eng": 1,
+          "bul": 1
+        },
+        "publishers": {
+          "fr.allafrica.com": 2,
+          "lesoleil.sn": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "moldpres.md": 1,
+          "northafricapost.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "duma.bg": 1,
+          "lnt.ma": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": 0.04981320306751735
+    },
+    {
+      "start": "2026-11-11",
+      "end": "2026-11-17",
+      "days": 7,
+      "candidates": 80,
+      "all": {
+        "urls": 80,
+        "groups": 73,
+        "tone": 1.6633852171397254,
+        "positive_share": 75.34246575342466,
+        "excluded": {},
+        "languages": {
+          "ind": 5,
+          "eng": 19,
+          "rus": 3,
+          "fra": 17,
+          "jpn": 1,
+          "vie": 22,
+          "kor": 1,
+          "bos": 1,
+          "ron": 2,
+          "bul": 2,
+          "spa": 3,
+          "zho": 1,
+          "deu": 2,
+          "tha": 1
+        },
+        "publishers": {
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 3,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "baotintuc.vn": 2,
+          "fr.allafrica.com": 2,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baodautu.vn": 2,
+          "baomoi.com": 3,
+          "baophapluat.vn": 2,
+          "libe.ma": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "clickorlando.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "moldpres.md": 1,
+          "sggp.org.vn": 2,
+          "vesti.bg": 1,
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "cedarnews.net": 1,
+          "kevesko.vn": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "vovgiaothong.vn": 1,
+          "aol.co.uk": 1,
+          "bfmtv.com": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "prensa-latina.cu": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "duma.bg": 1,
+          "genk.vn": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "lnt.ma": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1,
+          "cambodiantimes.com": 1,
+          "dailynews.co.th": 1,
+          "voici.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 37
+          },
+          {
+            "label": "Government",
+            "urls": 37
+          },
+          {
+            "label": "Education",
+            "urls": 27
+          },
+          {
+            "label": "Borders",
+            "urls": 15
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 15
+          },
+          {
+            "label": "Tourism",
+            "urls": 6
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 24,
+        "groups": 21,
+        "tone": 1.4552630928250345,
+        "positive_share": 80.95238095238095,
+        "excluded": {},
+        "languages": {
+          "fra": 8,
+          "eng": 5,
+          "vie": 6,
+          "ron": 2,
+          "zho": 1,
+          "spa": 2
+        },
+        "publishers": {
+          "fr.allafrica.com": 1,
+          "lesoleil.sn": 1,
+          "ledevoir.com": 1,
+          "sudouest.fr": 2,
+          "thegazette.com": 1,
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "clickorlando.com": 1,
+          "moldpres.md": 1,
+          "sggp.org.vn": 1,
+          "baotintuc.vn": 1,
+          "cedarnews.net": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "aol.co.uk": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "prensa-latina.cu": 1,
+          "genk.vn": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 18
+          },
+          {
+            "label": "Education",
+            "urls": 10
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 8
+          },
+          {
+            "label": "Borders",
+            "urls": 4
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "other": {
+        "urls": 56,
+        "groups": 52,
+        "tone": 1.7474345365745043,
+        "positive_share": 73.07692307692308,
+        "excluded": {},
+        "languages": {
+          "ind": 5,
+          "eng": 14,
+          "rus": 3,
+          "fra": 9,
+          "jpn": 1,
+          "vie": 16,
+          "kor": 1,
+          "bos": 1,
+          "bul": 2,
+          "spa": 1,
+          "deu": 2,
+          "tha": 1
+        },
+        "publishers": {
+          "bola.okezone.com": 1,
+          "english.news.cn": 2,
+          "rapsinews.ru": 1,
+          "lechodemaskinonge.com": 1,
+          "manilatimes.net": 1,
+          "morungexpress.com": 1,
+          "sankei.com": 1,
+          "asia.nikkei.com": 1,
+          "mymotherlode.com": 1,
+          "theshillongtimes.com": 1,
+          "tienphong.vn": 2,
+          "courrierfrontenac.qc.ca": 1,
+          "edaily.co.kr": 1,
+          "journal-news.net": 1,
+          "sb.by": 1,
+          "telerama.fr": 1,
+          "rnanews.com": 2,
+          "baotintuc.vn": 1,
+          "baodautu.vn": 2,
+          "baomoi.com": 2,
+          "baophapluat.vn": 1,
+          "vtv.vn": 1,
+          "antaranews.com": 1,
+          "federalna.ba": 1,
+          "liputan6.com": 3,
+          "sggp.org.vn": 1,
+          "vesti.bg": 1,
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "kevesko.vn": 1,
+          "vovgiaothong.vn": 1,
+          "bfmtv.com": 1,
+          "leral.net": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1,
+          "cambodiantimes.com": 1,
+          "dailynews.co.th": 1,
+          "voici.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 28
+          },
+          {
+            "label": "Government",
+            "urls": 19
+          },
+          {
+            "label": "Education",
+            "urls": 17
+          },
+          {
+            "label": "Borders",
+            "urls": 11
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 7
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 11,
+        "groups": 11,
+        "tone": 1.9974678416172655,
+        "positive_share": 90.9090909090909,
+        "excluded": {},
+        "languages": {
+          "fra": 7,
+          "vie": 1,
+          "ron": 1,
+          "eng": 1,
+          "bul": 1
+        },
+        "publishers": {
+          "fr.allafrica.com": 2,
+          "lesoleil.sn": 1,
+          "baophapluat.vn": 1,
+          "libe.ma": 1,
+          "moldpres.md": 1,
+          "northafricapost.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "duma.bg": 1,
+          "lnt.ma": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 3
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": -0.08404931943477889
+    },
+    {
+      "start": "2026-11-15",
+      "end": "2026-11-21",
+      "days": 7,
+      "candidates": 59,
+      "all": {
+        "urls": 54,
+        "groups": 51,
+        "tone": 1.6058634317452118,
+        "positive_share": 70.58823529411765,
+        "excluded": {
+          "known_domestic": 5
+        },
+        "languages": {
+          "spa": 3,
+          "vie": 15,
+          "ron": 1,
+          "zho": 1,
+          "eng": 16,
+          "fra": 10,
+          "deu": 2,
+          "bul": 1,
+          "rus": 2,
+          "tha": 2,
+          "ita": 1
+        },
+        "publishers": {
+          "diariodelsur.com.co": 1,
+          "baotintuc.vn": 2,
+          "bongda24h.vn": 1,
+          "cedarnews.net": 1,
+          "kevesko.vn": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "vovgiaothong.vn": 1,
+          "aol.co.uk": 1,
+          "bfmtv.com": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "prensa-latina.cu": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 3,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "genk.vn": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1,
+          "cambodiantimes.com": 3,
+          "dailynews.co.th": 2,
+          "voici.fr": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2,
+          "eva.vn": 1,
+          "la1ere.franceinfo.fr": 1,
+          "opinione.it": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1,
+          "bignewsnetwork.com": 1,
+          "cafebiz.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 21
+          },
+          {
+            "label": "Government",
+            "urls": 20
+          },
+          {
+            "label": "Education",
+            "urls": 16
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 13
+          },
+          {
+            "label": "Borders",
+            "urls": 8
+          },
+          {
+            "label": "Tourism",
+            "urls": 4
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 13,
+        "groups": 12,
+        "tone": 1.6437879241503488,
+        "positive_share": 83.33333333333333,
+        "excluded": {},
+        "languages": {
+          "vie": 3,
+          "ron": 1,
+          "zho": 1,
+          "eng": 3,
+          "spa": 2,
+          "fra": 3
+        },
+        "publishers": {
+          "baotintuc.vn": 1,
+          "cedarnews.net": 1,
+          "news.china.com": 1,
+          "northafricapost.com": 1,
+          "vietnam.vnanet.vn": 1,
+          "aol.co.uk": 1,
+          "brandonsun.com": 1,
+          "latribune.fr": 1,
+          "prensa-latina.cu": 1,
+          "genk.vn": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1,
+          "la1ere.franceinfo.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 7
+          },
+          {
+            "label": "Education",
+            "urls": 7
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 6
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 5
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 41,
+        "groups": 39,
+        "tone": 1.5941943571590158,
+        "positive_share": 66.66666666666667,
+        "excluded": {
+          "known_domestic": 5
+        },
+        "languages": {
+          "spa": 1,
+          "vie": 12,
+          "fra": 7,
+          "eng": 13,
+          "deu": 2,
+          "bul": 1,
+          "rus": 2,
+          "tha": 2,
+          "ita": 1
+        },
+        "publishers": {
+          "diariodelsur.com.co": 1,
+          "bongda24h.vn": 1,
+          "kevesko.vn": 1,
+          "vovgiaothong.vn": 1,
+          "bfmtv.com": 1,
+          "leral.net": 1,
+          "thailand-business-news.com": 1,
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 3,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1,
+          "cambodiantimes.com": 3,
+          "dailynews.co.th": 2,
+          "voici.fr": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2,
+          "eva.vn": 1,
+          "opinione.it": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1,
+          "bignewsnetwork.com": 1,
+          "baotintuc.vn": 1,
+          "cafebiz.vn": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 15
+          },
+          {
+            "label": "Government",
+            "urls": 13
+          },
+          {
+            "label": "Education",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 8
+          },
+          {
+            "label": "Borders",
+            "urls": 6
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 7,
+        "groups": 7,
+        "tone": 1.9843984565870343,
+        "positive_share": 85.71428571428571,
+        "excluded": {},
+        "languages": {
+          "eng": 2,
+          "fra": 4,
+          "bul": 1
+        },
+        "publishers": {
+          "northafricapost.com": 1,
+          "latribune.fr": 1,
+          "leral.net": 1,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "lnt.ma": 1,
+          "rexburgstandardjournal.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 5
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": 0.011669074586196038
+    },
+    {
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "days": 7,
+      "candidates": 45,
+      "all": {
+        "urls": 39,
+        "groups": 36,
+        "tone": 1.3525928142805512,
+        "positive_share": 63.888888888888886,
+        "excluded": {
+          "known_domestic": 6
+        },
+        "languages": {
+          "deu": 2,
+          "vie": 11,
+          "bul": 1,
+          "fra": 7,
+          "rus": 2,
+          "eng": 13,
+          "tha": 2,
+          "ita": 1
+        },
+        "publishers": {
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 3,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "genk.vn": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1,
+          "cambodiantimes.com": 3,
+          "dailynews.co.th": 2,
+          "voici.fr": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2,
+          "eva.vn": 1,
+          "la1ere.franceinfo.fr": 1,
+          "opinione.it": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1,
+          "bignewsnetwork.com": 1,
+          "baotintuc.vn": 1,
+          "cafebiz.vn": 1,
+          "english.news.cn": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 13
+          },
+          {
+            "label": "Government",
+            "urls": 12
+          },
+          {
+            "label": "Education",
+            "urls": 12
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 9
+          },
+          {
+            "label": "Borders",
+            "urls": 5
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "event_title": {
+        "urls": 4,
+        "groups": 3,
+        "tone": 2.3216896693674367,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "vie": 2,
+          "fra": 2
+        },
+        "publishers": {
+          "genk.vn": 1,
+          "lnt.ma": 1,
+          "tienphong.vn": 1,
+          "la1ere.franceinfo.fr": 1
+        },
+        "topics": [
+          {
+            "label": "Education",
+            "urls": 3
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Government",
+            "urls": 1
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 1
+          }
+        ]
+      },
+      "other": {
+        "urls": 35,
+        "groups": 33,
+        "tone": 1.2644931001817434,
+        "positive_share": 60.60606060606061,
+        "excluded": {
+          "known_domestic": 6
+        },
+        "languages": {
+          "deu": 2,
+          "vie": 9,
+          "bul": 1,
+          "fra": 5,
+          "rus": 2,
+          "eng": 13,
+          "tha": 2,
+          "ita": 1
+        },
+        "publishers": {
+          "hna.de": 1,
+          "baochinhphu.vn": 1,
+          "baomoi.com": 3,
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "giadinh.suckhoedoisong.vn": 1,
+          "golosarmenii.am": 1,
+          "vietbao.vn": 1,
+          "elysee.fr": 1,
+          "laprovence.com": 1,
+          "merkur.de": 1,
+          "owensoundsuntimes.com": 1,
+          "recorder.ca": 1,
+          "cambodiantimes.com": 3,
+          "dailynews.co.th": 2,
+          "voici.fr": 1,
+          "rexburgstandardjournal.com": 1,
+          "lbc.co.uk": 1,
+          "thestar.com.my": 2,
+          "eva.vn": 1,
+          "opinione.it": 1,
+          "vietnamtribune.com": 1,
+          "argumenti.ru": 1,
+          "ledevoir.com": 1,
+          "travelwires.com": 1,
+          "bignewsnetwork.com": 1,
+          "baotintuc.vn": 1,
+          "cafebiz.vn": 1,
+          "english.news.cn": 1
+        },
+        "topics": [
+          {
+            "label": "Economy & trade",
+            "urls": 11
+          },
+          {
+            "label": "Government",
+            "urls": 11
+          },
+          {
+            "label": "Education",
+            "urls": 9
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 8
+          },
+          {
+            "label": "Borders",
+            "urls": 5
+          },
+          {
+            "label": "Tourism",
+            "urls": 3
+          }
+        ]
+      },
+      "phnom_title": {
+        "urls": 4,
+        "groups": 4,
+        "tone": 2.7076598735421227,
+        "positive_share": 100.0,
+        "excluded": {},
+        "languages": {
+          "bul": 1,
+          "fra": 2,
+          "eng": 1
+        },
+        "publishers": {
+          "duma.bg": 1,
+          "fr.allafrica.com": 1,
+          "lnt.ma": 1,
+          "rexburgstandardjournal.com": 1
+        },
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 2
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 1
+          },
+          {
+            "label": "Tourism",
+            "urls": 1
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ]
+      },
+      "observed_tone_difference_without_event": 0.08809971409880779
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-08T20:20:57.030011+00:00",
+  "generated_at": "2026-12-09T20:20:56.499991+00:00",
   "status": "current",
-  "latest_complete_day": "2026-12-07",
+  "latest_complete_day": "2026-12-08",
   "age_days": 1,
-  "window_start": "2026-12-01",
-  "window_end": "2026-12-07",
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-08",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
@@ -18,24 +18,6 @@
         "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
         "confidence": "low",
         "assessment_status": "estimated"
-      },
-      "kevesko.vn": {
-        "country": null,
-        "estimated_country": null,
-        "publisher_type": null,
-        "evidence_url": null,
-        "evidence_note": null,
-        "confidence": null,
-        "assessment_status": "unknown"
-      },
-      "sudouest.fr": {
-        "country": "FR",
-        "estimated_country": null,
-        "publisher_type": "regional_newspaper",
-        "evidence_url": "https://www.sudouest-publicite.com/mentions-legales/",
-        "evidence_note": "Publisher group legal notice identifies SAPESO in Bordeaux; official group site lists Sud Ouest.",
-        "confidence": "high",
-        "assessment_status": "verified"
       },
       "click.ro": {
         "country": null,
@@ -216,74 +198,103 @@
         "evidence_note": "La page contact du groupe situe Menara Star à Petaling Jaya, Selangor.",
         "confidence": null,
         "assessment_status": "verified"
+      },
+      "baophapluat.vn": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "dailynews.co.th": {
+        "country": "TH",
+        "estimated_country": null,
+        "publisher_type": "newspaper",
+        "evidence_url": "https://www.dailynews.co.th/contact-us/",
+        "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+        "confidence": null,
+        "assessment_status": "verified"
+      },
+      "ohmynews.com": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
       }
     },
-    "tone": -0.8532788001689144,
-    "urls": 26,
-    "groups": 26,
+    "tone": -0.7731783647307957,
+    "urls": 28,
+    "groups": 28,
     "content_review": {
-      "pending": 26
+      "pending": 28
     },
     "publisher_types": {
       "news_aggregator": 5,
-      "unreviewed": 15,
-      "regional_newspaper": 1,
-      "newspaper": 3,
+      "unreviewed": 17,
+      "newspaper": 4,
       "trade_publication": 1,
       "news_agency": 1
     },
     "tone_without_each_language": {
-      "vie": -0.2865039094346062,
-      "fra": -0.6580414111964278,
-      "ron": -1.031554096319815,
-      "ind": -0.7033608724210698,
-      "swe": -0.6969337616994806,
-      "eng": -1.733171553410628,
-      "spa": -0.8361279008936198,
-      "zho": -0.9880964510315062,
-      "slv": -0.7951022598679786
+      "vie": -0.6166538963148805,
+      "ron": -0.9352814005950326,
+      "ind": -0.6313987858739722,
+      "swe": -0.6254477574280564,
+      "fra": -0.5237809887971385,
+      "eng": -1.5330416684730905,
+      "spa": -0.754331219644852,
+      "zho": -0.8950428401428948,
+      "slv": -0.7163445149914804,
+      "tha": -0.7500145486615141,
+      "kor": -0.6608511614743078
     },
     "tone_without_each_publisher": {
-      "baomoi.com": -0.7088371096016525,
-      "kevesko.vn": -0.773449838215557,
-      "sudouest.fr": -0.9266256384501808,
-      "click.ro": -1.031554096319815,
-      "kienthuc.net.vn": -0.8127432855090042,
-      "lampung.viva.co.id": -0.7033608724210698,
-      "thethaovanhoa.vn": -1.0506752582981198,
-      "gp.se": -0.6969337616994806,
-      "lessentiel.lu": -0.6819718857104142,
-      "news4jax.com": -0.7142497790154978,
-      "laosnews.net": -0.8157623721972507,
-      "world.kbs.co.kr": -0.8361279008936198,
-      "thepeninsulaqatar.com": -0.7721836147271114,
-      "baijiahao.baidu.com": -0.9880964510315062,
-      "insideretail.asia": -1.231159952175671,
-      "thanhnien.vn": -0.7109957623386622,
-      "tuoitre.vn": -0.704900446472249,
-      "vecer.com": -0.7951022598679786,
-      "french.xinhuanet.com": -0.7716204784914605,
-      "eturbonews.com": -0.9537082947171074,
-      "soha.vn": -0.8143876398024458,
-      "eurasiareview.com": -0.9590711899606874,
-      "thestar.com.my": -1.1588385236042427
+      "baomoi.com": -0.72867099632385,
+      "click.ro": -0.9352814005950326,
+      "kienthuc.net.vn": -0.7326787979924301,
+      "lampung.viva.co.id": -0.6313987858739722,
+      "thethaovanhoa.vn": -0.9529861802045742,
+      "gp.se": -0.6254477574280564,
+      "lessentiel.lu": -0.6115941685492912,
+      "news4jax.com": -0.6414811067947389,
+      "laosnews.net": -0.7323862438770969,
+      "world.kbs.co.kr": -0.754331219644852,
+      "thepeninsulaqatar.com": -0.6951235472684553,
+      "baijiahao.baidu.com": -0.8950428401428948,
+      "insideretail.asia": -1.120101637498603,
+      "thanhnien.vn": -0.6384681283902616,
+      "tuoitre.vn": -0.6328243174028418,
+      "vecer.com": -0.7163445149914804,
+      "french.xinhuanet.com": -0.6946021248280378,
+      "eturbonews.com": -0.8632019546665997,
+      "soha.vn": -0.7342013482641352,
+      "eurasiareview.com": -0.8681675984106553,
+      "thestar.com.my": -1.0531373517843174,
+      "baophapluat.vn": -0.8789750942887263,
+      "dailynews.co.th": -0.7500145486615141,
+      "ohmynews.com": -0.6608511614743078
     },
-    "positive_share": 34.61538461538461,
+    "positive_share": 35.714285714285715,
     "languages": {
       "vie": 9,
-      "fra": 3,
       "ron": 1,
       "ind": 1,
       "swe": 1,
+      "fra": 2,
       "eng": 8,
       "spa": 1,
       "zho": 1,
-      "slv": 1
+      "slv": 1,
+      "tha": 1,
+      "kor": 2
     },
     "publishers": {
       "baomoi.com": 3,
-      "kevesko.vn": 1,
-      "sudouest.fr": 1,
       "click.ro": 1,
       "kienthuc.net.vn": 1,
       "lampung.viva.co.id": 1,
@@ -303,38 +314,76 @@
       "eturbonews.com": 1,
       "soha.vn": 1,
       "eurasiareview.com": 1,
-      "thestar.com.my": 1
+      "thestar.com.my": 1,
+      "baophapluat.vn": 1,
+      "dailynews.co.th": 1,
+      "ohmynews.com": 2
     },
     "excluded": {
-      "known_domestic": 9
+      "known_domestic": 10
     },
-    "unverified_urls": 20,
+    "unverified_urls": 22,
     "largest_publisher": "baomoi.com",
-    "largest_publisher_share": 11.538461538461538,
-    "tone_without_largest_publisher": -0.7088371096016525,
+    "largest_publisher_share": 10.714285714285714,
+    "tone_without_largest_publisher": -0.72867099632385,
     "topics": [
       {
         "label": "Government",
-        "urls": 5
-      },
-      {
-        "label": "Conflict & violence",
-        "urls": 5
+        "urls": 7
       },
       {
         "label": "Borders",
-        "urls": 4
+        "urls": 6
+      },
+      {
+        "label": "Conflict & violence",
+        "urls": 6
       },
       {
         "label": "Economy & trade",
-        "urls": 3
+        "urls": 5
       },
       {
         "label": "Education",
-        "urls": 3
+        "urls": 4
       }
     ],
     "headlines": [
+      {
+        "day": "2026-12-08",
+        "title": "캄보디아 \"태국군 불법 점령, 피란민 2만명 귀향 못 해\"",
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292411&PAGE_CD=N0002&CMPT_CD=M0117",
+        "host": "ohmynews.com",
+        "language": "kor"
+      },
+      {
+        "day": "2026-12-08",
+        "title": "캄보디아가 전 세계에 밝힌 빗물 해법 - 오마이뉴스",
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292364&CMPT_CD=M0153",
+        "host": "ohmynews.com",
+        "language": "kor"
+      },
+      {
+        "day": "2026-12-08",
+        "title": "'รมว.กห.'โต้'สส.กังฟู' ซัดอย่าสร้างกระแส 'หาแสง'จากชายแดน'ไทย-กัมพูชา'",
+        "url": "https://www.dailynews.co.th/news/6423248/",
+        "host": "dailynews.co.th",
+        "language": "tha"
+      },
+      {
+        "day": "2026-12-08",
+        "title": "Các nhóm mặt hàng có thế mạnh xuất nhập khẩu với Campuchia",
+        "url": "https://baophapluat.vn/cac-nhom-mat-hang-co-the-manh-xuat-nhap-khau-voi-campuchia.html",
+        "host": "baophapluat.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-12-08",
+        "title": "Bộ CHQS tỉnh Tây Ninh khám bệnh, cấp thuốc, tặng quà quân và dân Campuchia",
+        "url": "https://baomoi.com/bo-chqs-tinh-tay-ninh-kham-benh-cap-thuoc-tang-qua-quan-va-dan-campuchia-c56706810.epi",
+        "host": "baomoi.com",
+        "language": "vie"
+      },
       {
         "day": "2026-12-07",
         "title": "Chinese and Cambodian navies rescue fisherman during joint Golden Dragon exercise",
@@ -383,41 +432,6 @@
         "url": "https://vecer.com/kronika/selenda-grande-smrt-prometna-nesreca-10501868",
         "host": "vecer.com",
         "language": "slv"
-      },
-      {
-        "day": "2026-12-04",
-        "title": "Ông Hun Sen công bố số tiền Campuchia mua vũ khí",
-        "url": "https://tuoitre.vn/ong-hun-sen-cong-bo-so-tien-campuchia-mua-vu-khi-100261204214234768.htm",
-        "host": "tuoitre.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-12-04",
-        "title": "26 năm tìm kiếm hài cốt liệt sĩ Việt Nam ở Campuchia: Chạy đua với thời gian",
-        "url": "https://thanhnien.vn/26-nam-tim-kiem-hai-cot-liet-si-viet-nam-o-campuchia-chay-dua-voi-thoi-gian-18526120408480789.htm",
-        "host": "thanhnien.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-12-04",
-        "title": "DFI partners with Carrefour to expand supermarket offerings in Cambodia",
-        "url": "https://insideretail.asia/2026/12/04/dfi-partners-with-carrefour-to-expand-supermarket-offerings-in-cambodia/",
-        "host": "insideretail.asia",
-        "language": "eng"
-      },
-      {
-        "day": "2026-12-04",
-        "title": "第十一届世界潮商大会在柬埔寨举行",
-        "url": "https://baijiahao.baidu.com/s?id=1883607279151272845",
-        "host": "baijiahao.baidu.com",
-        "language": "zho"
-      },
-      {
-        "day": "2026-12-04",
-        "title": "Cambodia opens new peace museum shaped like a landmine to highlight UXO risks",
-        "url": "http://thepeninsulaqatar.com/article/04/12/2026/cambodia-opens-new-peace-museum-shaped-like-a-landmine-to-highlight-uxo-risks",
-        "host": "thepeninsulaqatar.com",
-        "language": "eng"
       }
     ]
   },
@@ -8344,6 +8358,156 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-12-08",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 27120,
+      "rejected": 18,
+      "missing_titles": 108,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "publisher_details": {
+          "baomoi.com": {
+            "country": null,
+            "estimated_country": "VN",
+            "publisher_type": "news_aggregator",
+            "evidence_url": "https://baomoi.com/",
+            "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+            "confidence": "low",
+            "assessment_status": "estimated"
+          },
+          "baophapluat.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "dailynews.co.th": {
+            "country": "TH",
+            "estimated_country": null,
+            "publisher_type": "newspaper",
+            "evidence_url": "https://www.dailynews.co.th/contact-us/",
+            "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+            "confidence": null,
+            "assessment_status": "verified"
+          },
+          "ohmynews.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
+        "tone": -0.16819112176202405,
+        "urls": 5,
+        "groups": 5,
+        "content_review": {
+          "pending": 5
+        },
+        "publisher_types": {
+          "news_aggregator": 1,
+          "unreviewed": 3,
+          "newspaper": 1
+        },
+        "tone_without_each_language": {
+          "vie": -1.9551551375772267,
+          "tha": 0.13941144744781997,
+          "kor": 1.20863613510672
+        },
+        "tone_without_each_publisher": {
+          "baomoi.com": -0.9455330198495876,
+          "baophapluat.vn": -0.7310722355358625,
+          "dailynews.co.th": 0.13941144744781997,
+          "ohmynews.com": 1.20863613510672
+        },
+        "positive_share": 60.0,
+        "languages": {
+          "vie": 2,
+          "tha": 1,
+          "kor": 2
+        },
+        "publishers": {
+          "baomoi.com": 1,
+          "baophapluat.vn": 1,
+          "dailynews.co.th": 1,
+          "ohmynews.com": 2
+        },
+        "excluded": {
+          "known_domestic": 2
+        },
+        "unverified_urls": 4,
+        "largest_publisher": "ohmynews.com",
+        "largest_publisher_share": 40.0,
+        "tone_without_largest_publisher": 1.20863613510672,
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Economy & trade",
+            "urls": 2
+          },
+          {
+            "label": "Borders",
+            "urls": 2
+          },
+          {
+            "label": "Conflict & violence",
+            "urls": 2
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ],
+        "headlines": [
+          {
+            "day": "2026-12-08",
+            "title": "캄보디아 \"태국군 불법 점령, 피란민 2만명 귀향 못 해\"",
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292411&PAGE_CD=N0002&CMPT_CD=M0117",
+            "host": "ohmynews.com",
+            "language": "kor"
+          },
+          {
+            "day": "2026-12-08",
+            "title": "캄보디아가 전 세계에 밝힌 빗물 해법 - 오마이뉴스",
+            "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292364&CMPT_CD=M0153",
+            "host": "ohmynews.com",
+            "language": "kor"
+          },
+          {
+            "day": "2026-12-08",
+            "title": "'รมว.กห.'โต้'สส.กังฟู' ซัดอย่าสร้างกระแส 'หาแสง'จากชายแดน'ไทย-กัมพูชา'",
+            "url": "https://www.dailynews.co.th/news/6423248/",
+            "host": "dailynews.co.th",
+            "language": "tha"
+          },
+          {
+            "day": "2026-12-08",
+            "title": "Các nhóm mặt hàng có thế mạnh xuất nhập khẩu với Campuchia",
+            "url": "https://baophapluat.vn/cac-nhom-mat-hang-co-the-manh-xuat-nhap-khau-voi-campuchia.html",
+            "host": "baophapluat.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-12-08",
+            "title": "Bộ CHQS tỉnh Tây Ninh khám bệnh, cấp thuốc, tặng quà quân và dân Campuchia",
+            "url": "https://baomoi.com/bo-chqs-tinh-tay-ninh-kham-benh-cap-thuoc-tang-qua-quan-va-dan-campuchia-c56706810.epi",
+            "host": "baomoi.com",
+            "language": "vie"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -8386,36 +8550,36 @@
       {
         "dimension": "language",
         "name": "eng",
-        "tone_without": -1.733171553410628,
-        "absolute_change": 0.8798927532417136,
-        "sign_reversal": false
-      },
-      {
-        "dimension": "language",
-        "name": "vie",
-        "tone_without": -0.2865039094346062,
-        "absolute_change": 0.5667748907343082,
+        "tone_without": -1.5330416684730905,
+        "absolute_change": 0.7598633037422948,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "insideretail.asia",
-        "tone_without": -1.231159952175671,
-        "absolute_change": 0.37788115200675665,
+        "tone_without": -1.120101637498603,
+        "absolute_change": 0.3469232727678073,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "thestar.com.my",
-        "tone_without": -1.1588385236042427,
-        "absolute_change": 0.3055597234353282,
+        "tone_without": -1.0531373517843174,
+        "absolute_change": 0.27995898705352174,
+        "sign_reversal": false
+      },
+      {
+        "dimension": "language",
+        "name": "fra",
+        "tone_without": -0.5237809887971385,
+        "absolute_change": 0.24939737593365718,
         "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "thethaovanhoa.vn",
-        "tone_without": -1.0506752582981198,
-        "absolute_change": 0.19739645812920537,
+        "tone_without": -0.9529861802045742,
+        "absolute_change": 0.17980781547377844,
         "sign_reversal": false
       }
     ],

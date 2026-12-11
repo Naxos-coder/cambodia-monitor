@@ -14608,6 +14608,342 @@
         }
       },
       {
+        "month": "2023-04",
+        "as_of": "2023-04-15",
+        "value": 57.686201073547466,
+        "window_start": "2023-03-19",
+        "complete_days": 26,
+        "groups": 202,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 416
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-16",
+        "value": 57.56457384483117,
+        "window_start": "2023-03-20",
+        "complete_days": 26,
+        "groups": 204,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 416
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-17",
+        "value": 58.136185975998245,
+        "window_start": "2023-03-21",
+        "complete_days": 26,
+        "groups": 199,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 416
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-18",
+        "value": 56.635829611900164,
+        "window_start": "2023-03-22",
+        "complete_days": 26,
+        "groups": 196,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 416
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-19",
+        "value": 57.07861353071748,
+        "window_start": "2023-03-23",
+        "complete_days": 27,
+        "groups": 205,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 432
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-20",
+        "value": 56.82160207412048,
+        "window_start": "2023-03-24",
+        "complete_days": 28,
+        "groups": 219,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-21",
+        "value": 57.41840610163543,
+        "window_start": "2023-03-25",
+        "complete_days": 28,
+        "groups": 228,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-22",
+        "value": 57.28147092042127,
+        "window_start": "2023-03-26",
+        "complete_days": 28,
+        "groups": 222,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-23",
+        "value": 57.85717150963529,
+        "window_start": "2023-03-27",
+        "complete_days": 28,
+        "groups": 213,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-24",
+        "value": 57.207738836407344,
+        "window_start": "2023-03-28",
+        "complete_days": 28,
+        "groups": 208,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-25",
+        "value": 56.641997092924846,
+        "window_start": "2023-03-29",
+        "complete_days": 28,
+        "groups": 214,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-26",
+        "value": 58.22141070272814,
+        "window_start": "2023-03-30",
+        "complete_days": 28,
+        "groups": 272,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-27",
+        "value": 58.01238849965758,
+        "window_start": "2023-03-31",
+        "complete_days": 28,
+        "groups": 295,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-28",
+        "value": 57.86542449119576,
+        "window_start": "2023-04-01",
+        "complete_days": 28,
+        "groups": 297,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-29",
+        "value": 57.850230659611704,
+        "window_start": "2023-04-02",
+        "complete_days": 28,
+        "groups": 306,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-04",
+        "as_of": "2023-04-30",
+        "value": 57.418108480360715,
+        "window_start": "2023-04-03",
+        "complete_days": 28,
+        "groups": 311,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-01",
+        "value": 57.35981690793877,
+        "window_start": "2023-04-04",
+        "complete_days": 28,
+        "groups": 316,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-02",
+        "value": 57.24406885581457,
+        "window_start": "2023-04-05",
+        "complete_days": 28,
+        "groups": 331,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-03",
+        "value": 57.208470773229536,
+        "window_start": "2023-04-06",
+        "complete_days": 28,
+        "groups": 336,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-04",
+        "value": 56.93073300340692,
+        "window_start": "2023-04-07",
+        "complete_days": 28,
+        "groups": 336,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-05",
+        "value": 56.97248323708108,
+        "window_start": "2023-04-08",
+        "complete_days": 28,
+        "groups": 337,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-06",
+        "value": 58.47066965862017,
+        "window_start": "2023-04-09",
+        "complete_days": 28,
+        "groups": 348,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-07",
+        "value": 58.63596207973879,
+        "window_start": "2023-04-10",
+        "complete_days": 28,
+        "groups": 350,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-08",
+        "value": 59.84141113669866,
+        "window_start": "2023-04-11",
+        "complete_days": 28,
+        "groups": 384,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-09",
+        "value": 59.60661674822236,
+        "window_start": "2023-04-12",
+        "complete_days": 28,
+        "groups": 401,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-10",
+        "value": 59.816512793528176,
+        "window_start": "2023-04-13",
+        "complete_days": 28,
+        "groups": 437,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-11",
+        "value": 60.00549205028673,
+        "window_start": "2023-04-14",
+        "complete_days": 28,
+        "groups": 450,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-12",
+        "value": 60.01385796137935,
+        "window_start": "2023-04-15",
+        "complete_days": 28,
+        "groups": 473,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
         "month": "2026-10",
         "as_of": "2026-10-21",
         "value": null,
@@ -15794,14 +16130,26 @@
       },
       {
         "month": "2023-04",
-        "as_of": "2023-04-14",
-        "value": 56.69347915015724,
-        "window_start": "2023-03-18",
-        "complete_days": 26,
-        "groups": 202,
+        "as_of": "2023-04-30",
+        "value": 57.418108480360715,
+        "window_start": "2023-04-03",
+        "complete_days": 28,
+        "groups": 311,
         "reasons": [],
         "filter_versions": {
-          "headline-geography-v2-2026-12-11": 416
+          "headline-geography-v2-2026-12-11": 448
+        }
+      },
+      {
+        "month": "2023-05",
+        "as_of": "2023-05-12",
+        "value": 60.01385796137935,
+        "window_start": "2023-04-15",
+        "complete_days": 28,
+        "groups": 473,
+        "reasons": [],
+        "filter_versions": {
+          "headline-geography-v2-2026-12-11": 448
         }
       },
       {
@@ -15849,9 +16197,9 @@
     "status": "in_progress",
     "start": "2019-09-23",
     "end": "2026-10-20",
-    "files_ok": 20185,
+    "files_ok": 20633,
     "expected_files": 41360,
-    "complete_days": 1204,
+    "complete_days": 1232,
     "expected_days": 2585,
     "errors": 628,
     "stop_reason": "checkpoint",

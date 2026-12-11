@@ -1,6 +1,6 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-11T00:14:04.291401+00:00",
+  "generated_at": "2026-12-11T01:12:39.838250+00:00",
   "status": "current",
   "latest_complete_day": "2026-12-09",
   "age_days": 2,
@@ -8613,6 +8613,3132 @@
     "trace_retention_days": 30,
     "trace_scope": "First 100 rows per rejection reason per file (maximum 500), not a representative sample; raw malformed rows are not stored.",
     "counts": {}
+  },
+  "media_index": {
+    "version": "observed-media-tone-28d-v0.1",
+    "window_start": "2026-11-12",
+    "window_end": "2026-12-09",
+    "complete_days": 28,
+    "status": "available",
+    "unavailability_reasons": [],
+    "quality_days": [],
+    "value": 58.82314456468883,
+    "dated_calculation": 58.82314456468883,
+    "label": "Rather positive",
+    "summary": {
+      "publisher_details": {
+        "asia.nikkei.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "mymotherlode.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "theshillongtimes.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "tienphong.vn": {
+          "country": "VN",
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": "https://tienphong.vn/thu-tuong-le-minh-hung-chao-quoc-vuong-va-hoang-thai-hau-campuchia-post1884001.tpo",
+          "evidence_note": "En-tête : adresse de la rédaction à Hanoi.",
+          "confidence": null,
+          "assessment_status": "verified"
+        },
+        "courrierfrontenac.qc.ca": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "edaily.co.kr": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "journal-news.net": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "sb.by": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "telerama.fr": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "rnanews.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "baotintuc.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "fr.allafrica.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "lesoleil.sn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "ledevoir.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "sudouest.fr": {
+          "country": "FR",
+          "estimated_country": null,
+          "publisher_type": "regional_newspaper",
+          "evidence_url": "https://www.sudouest-publicite.com/mentions-legales/",
+          "evidence_note": "Publisher group legal notice identifies SAPESO in Bordeaux; official group site lists Sud Ouest.",
+          "confidence": "high",
+          "assessment_status": "verified"
+        },
+        "thegazette.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "baodautu.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "baomoi.com": {
+          "country": null,
+          "estimated_country": "VN",
+          "publisher_type": "news_aggregator",
+          "evidence_url": "https://baomoi.com/",
+          "evidence_note": "Vietnamese-language aggregation and Vietnam-focused sections observed. Vietnam is a working assessment, not verified legal headquarters.",
+          "confidence": "low",
+          "assessment_status": "estimated"
+        },
+        "baophapluat.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "libe.ma": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "vtv.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "antaranews.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "clickorlando.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "federalna.ba": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "liputan6.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "moldpres.md": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "sggp.org.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "vesti.bg": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "diariodelsur.com.co": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "bongda24h.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "cedarnews.net": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "kevesko.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "news.china.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "northafricapost.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "vietnam.vnanet.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "vovgiaothong.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "aol.co.uk": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "bfmtv.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "brandonsun.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "latribune.fr": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "leral.net": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "prensa-latina.cu": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "thailand-business-news.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "hna.de": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "baochinhphu.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "duma.bg": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "genk.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "giadinh.suckhoedoisong.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "golosarmenii.am": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "lnt.ma": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "vietbao.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "elysee.fr": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "laprovence.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "merkur.de": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "owensoundsuntimes.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "recorder.ca": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "cambodiantimes.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "dailynews.co.th": {
+          "country": "TH",
+          "estimated_country": null,
+          "publisher_type": "newspaper",
+          "evidence_url": "https://www.dailynews.co.th/contact-us/",
+          "evidence_note": "La page contact indique une adresse à Lak Si, Bangkok.",
+          "confidence": null,
+          "assessment_status": "verified"
+        },
+        "voici.fr": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "rexburgstandardjournal.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "lbc.co.uk": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "thestar.com.my": {
+          "country": "MY",
+          "estimated_country": null,
+          "publisher_type": "newspaper",
+          "evidence_url": "https://www.thestar.com.my/ContactUs/",
+          "evidence_note": "La page contact du groupe situe Menara Star à Petaling Jaya, Selangor.",
+          "confidence": null,
+          "assessment_status": "verified"
+        },
+        "eva.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "la1ere.franceinfo.fr": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "opinione.it": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "vietnamtribune.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "argumenti.ru": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "travelwires.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "bignewsnetwork.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "cafebiz.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "english.news.cn": {
+          "country": "CN",
+          "estimated_country": null,
+          "publisher_type": "news_agency_portal",
+          "evidence_url": "https://english.news.cn/20260610/3dc340f2e64d43c9bc6e48d9ec939aac/c.html",
+          "evidence_note": "La page About Us situe Xinhuanet à Beijing et identifie son lien avec Xinhua.",
+          "confidence": null,
+          "assessment_status": "verified"
+        },
+        "vov.vn": {
+          "country": "VN",
+          "estimated_country": null,
+          "publisher_type": "broadcaster_news_portal",
+          "evidence_url": "https://vov.vn/",
+          "evidence_note": "Le pied de page situe la rédaction au 37 Bà Triệu à Hanoi et nomme Voice of Vietnam comme organisme de tutelle.",
+          "confidence": null,
+          "assessment_status": "verified"
+        },
+        "vietstock.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "japanherald.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "southeastasiapost.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "serbian.cri.cn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "vietnamnet.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "parisstaronline.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "eng.chinamil.com.cn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "laosnews.net": {
+          "country": null,
+          "estimated_country": "AE",
+          "publisher_type": "news_aggregator",
+          "evidence_url": "https://www.laosnews.net/about",
+          "evidence_note": "Indexed official About page identifies UAE-incorporated Big News Network, Australian ownership and UK administrator. Full page inaccessible in this review; estimate refers to legal owner, not Laos readership.",
+          "confidence": "medium",
+          "assessment_status": "estimated"
+        },
+        "nypost.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "unternehmen-heute.de": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "freemalaysiatoday.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "ilfattoquotidiano.it": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "zazoom.it": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "agroinformacion.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "en.people.cn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "soha.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "orientaldaily.com.my": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "malaysiasun.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "franceinfo.fr": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "ici.fr": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "chinapress.com.my": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "thanhtra.com.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "insideretail.asia": {
+          "country": "AU",
+          "estimated_country": null,
+          "publisher_type": "trade_publication",
+          "evidence_url": "https://insideretail.asia/2023/09/27/inside-retail-launches-us-edition-expands-team/",
+          "evidence_note": "Publisher identifies Sydney-based Octomedia; international newsroom. Country describes publisher, not all authors or audience.",
+          "confidence": "high",
+          "assessment_status": "verified"
+        },
+        "20minutes.fr": {
+          "country": "FR",
+          "estimated_country": null,
+          "publisher_type": "newspaper",
+          "evidence_url": "https://visions.20minutes.fr/mentions-legales.html",
+          "evidence_note": "Official publisher subsite identifies 20 Minutes France SAS and French headquarters; address dated, country supported.",
+          "confidence": "high",
+          "assessment_status": "verified"
+        },
+        "click.ro": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "kienthuc.net.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "lampung.viva.co.id": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "thethaovanhoa.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "gp.se": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "lessentiel.lu": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "news4jax.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "world.kbs.co.kr": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "thepeninsulaqatar.com": {
+          "country": "QA",
+          "estimated_country": null,
+          "publisher_type": "newspaper",
+          "evidence_url": "https://thepeninsulaqatar.com/about-us",
+          "evidence_note": "Publisher describes itself as a Qatar daily and identifies Dar Al-Sharq.",
+          "confidence": "high",
+          "assessment_status": "verified"
+        },
+        "baijiahao.baidu.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "thanhnien.vn": {
+          "country": "VN",
+          "estimated_country": null,
+          "publisher_type": "newspaper",
+          "evidence_url": "https://thanhnien.vn/thong-tin-toa-soan.html",
+          "evidence_note": "La page de la rédaction indique son adresse principale à Ho Chi Minh Ville.",
+          "confidence": null,
+          "assessment_status": "verified"
+        },
+        "tuoitre.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "vecer.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "french.xinhuanet.com": {
+          "country": "CN",
+          "estimated_country": null,
+          "publisher_type": "news_agency",
+          "evidence_url": "https://french.xinhuanet.com/",
+          "evidence_note": "French Xinhua edition, news.cn links and editorial address; same agency as the verified English edition.",
+          "confidence": "high",
+          "assessment_status": "verified"
+        },
+        "eturbonews.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "eurasiareview.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "ohmynews.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "universityworldnews.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        }
+      },
+      "tone": 1.2352402390564365,
+      "urls": 178,
+      "groups": 165,
+      "content_review": {
+        "pending": 178
+      },
+      "publisher_types": {
+        "unreviewed": 132,
+        "regional_newspaper": 3,
+        "news_aggregator": 18,
+        "newspaper": 12,
+        "news_agency_portal": 8,
+        "broadcaster_news_portal": 2,
+        "trade_publication": 2,
+        "news_agency": 1
+      },
+      "tone_without_each_language": {
+        "eng": 1.6149205426434312,
+        "vie": 0.2927016237504699,
+        "fra": 1.3887131183270813,
+        "kor": 1.277730672963806,
+        "rus": 1.2295042568222891,
+        "ind": 1.222393986420181,
+        "bos": 1.2399492468374942,
+        "ron": 1.1987712026580704,
+        "bul": 1.238416128372591,
+        "spa": 1.2766716992150828,
+        "zho": 1.2790268251286672,
+        "deu": 1.2850602613159212,
+        "tha": 1.3338816652599803,
+        "ita": 1.2186846652332517,
+        "swe": 1.2718081963793706,
+        "slv": 1.2568434862927094
+      },
+      "tone_without_each_publisher": {
+        "asia.nikkei.com": 1.2531070408448128,
+        "mymotherlode.com": 1.2702228972751481,
+        "theshillongtimes.com": 1.2732599966116587,
+        "tienphong.vn": 1.3749840407770555,
+        "courrierfrontenac.qc.ca": 1.2321162599315734,
+        "edaily.co.kr": 1.2349116158902824,
+        "journal-news.net": 1.273536878795213,
+        "sb.by": 1.2150560054808381,
+        "telerama.fr": 1.2427721917336099,
+        "rnanews.com": 1.2060004245176572,
+        "baotintuc.vn": 1.2020660071777318,
+        "fr.allafrica.com": 1.2254258698595475,
+        "lesoleil.sn": 1.2357093797927492,
+        "ledevoir.com": 1.247285521796511,
+        "sudouest.fr": 1.2358100975213921,
+        "thegazette.com": 1.2525858628316944,
+        "baodautu.vn": 1.1487758792718856,
+        "baomoi.com": 0.914763124890592,
+        "baophapluat.vn": 1.2208285959095346,
+        "libe.ma": 1.2308161898206496,
+        "vtv.vn": 1.160687868837919,
+        "antaranews.com": 1.2173656876685692,
+        "clickorlando.com": 1.25588522608976,
+        "federalna.ba": 1.2399492468374942,
+        "liputan6.com": 1.2046202314816703,
+        "moldpres.md": 1.2196753698563,
+        "sggp.org.vn": 1.1885204602418975,
+        "vesti.bg": 1.2403428845720124,
+        "diariodelsur.com.co": 1.2546698716860192,
+        "bongda24h.vn": 1.2316857172325013,
+        "cedarnews.net": 1.229222056232255,
+        "kevesko.vn": 1.22410688478996,
+        "news.china.com": 1.2389492694918482,
+        "northafricapost.com": 1.225834522356916,
+        "vietnam.vnanet.vn": 1.225033832531836,
+        "vovgiaothong.vn": 1.2316604633042527,
+        "aol.co.uk": 1.2471971271295532,
+        "bfmtv.com": 1.2206439462576066,
+        "brandonsun.com": 1.2334932945968125,
+        "latribune.fr": 1.259252086262285,
+        "leral.net": 1.2175194943379772,
+        "prensa-latina.cu": 1.2368978555336005,
+        "thailand-business-news.com": 1.238520057162055,
+        "hna.de": 1.2352402390564365,
+        "baochinhphu.vn": 1.19927175672926,
+        "duma.bg": 1.233294117678258,
+        "genk.vn": 1.2346241214190423,
+        "giadinh.suckhoedoisong.vn": 1.2803870159338,
+        "golosarmenii.am": 1.2379709626189566,
+        "lnt.ma": 1.2224952668741,
+        "vietbao.vn": 1.191693146911748,
+        "elysee.fr": 1.222023366635831,
+        "laprovence.com": 1.251609236625798,
+        "merkur.de": 1.2352402390564365,
+        "owensoundsuntimes.com": 1.2352402390564365,
+        "recorder.ca": 1.2352402390564365,
+        "cambodiantimes.com": 1.2374826692447807,
+        "dailynews.co.th": 1.3338816652599803,
+        "voici.fr": 1.2361873526670766,
+        "rexburgstandardjournal.com": 1.2244795088067806,
+        "lbc.co.uk": 1.2712407174612124,
+        "thestar.com.my": 1.186693198443889,
+        "eva.vn": 1.1906824748565417,
+        "la1ere.franceinfo.fr": 1.232319230061136,
+        "opinione.it": 1.2098124026762598,
+        "vietnamtribune.com": 1.2901318886315498,
+        "argumenti.ru": 1.247027717838223,
+        "travelwires.com": 1.231223780794955,
+        "bignewsnetwork.com": 1.2622324927195985,
+        "cafebiz.vn": 1.210417786556905,
+        "english.news.cn": 1.438409677723245,
+        "vov.vn": 1.1951371558285768,
+        "vietstock.vn": 1.2144936480786082,
+        "japanherald.com": 1.2352402390564365,
+        "southeastasiapost.com": 1.2352402390564365,
+        "serbian.cri.cn": 1.221746119403921,
+        "vietnamnet.vn": 1.2132678644322723,
+        "parisstaronline.com": 1.2210079307908248,
+        "eng.chinamil.com.cn": 1.2017416601973427,
+        "laosnews.net": 1.2663901307728207,
+        "nypost.com": 1.2287225120663063,
+        "unternehmen-heute.de": 1.2271374200012772,
+        "freemalaysiatoday.com": 1.233935146841422,
+        "ilfattoquotidiano.it": 1.2343865479557576,
+        "zazoom.it": 1.2451680899558535,
+        "agroinformacion.com": 1.2494309946710933,
+        "en.people.cn": 1.221327076930762,
+        "soha.vn": 1.2635104891665145,
+        "orientaldaily.com.my": 1.25184594318541,
+        "malaysiasun.com": 1.2399228641749138,
+        "franceinfo.fr": 1.283422598237675,
+        "ici.fr": 1.2400681735626078,
+        "chinapress.com.my": 1.2657277154064936,
+        "thanhtra.com.vn": 1.1920308521622451,
+        "insideretail.asia": 1.172760587354161,
+        "20minutes.fr": 1.2657424556828247,
+        "click.ro": 1.2207989990287098,
+        "kienthuc.net.vn": 1.2541543055547482,
+        "lampung.viva.co.id": 1.2708284538913235,
+        "thethaovanhoa.vn": 1.2178841877515292,
+        "gp.se": 1.2718081963793706,
+        "lessentiel.lu": 1.2740889701581917,
+        "news4jax.com": 1.2691685595933924,
+        "world.kbs.co.kr": 1.2505895775997762,
+        "thepeninsulaqatar.com": 1.2603371821983294,
+        "baijiahao.baidu.com": 1.227423640078757,
+        "thanhnien.vn": 1.2696645987209587,
+        "tuoitre.vn": 1.2705937627249853,
+        "vecer.com": 1.2568434862927094,
+        "french.xinhuanet.com": 1.2604230261366907,
+        "eturbonews.com": 1.232665737077903,
+        "eurasiareview.com": 1.2318482225590648,
+        "ohmynews.com": 1.27780063471437,
+        "universityworldnews.com": 1.2199063380750732
+      },
+      "positive_share": 64.24242424242425,
+      "languages": {
+        "eng": 57,
+        "vie": 56,
+        "fra": 25,
+        "kor": 3,
+        "rus": 3,
+        "ind": 5,
+        "bos": 1,
+        "ron": 3,
+        "bul": 2,
+        "spa": 5,
+        "zho": 4,
+        "deu": 3,
+        "tha": 6,
+        "ita": 3,
+        "swe": 1,
+        "slv": 1
+      },
+      "publishers": {
+        "asia.nikkei.com": 1,
+        "mymotherlode.com": 1,
+        "theshillongtimes.com": 1,
+        "tienphong.vn": 5,
+        "courrierfrontenac.qc.ca": 1,
+        "edaily.co.kr": 1,
+        "journal-news.net": 1,
+        "sb.by": 1,
+        "telerama.fr": 1,
+        "rnanews.com": 2,
+        "baotintuc.vn": 4,
+        "fr.allafrica.com": 2,
+        "lesoleil.sn": 1,
+        "ledevoir.com": 2,
+        "sudouest.fr": 3,
+        "thegazette.com": 1,
+        "baodautu.vn": 2,
+        "baomoi.com": 15,
+        "baophapluat.vn": 3,
+        "libe.ma": 1,
+        "vtv.vn": 3,
+        "antaranews.com": 1,
+        "clickorlando.com": 1,
+        "federalna.ba": 1,
+        "liputan6.com": 3,
+        "moldpres.md": 1,
+        "sggp.org.vn": 3,
+        "vesti.bg": 1,
+        "diariodelsur.com.co": 1,
+        "bongda24h.vn": 1,
+        "cedarnews.net": 1,
+        "kevesko.vn": 2,
+        "news.china.com": 1,
+        "northafricapost.com": 1,
+        "vietnam.vnanet.vn": 1,
+        "vovgiaothong.vn": 1,
+        "aol.co.uk": 1,
+        "bfmtv.com": 1,
+        "brandonsun.com": 1,
+        "latribune.fr": 1,
+        "leral.net": 2,
+        "prensa-latina.cu": 1,
+        "thailand-business-news.com": 1,
+        "hna.de": 1,
+        "baochinhphu.vn": 1,
+        "duma.bg": 1,
+        "genk.vn": 1,
+        "giadinh.suckhoedoisong.vn": 1,
+        "golosarmenii.am": 1,
+        "lnt.ma": 1,
+        "vietbao.vn": 1,
+        "elysee.fr": 1,
+        "laprovence.com": 1,
+        "merkur.de": 1,
+        "owensoundsuntimes.com": 1,
+        "recorder.ca": 1,
+        "cambodiantimes.com": 4,
+        "dailynews.co.th": 6,
+        "voici.fr": 1,
+        "rexburgstandardjournal.com": 1,
+        "lbc.co.uk": 1,
+        "thestar.com.my": 3,
+        "eva.vn": 1,
+        "la1ere.franceinfo.fr": 1,
+        "opinione.it": 1,
+        "vietnamtribune.com": 1,
+        "argumenti.ru": 1,
+        "travelwires.com": 1,
+        "bignewsnetwork.com": 2,
+        "cafebiz.vn": 1,
+        "english.news.cn": 8,
+        "vov.vn": 2,
+        "vietstock.vn": 1,
+        "japanherald.com": 1,
+        "southeastasiapost.com": 1,
+        "serbian.cri.cn": 1,
+        "vietnamnet.vn": 1,
+        "parisstaronline.com": 1,
+        "eng.chinamil.com.cn": 4,
+        "laosnews.net": 3,
+        "nypost.com": 1,
+        "unternehmen-heute.de": 1,
+        "freemalaysiatoday.com": 1,
+        "ilfattoquotidiano.it": 1,
+        "zazoom.it": 1,
+        "agroinformacion.com": 1,
+        "en.people.cn": 1,
+        "soha.vn": 2,
+        "orientaldaily.com.my": 1,
+        "malaysiasun.com": 1,
+        "franceinfo.fr": 1,
+        "ici.fr": 1,
+        "chinapress.com.my": 1,
+        "thanhtra.com.vn": 1,
+        "insideretail.asia": 2,
+        "20minutes.fr": 1,
+        "click.ro": 1,
+        "kienthuc.net.vn": 1,
+        "lampung.viva.co.id": 1,
+        "thethaovanhoa.vn": 1,
+        "gp.se": 1,
+        "lessentiel.lu": 1,
+        "news4jax.com": 1,
+        "world.kbs.co.kr": 1,
+        "thepeninsulaqatar.com": 1,
+        "baijiahao.baidu.com": 1,
+        "thanhnien.vn": 1,
+        "tuoitre.vn": 1,
+        "vecer.com": 1,
+        "french.xinhuanet.com": 1,
+        "eturbonews.com": 1,
+        "eurasiareview.com": 1,
+        "ohmynews.com": 2,
+        "universityworldnews.com": 1
+      },
+      "excluded": {
+        "known_domestic": 24
+      },
+      "unverified_urls": 145,
+      "largest_publisher": "baomoi.com",
+      "largest_publisher_share": 8.426966292134832,
+      "tone_without_largest_publisher": 0.914763124890592,
+      "topics": [
+        {
+          "label": "Economy & trade",
+          "urls": 62
+        },
+        {
+          "label": "Government",
+          "urls": 60
+        },
+        {
+          "label": "Education",
+          "urls": 45
+        },
+        {
+          "label": "Borders",
+          "urls": 32
+        },
+        {
+          "label": "Conflict & violence",
+          "urls": 32
+        },
+        {
+          "label": "Tourism",
+          "urls": 12
+        }
+      ],
+      "headlines": [
+        {
+          "day": "2026-12-09",
+          "title": "Cambodia, South Korea deepen research ties, tackle skills gap",
+          "url": "https://www.universityworldnews.com/post.php?story=20261209022906387",
+          "host": "universityworldnews.com",
+          "language": "eng"
+        },
+        {
+          "day": "2026-12-09",
+          "title": "ADB backs 74 mln USD climate-resilient road project in Cambodia's Siem Reap province-Xinhua",
+          "url": "https://english.news.cn/20261209/e2a4b3667b124094887401a5be56c2c5/c.html",
+          "host": "english.news.cn",
+          "language": "eng"
+        },
+        {
+          "day": "2026-12-09",
+          "title": "China, Cambodia hold exchange events in \"Golden Dragon-2026\" joint exercise",
+          "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16504818.html",
+          "host": "eng.chinamil.com.cn",
+          "language": "eng"
+        },
+        {
+          "day": "2026-12-09",
+          "title": "China, Cambodia hold exchange events in \"Golden Dragon-2026\" joint exercise",
+          "url": "http://eng.chinamil.com.cn/2025xb/C_251453/EC/16504821.html",
+          "host": "eng.chinamil.com.cn",
+          "language": "eng"
+        },
+        {
+          "day": "2026-12-08",
+          "title": "캄보디아 \"태국군 불법 점령, 피란민 2만명 귀향 못 해\"",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292411&PAGE_CD=N0002&CMPT_CD=M0117",
+          "host": "ohmynews.com",
+          "language": "kor"
+        },
+        {
+          "day": "2026-12-08",
+          "title": "캄보디아가 전 세계에 밝힌 빗물 해법 - 오마이뉴스",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292364&CMPT_CD=M0153",
+          "host": "ohmynews.com",
+          "language": "kor"
+        },
+        {
+          "day": "2026-12-08",
+          "title": "'รมว.กห.'โต้'สส.กังฟู' ซัดอย่าสร้างกระแส 'หาแสง'จากชายแดน'ไทย-กัมพูชา'",
+          "url": "https://www.dailynews.co.th/news/6423248/",
+          "host": "dailynews.co.th",
+          "language": "tha"
+        },
+        {
+          "day": "2026-12-08",
+          "title": "Các nhóm mặt hàng có thế mạnh xuất nhập khẩu với Campuchia",
+          "url": "https://baophapluat.vn/cac-nhom-mat-hang-co-the-manh-xuat-nhap-khau-voi-campuchia.html",
+          "host": "baophapluat.vn",
+          "language": "vie"
+        },
+        {
+          "day": "2026-12-08",
+          "title": "Bộ CHQS tỉnh Tây Ninh khám bệnh, cấp thuốc, tặng quà quân và dân Campuchia",
+          "url": "https://baomoi.com/bo-chqs-tinh-tay-ninh-kham-benh-cap-thuoc-tang-qua-quan-va-dan-campuchia-c56706810.epi",
+          "host": "baomoi.com",
+          "language": "vie"
+        },
+        {
+          "day": "2026-12-07",
+          "title": "Chinese and Cambodian navies rescue fisherman during joint Golden Dragon exercise",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/chinese-and-cambodian-navies-rescue-fisherman-during-joint-golden-dragon-exercise",
+          "host": "thestar.com.my",
+          "language": "eng"
+        },
+        {
+          "day": "2026-12-07",
+          "title": "Renewal Of Cambodia-U.S. Military Exercise Fortifies Bilateral Defense Commitment",
+          "url": "https://www.eurasiareview.com/07122026-renewal-of-cambodia-u-s-military-exercise-fortifies-bilateral-defense-commitment/",
+          "host": "eurasiareview.com",
+          "language": "eng"
+        },
+        {
+          "day": "2026-12-07",
+          "title": "Xác nhận Campuchia đã chi 1 tỷ USD mua vũ khí, ông Hun Sen làm rõ vai trò của mình",
+          "url": "https://soha.vn/xac-nhan-campuchia-da-chi-1-ty-usd-mua-vu-khi-ong-hun-sen-lam-ro-vai-tro-cua-minh-198261207150207884.htm",
+          "host": "soha.vn",
+          "language": "vie"
+        }
+      ]
+    },
+    "window_sensitivity": {
+      "7": 0.47458344630330085,
+      "14": 0.08433797287044295,
+      "28": 1.2352402390564365
+    },
+    "filter_versions": {
+      "legacy_unversioned_v1": 448
+    },
+    "contributions": [
+      {
+        "day": "2026-11-12",
+        "language": "eng",
+        "title": "A way of life is disappearing on Cambodia's Tonle Sap as El Niño pressures lake communities",
+        "urls": [
+          "https://mymotherlode.com/news/world/11302325/a-way-of-life-is-disappearing-on-cambodias-tonle-sap-as-el-nino-pressures-lake-communities.html"
+        ],
+        "median_tone": -4.50191570881226,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-12",
+        "language": "eng",
+        "title": "A way of life is disappearing on Cambodia's Tonle Sap as El Niño pressures lake communities | Weather",
+        "urls": [
+          "https://www.journal-news.net/news/weather/a-way-of-life-is-disappearing-on-cambodia-s-tonle-sap-as-el-ni-o/article_5f53dd72-6f9a-5a11-abda-6126f4d087dd.html"
+        ],
+        "median_tone": -5.04540867810293,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-12",
+        "language": "eng",
+        "title": "Cambodia launches HPV campaign | The Shillong Times",
+        "urls": [
+          "https://theshillongtimes.com/2026/11/12/cambodia-launches-hpv-campaign/"
+        ],
+        "median_tone": -5.0,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-12",
+        "language": "eng",
+        "title": "Cambodia's military recruitment drive tops target by 50%",
+        "urls": [
+          "https://asia.nikkei.com/politics/international-relations/cambodia-s-military-recruitment-drive-tops-target-by-50"
+        ],
+        "median_tone": -1.69491525423729,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-12",
+        "language": "fra",
+        "title": "\"France-Cambodge, si loin, si proche\" : un film de propagande colonialiste",
+        "urls": [
+          "https://www.telerama.fr/television/france-cambodge-si-loin-si-proche-un-film-de-propagande-colonialiste_cri-7046808.php"
+        ],
+        "median_tone": 0.0,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-12",
+        "language": "fra",
+        "title": "Des entreprises québécoises s'en vont brasser des affaires en français au Cambodge",
+        "urls": [
+          "https://www.courrierfrontenac.qc.ca/nouvelles-nationales/des-entreprises-quebecoises-sen-vont-brasser-des-affaires-en-francais-au-cambodge/"
+        ],
+        "median_tone": 1.74757281553398,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-12",
+        "language": "kor",
+        "title": "캄보디아와의 30년, 미래 상생 발전을 위한 동행[공관에서 온 편지]",
+        "urls": [
+          "https://www.edaily.co.kr/News/Read?newsId=01262806645645392&mediaCodeNo=257"
+        ],
+        "median_tone": 1.28913443830571,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-12",
+        "language": "rus",
+        "title": "Беларусь стремится к расширению сотрудничества с Камбоджой на всех направлениях — депутат Маркевич",
+        "urls": [
+          "https://www.sb.by/articles/belarus-stremitsya-k-rasshireniyu-sotrudnichestva-s-kambodzhoy-na-vsekh-napravleniyakh-deputat-marke.html"
+        ],
+        "median_tone": 4.54545454545455,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-12",
+        "language": "vie",
+        "title": "TPHCM trục xuất 115 công dân Campuchia, khởi tố 6 bị can",
+        "urls": [
+          "https://tienphong.vn/tphcm-truc-xuat-115-cong-dan-campuchia-khoi-to-6-bi-can-post1893592.tpo"
+        ],
+        "median_tone": -4.42477876106195,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-13",
+        "language": "eng",
+        "title": "President Kagame and Prime Minister of Cambodia hold bilateral talks",
+        "urls": [
+          "http://www.rnanews.com/president-kagame-and-prime-minister-of-cambodia-hold-bilateral-talks/"
+        ],
+        "median_tone": 6.61157024793388,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-13",
+        "language": "eng",
+        "title": "President Kagame meets Cambodia's National Assembly President – RNA NEWS",
+        "urls": [
+          "http://www.rnanews.com/president-kagame-meets-cambodias-national-assembly-president/"
+        ],
+        "median_tone": 0.625,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-13",
+        "language": "fra",
+        "title": "Francophonie, défense, terres rares… Quels sont les enjeux de la visite d'Emmanuel Macron au Cambodge et en Malaisie dès samedi ?",
+        "urls": [
+          "https://www.sudouest.fr:443/politique/emmanuel-macron/francophonie-defense-terres-rares-quels-sont-les-enjeux-de-la-visite-d-emmanuel-macron-au-cambodge-et-en-malaisie-des-samedi-31510366.php"
+        ],
+        "median_tone": 1.19760479041916,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-13",
+        "language": "fra",
+        "title": "Pourquoi tenir le Sommet de la Francophonie au Cambodge et qu'y reste-t-il de la langue française ?",
+        "urls": [
+          "https://www.ledevoir.com/monde/asie/1024844/pourquoi-tenir-sommet-francophonie-cambodge"
+        ],
+        "median_tone": 0.50709939148073,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-13",
+        "language": "fra",
+        "title": "Sommet de la Francophonie : Bassirou Diomaye Faye à Phnom Penh pour porter la voix du Sénégal",
+        "urls": [
+          "https://lesoleil.sn/actualites/arts-et-culture/sommet-de-la-francophonie-bassirou-diomaye-faye-a-phnom-penh-pour-porter-la-voix-du-senegal/"
+        ],
+        "median_tone": 1.15830115830116,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-13",
+        "language": "fra",
+        "title": "Sénégal: Sommet de la Francophonie - Bassirou Diomaye Faye à Phnom Penh pour porter la voix du pays",
+        "urls": [
+          "https://fr.allafrica.com/stories/202611130563.html"
+        ],
+        "median_tone": 1.11940298507463,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-13",
+        "language": "vie",
+        "title": "Học giả Campuchia kỳ vọng vào chuyến công tác của Tổng Bí thư, Chủ tịch nước Tô Lâm",
+        "urls": [
+          "https://baotintuc.vn/hoc-gia-campuchia-dat-nhieu-ky-vong-vao-chuyen-cong-tac-cua-tong-bi-thu-chu-tich-nuoc-to-lam-post1402363.html"
+        ],
+        "median_tone": 4.26136363636364,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "bos",
+        "title": "Francuski predsjednik stigao u Kambodžu, slijede samit Frankofonije i posjeta Maleziji",
+        "urls": [
+          "https://www.federalna.ba/macron-doputovao-u-kambodzu-na-samit-frankofonije-slijedi-posjeta-maleziji-dotru"
+        ],
+        "median_tone": 0.462962962962963,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "bul",
+        "title": "Историческа визита: Еманюел Макрон пристигна в Камбоджа",
+        "urls": [
+          "https://www.vesti.bg/sviat/istoricheska-vizita-emaniuel-makron-pristigna-v-kambodzha-6276249"
+        ],
+        "median_tone": 0.398406374501992,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "eng",
+        "title": "French-speaking nations hold a summit in Cambodia as a conflict in Africa threatens a rift",
+        "urls": [
+          "http://www.thegazette.com/news/world/french-speaking-nations-hold-a-summit-in-cambodia-as-a-conflict-in-africa-threatens-a/article_e7607a80-7116-5494-b6bc-2ae8650691a9.html"
+        ],
+        "median_tone": -1.60944206008584,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "eng",
+        "title": "French-speaking nations hold a summit in Cambodia but an African conflict threatens a rift",
+        "urls": [
+          "https://www.clickorlando.com/news/world/2026/11/14/french-speaking-nations-hold-a-summit-in-cambodia-but-an-african-conflict-threatens-a-rift/"
+        ],
+        "median_tone": -2.1505376344086,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "fra",
+        "title": "Arrivée à Phnom Penh de Mme El Mansouri pour représenter Sa Majesté le Roi au 20e Sommet de la Francophonie",
+        "urls": [
+          "https://libe.ma/arrivee-a-phnom-penh-de-mme-el-mansouri-pour-representer-sa-majeste-le-roi-au-20e-sommet-de-la-francophonie/"
+        ],
+        "median_tone": 1.96078431372549,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "fra",
+        "title": "Emmanuel Macron est arrivé au Cambodge pour le sommet de la Francophonie",
+        "urls": [
+          "https://www.sudouest.fr:443/politique/emmanuel-macron/emmanuel-macron-est-arrive-au-cambodge-pour-le-sommet-de-la-francophonie-31521364.php"
+        ],
+        "median_tone": 1.43540669856459,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "ind",
+        "title": "Klasemen Kualifikasi Piala Asia U-17 2027 usai Timnas Indonesia Sikat Kamboja",
+        "urls": [
+          "https://www.liputan6.com/bola/read/8335315/klasemen-kualifikasi-piala-asia-u-17-2027-usai-timnas-indonesia-sikat-kamboja"
+        ],
+        "median_tone": 7.8125,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "ind",
+        "title": "Kualifikasi Piala Asia U-17 2027: Timnas Indonesia U-17 Bekuk Kamboja, Persaingan Grup A Makin Panas",
+        "urls": [
+          "https://www.liputan6.com/bola/read/8335311/kualifikasi-piala-asia-u-17-2027-timnas-indonesia-u-17-bekuk-kamboja-persaingan-grup-a-makin-panas"
+        ],
+        "median_tone": 0.632911392405064,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "ind",
+        "title": "Kualifikasi Piala Asia U-17: Kamboja Bertahan Rapat, Timnas Indonesia U-17 Siapkan Diri untuk Afghanistan",
+        "urls": [
+          "https://www.liputan6.com/bola/read/8335370/kualifikasi-piala-asia-u-17-kamboja-bertahan-rapat-timnas-indonesia-u-17-siapkan-diri-untuk-afghanistan"
+        ],
+        "median_tone": 0.220750551876379,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "ind",
+        "title": "Susunan Pemain Indonesia vs Kamboja: Dhamar Tri jadi ujung tombak",
+        "urls": [
+          "https://www.antaranews.com/berita/5854003/susunan-pemain-indonesia-vs-kamboja-dhamar-tri-jadi-ujung-tombak"
+        ],
+        "median_tone": 4.16666666666667,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "ron",
+        "title": "Prim-ministrul Vasile Tofan va participa la Summitul Francofoniei din Phnom Penh",
+        "urls": [
+          "https://www.moldpres.md/rom/oficial/primministrul-vasile-tofan-va-participa-la-summitul-francofoniei-din-phnom-penh"
+        ],
+        "median_tone": 3.78787878787879,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "vie",
+        "title": "Quân khu 7 đón nhận Huân chương Hữu nghị của Vương quốc Campuchia",
+        "urls": [
+          "https://baomoi.com/quan-khu-7-don-nhan-huan-chuong-huu-nghi-cua-vuong-quoc-campuchia-c56511891.epi"
+        ],
+        "median_tone": 9.67741935483871,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "vie",
+        "title": "Truy tố 3 bị can đưa 56 người Afghanistan vượt biên trái phép sang Campuchia",
+        "urls": [
+          "https://tienphong.vn/truy-to-3-bi-can-dua-56-nguoi-afghanistan-vuot-bien-trai-phep-sang-campuchia-post1894340.tpo"
+        ],
+        "median_tone": -5.58375634517767,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "vie",
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm hội kiến Quốc vương Campuchia Norodom Sihamoni",
+        "urls": [
+          "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-hoi-kien-quoc-vuong-campuchia-norodom-sihamoni-100261114211945555.htm",
+          "https://www.sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-hoi-kien-quoc-vuong-campuchia-norodom-sihamoni-post881807.html"
+        ],
+        "median_tone": 8.01479096443125,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "vie",
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm lên đường tham dự Hội nghị cấp cao Pháp ngữ lần thứ 20 tại Campuchia",
+        "urls": [
+          "https://baomoi.com/tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-cap-cao-phap-ngu-lan-thu-20-tai-campuchia-c56510627.epi",
+          "https://baophapluat.vn/tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-cap-cao-phap-ngu-lan-thu-20-tai-campuchia.html",
+          "https://www.sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-cap-cao-phap-ngu-lan-thu-20-tai-campuchia-post881738.html"
+        ],
+        "median_tone": 5.14285714285714,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "vie",
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm đến Thủ đô Phnom Penh, bắt đầu các hoạt động tại Campuchia",
+        "urls": [
+          "https://baophapluat.vn/tong-bi-thu-chu-tich-nuoc-to-lam-den-thu-do-phnom-penh-bat-dau-cac-hoat-dong-tai-campuchia.html"
+        ],
+        "median_tone": 3.05498981670061,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "vie",
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Quan hệ Việt Nam - Campuchia có ý nghĩa chiến lược",
+        "urls": [
+          "https://Baodautu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-quan-he-viet-nam---campuchia-co-y-nghia-chien-luoc-d743552.html"
+        ],
+        "median_tone": 7.88770053475936,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-14",
+        "language": "vie",
+        "title": "Việt Nam - Campuchia tiếp tục vun đắp quan hệ hữu nghị truyền thống",
+        "urls": [
+          "https://Baodautu.vn/viet-nam---campuchia-tiep-tuc-vun-dap-quan-he-huu-nghi-truyen-thong-d743553.html"
+        ],
+        "median_tone": 8.67647058823529,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "eng",
+        "title": "Cambodia Takes Bakong Global, Connecting ASEAN with Japan and Africa – Thailand Business News",
+        "urls": [
+          "https://www.thailand-business-news.com/pr-news/cambodia-takes-bakong-global-connecting-asean-with-japan-and-africa"
+        ],
+        "median_tone": 0.697350069735007,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "eng",
+        "title": "Morocco's King Represented at 20th Francophonie Summit in Phnom Penh – The North Africa Post",
+        "urls": [
+          "https://northafricapost.com/101581-moroccos-king-represented-at-20th-francophonie-summit-in-phnom-penh.html"
+        ],
+        "median_tone": 2.77777777777778,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "eng",
+        "title": "PM Carney in Cambodia for Francophonie summit, will meet Quebec premier Plamondon – Brandon Sun",
+        "urls": [
+          "https://www.brandonsun.com/national/2026/11/15/pm-carney-in-cambodia-for-francophonie-summit-will-meet-quebec-premier-plamondon"
+        ],
+        "median_tone": 1.52173913043478,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "eng",
+        "title": "Tensions and economic turbulence in Cambodia, as it hosts Francophonie summit",
+        "urls": [
+          "https://www.aol.co.uk/articles/tensions-economic-turbulence-cambodia-hosts-083313000.html"
+        ],
+        "median_tone": -0.725689404934688,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "fra",
+        "title": "Diplomatie : à Phnom Penh, Diomaye Faye renforce les partenariats du Sénégal avec le Vietnam et le Québec",
+        "urls": [
+          "https://www.leral.net/Diplomatie-a-Phnom-Penh-Diomaye-Faye-renforce-les-partenariats-du-Senegal-avec-le-Vietnam-et-le-Quebec_a411272.html"
+        ],
+        "median_tone": 2.98507462686567,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "fra",
+        "title": "Energie, agroalimentaire, défense... France et Cambodge scellent leur \"partenariat renouvelé\" avec 29 accords",
+        "urls": [
+          "https://www.bfmtv.com/economie/entreprises/energie-agroalimentaire-defense-france-et-cambodge-scellent-leur-partenariat-renouvele-avec-29-accords_AD-202611150285.html"
+        ],
+        "median_tone": 3.62903225806452,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "fra",
+        "title": "Organisation internationale de la francophonie : un parfum de crise flotte à Phnom Penh",
+        "urls": [
+          "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/33501689346431/organisation-internationale-de-la-francophonie-un-parfum-de-crise-flotte-a-phnom-penh"
+        ],
+        "median_tone": -2.7027027027027,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "ron",
+        "title": "Nicușor Dan, primit de regele Cambodgiei. România încearcă să obțină șefia Francofoniei prin Dacian Cioloș",
+        "urls": [
+          "https://cedarnews.net/romana/1149692/nicusor-dan-primit-regele-cambodgiei-romania-incearca/"
+        ],
+        "median_tone": 2.22222222222222,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "spa",
+        "title": "Camboya defiende paz y derecho internacional en Cumbre de Francofonía",
+        "urls": [
+          "https://www.prensa-latina.cu/2026/11/15/camboya-defiende-paz-y-derecho-internacional-en-cumbre-de-francofonia/"
+        ],
+        "median_tone": 0.963391136801542,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "spa",
+        "title": "Falsa oferta laboral acabó en secuestro en Camboya, red | DIARIO DEL SUR",
+        "urls": [
+          "http://diariodelsur.com.co/noticias/falsa-oferta-laboral-acabo-en-secuestro-en-camboya-red"
+        ],
+        "median_tone": -1.95121951219512,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "spa",
+        "title": "Líder vietnamita asiste a la apertura de la XX Cumbre de la Francofonía en Camboya",
+        "urls": [
+          "https://vietnam.vnanet.vn/spanish/tin-van/lider-vietnamita-asiste-a-la-apertura-de-la-xx-cumbre-de-la-francofonia-en-camboya-477324.html"
+        ],
+        "median_tone": 2.90909090909091,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "vie",
+        "title": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Diễn đàn Doanh nghiệp Pháp ngữ về đổi mới sáng tạo tại Campuchia",
+        "urls": [
+          "https://baotintuc.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-dien-dan-doanh-nghiep-phap-ngu-ve-doi-moi-sang-tao-tai-campuchia-post1403040.html"
+        ],
+        "median_tone": 5.16759776536313,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "vie",
+        "title": "Tướng Campuchia tiếp tục lãnh đạo bóng đá Đông Nam Á",
+        "urls": [
+          "https://bongda24h.vn/bong-da-viet-nam/tuong-campuchia-tiep-tuc-lanh-dao-bong-da-dong-nam-a-168-464824.html"
+        ],
+        "median_tone": 1.81818181818182,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "vie",
+        "title": "Ông Tô Lâm và Hun Sen nhất trí không để lãnh thổ Việt Nam-Campuchia bị lợi dụng",
+        "urls": [
+          "https://kevesko.vn/20261115/ong-to-lam-va-hun-sen-nhat-tri-khong-de-lanh-tho-viet-nam-campuchia-bi-loi-dung-44980433.html"
+        ],
+        "median_tone": 7.13422007255139,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "vie",
+        "title": "Để văn hoá Khmer mãi vang xa",
+        "urls": [
+          "https://vovgiaothong.vn/podcast/de-van-hoa-khmer-mai-vang-xa-d56766.html"
+        ],
+        "median_tone": 1.82232346241458,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-15",
+        "language": "zho",
+        "title": "第20届法语国家组织峰会在柬埔寨举办 投票桌上的较量_新闻频道_中华网",
+        "urls": [
+          "https://news.china.com/socialgd/10000169/20261115/49873899.html"
+        ],
+        "median_tone": 0.626959247648903,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "bul",
+        "title": "Илияна Йотова се срещна в Пном Пен с камбоджанци, учили в България",
+        "urls": [
+          "https://duma.bg/iliyana-yotova-se-sreshtna-v-pnom-pen-s-kambodzhantsi-uchili-v-balgariya-n329567"
+        ],
+        "median_tone": 1.55440414507772,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "deu",
+        "title": "Entführung in Kambodscha: Taiwanisches Paar ausgeraubt und erpresst",
+        "urls": [
+          "http://www.hna.de/welt/entfuehrung-in-kambodscha-taiwanisches-paar-ausgeraubt-und-erpresst-zr-94593375.html",
+          "https://www.merkur.de/welt/entfuehrung-in-kambodscha-taiwanisches-paar-ausgeraubt-und-erpresst-zr-94593375.html"
+        ],
+        "median_tone": -8.21428571428571,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "eng",
+        "title": "Prime Minister Carney meets with Prime Minister of Cambodia Hun Manet",
+        "urls": [
+          "https://www.owensoundsuntimes.com/press-releases/pr-newswire/prime-minister-carney-meets-with-prime-minister-of-cambodia-hun-manet/",
+          "https://www.recorder.ca/press-releases/pr-newswire/prime-minister-carney-meets-with-prime-minister-of-cambodia-hun-manet/"
+        ],
+        "median_tone": 5.38922155688623,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "fra",
+        "title": "Déclaration conjointe entre la France et le Cambodge à l'occ",
+        "urls": [
+          "https://www.elysee.fr/emmanuel-macron/2026/11/16/declaration-conjointe-entre-la-france-et-le-cambodge-a-loccasion-de-la-visite-detat-du-president-emmanuel-macron-au-cambodge"
+        ],
+        "median_tone": 3.40280731603573,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "fra",
+        "title": "Emmanuel Macron inaugure à Angkor un temple restauré, \"référence\" de la coopération France-Cambodge",
+        "urls": [
+          "https://www.laprovence.com/article/france-monde/16385301356342/emmanuel-macron-inaugure-a-angkor-un-temple-restaure-reference-de-la-cooperation-france-cambodge"
+        ],
+        "median_tone": -1.44927536231884,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "fra",
+        "title": "FrancoTech 2026 : le Maroc met en avant son écosystème technologique à Phnom Penh",
+        "urls": [
+          "https://lnt.ma/francotech-2026-le-maroc-met-en-avant-son-ecosysteme-technologique-a-phnom-penh/"
+        ],
+        "median_tone": 3.32541567695962,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "fra",
+        "title": "Sénégal: A Phnom Penh, Bassirou Diomaye Faye discute de partenariats avec le vice-président de la Confédération suisse",
+        "urls": [
+          "https://fr.allafrica.com/stories/202611160015.html"
+        ],
+        "median_tone": 2.95081967213115,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "rus",
+        "title": "Состоялась встреча премьер-министров Армении и Камбоджи",
+        "urls": [
+          "https://golosarmenii.am/sostoyalas-vstrecha-premer-ministro/"
+        ],
+        "median_tone": 0.78740157480315,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "vie",
+        "title": "Chạy đua cứu sống sản phụ Campuchia vừa bị nhau tiền đạo vừa thuyên tắc phổi",
+        "urls": [
+          "https://giadinh.suckhoedoisong.vn/chay-dua-cuu-song-san-phu-campuchia-vua-bi-nhau-tien-dao-vua-thuyen-tac-phoi-17226111616031867.htm"
+        ],
+        "median_tone": -6.16883116883117,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "vie",
+        "title": "Người đứng đầu 3 đảng Việt Nam - Lào - Campuchia ăn sáng và làm việc",
+        "urls": [
+          "https://vietbao.vn/nguoi-dung-dau-3-dang-viet-nam-lao-campuchia-an-sang-va-lam-viec-615976.html"
+        ],
+        "median_tone": 8.37696335078534,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "vie",
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm cùng lãnh đạo Pháp, Campuchia thăm gian hàng Viettel Campuchia tại FrancoTech 2026",
+        "urls": [
+          "https://genk.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cung-lanh-dao-phap-campuchia-tham-gian-hang-viettel-campuchia-tai-francotech-2026-165261116082450343.chn",
+          "https://tienphong.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cung-lanh-dao-phap-campuchia-tham-gian-hang-viettel-campuchia-tai-francotech-2026-post1894635.tpo"
+        ],
+        "median_tone": 1.9253676168569798,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "vie",
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm ăn sáng làm việc với lãnh đạo cấp cao Lào và Campuchia",
+        "urls": [
+          "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-an-sang-lam-viec-voi-lanh-dao-cap-cao-lao-va-campuchia-102261116121327236.htm"
+        ],
+        "median_tone": 7.13407134071341,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-16",
+        "language": "vie",
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm ăn sáng làm việc với lãnh đạo cấp cao Lào, Campuchia",
+        "urls": [
+          "https://baomoi.com/tong-bi-thu-chu-tich-nuoc-to-lam-an-sang-lam-viec-voi-lanh-dao-cap-cao-lao-campuchia-c56522637.epi"
+        ],
+        "median_tone": 7.01754385964912,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-17",
+        "language": "eng",
+        "title": "1,000-yr-old Cambodian temple restored at Angkor complex",
+        "urls": [
+          "http://www.cambodiantimes.com/news/279437893/1000-yr-old-cambodian-temple-restored-at-angkor-complex"
+        ],
+        "median_tone": 0.0,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-17",
+        "language": "fra",
+        "title": "Emmanuel et Brigitte Macron posent avec Miss Cambodge : le selfie retouché par IA provoque l'hilarité des internautes",
+        "urls": [
+          "https://www.voici.fr/celebrites/emmanuel-et-brigitte-macron-posent-avec-miss-cambodge-le-selfie-retouche-par-ia-provoque-l-hilarite-des-internautes-831580"
+        ],
+        "median_tone": 1.07991360691145,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-17",
+        "language": "tha",
+        "title": "เปิดเบื้องหลัง! 'โสภณ' กับ 2 นาทีมีค่า โต้ตอบ 'รองนายกฯ' ของกัมพูชา",
+        "urls": [
+          "https://www.dailynews.co.th/news/6367514/"
+        ],
+        "median_tone": 0.704225352112676,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-18",
+        "language": "eng",
+        "title": "Anwar highlights Thailand, Cambodia's commitment to dialogue towards lasting peace",
+        "urls": [
+          "https://www.thestar.com.my/news/nation/2026/11/18/anwar-highlights-thailand-cambodias-commitment-to-dialogue-towards-lasting-peace"
+        ],
+        "median_tone": 6.4406779661017,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-18",
+        "language": "eng",
+        "title": "Cambodia's fuel imports surge 62 pct in 1st 10 months of 2026",
+        "urls": [
+          "http://www.cambodiantimes.com/news/279440296/cambodia-fuel-imports-surge-62-pct-in-1st-10-months-of-2026"
+        ],
+        "median_tone": -2.63157894736842,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-18",
+        "language": "eng",
+        "title": "Cambodia's Interior ministry finds more than 2,200 duplicate personnel",
+        "urls": [
+          "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/18/cambodia039s-interior-ministry-finds-more-than-2200-duplicate-personnel"
+        ],
+        "median_tone": -1.65605095541401,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-18",
+        "language": "eng",
+        "title": "Mark and Vicki Nye to serve in Cambodia Phnom Penh Mission",
+        "urls": [
+          "http://www.rexburgstandardjournal.com/lifestyles/announcements/mark-and-vicki-nye-to-serve-in-cambodia-phnom-penh-mission/article_c80c2ca4-ca2b-4112-8edc-7d84b3c649d8.html"
+        ],
+        "median_tone": 3.0,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-18",
+        "language": "eng",
+        "title": "Mother's desperate plea for help after autistic son detained in Cambodian jail",
+        "urls": [
+          "https://www.lbc.co.uk/article/mothers-plea-help-cambodia-jail-5HjdnDg_2/"
+        ],
+        "median_tone": -4.66883821932682,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-19",
+        "language": "fra",
+        "title": "Demande de statut, vitrine au Cambodge, partenariats : que ramène la Calédonie du Sommet de la francophonie ?",
+        "urls": [
+          "https://la1ere.franceinfo.fr/nouvellecaledonie/demande-de-statut-vitrine-au-cambodge-partenariats-que-ramene-la-caledonie-du-sommet-de-la-francophonie-1759218.html"
+        ],
+        "median_tone": 1.71428571428571,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-19",
+        "language": "ita",
+        "title": "Cambogia, la rivoluzione agricola passa dai dati",
+        "urls": [
+          "https://opinione.it/hi-tech/2026/11/19/domenico-letizia-cambogia-rivoluzione-agricola-digitale/"
+        ],
+        "median_tone": 5.40540540540541,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-19",
+        "language": "vie",
+        "title": "Hoa hậu Phan Thị Mơ quảng bá văn hóa Khmer trước lễ hội ở Cần Thơ",
+        "urls": [
+          "https://eva.vn/sao-viet/hoa-hau-phan-thi-mo-quang-ba-van-hoa-khmer-truoc-le-hoi-o-can-tho-c337a689568.html"
+        ],
+        "median_tone": 8.5427135678392,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-19",
+        "language": "vie",
+        "title": "Stung Treng khởi công xây dựng loạt công trình biểu tượng của tình hữu nghị Việt Nam-Campuchia",
+        "urls": [
+          "https://baomoi.com/stung-treng-khoi-cong-xay-dung-loat-cong-trinh-bieu-tuong-cua-tinh-huu-nghi-viet-nam-campuchia-c56555640.epi"
+        ],
+        "median_tone": 3.4,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-20",
+        "language": "eng",
+        "title": "Cambodia, EU launch clean energy push for garment, footwear, travel goods industry",
+        "urls": [
+          "http://www.cambodiantimes.com/news/279444956/cambodia-eu-launch-clean-energy-push-for-garment-footwear-travel-goods-industry"
+        ],
+        "median_tone": 5.97402597402597,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-20",
+        "language": "eng",
+        "title": "Emirates Gives Cambodian Kids Bags Made From Plane Cabins",
+        "urls": [
+          "https://www.travelwires.com/emirates-gives-cambodian-kids-bags-made-from-plane-cabins/"
+        ],
+        "median_tone": 1.89393939393939,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-20",
+        "language": "eng",
+        "title": "US sanctions Cambodia, Myanmar scam enablers",
+        "urls": [
+          "http://www.vietnamtribune.com/news/279444500/us-sanctions-cambodia-myanmar-scam-enablers"
+        ],
+        "median_tone": -7.76699029126214,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-20",
+        "language": "fra",
+        "title": "Québecor veut acheter Telus, PSPP et Carney au Cambodge et Robert Pattinson le nouveau James Bond: le Défi de l'info du 20 novembre 2026",
+        "urls": [
+          "https://www.ledevoir.com/actualites/1026569/quebecor-sommet-francophonie-james-bond-defi-info-20-novembre"
+        ],
+        "median_tone": 0.0,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-20",
+        "language": "rus",
+        "title": "Бетонный призрак бухты Муравьиной: как менеджмент камбоджийской NagaCorp отмыл сотни миллионов долларов на своем проекте в Приморье",
+        "urls": [
+          "https://argumenti.ru/economics/betonnyy-prizrak-buhty-muravinoy-kak-menedzhment-kambodzhiyskoy-nagacorp-otmyl-1015306"
+        ],
+        "median_tone": -0.69790628115653,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-20",
+        "language": "tha",
+        "title": "สั่งชะลอนำเข้า \"โค-กระบือ\" จากกัมพูชา สกัดโรคลัมปีสกินระบาด หวั่นกระทบปศุสัตว์ไทย",
+        "urls": [
+          "https://www.dailynews.co.th/news/6375464/"
+        ],
+        "median_tone": -7.46887966804979,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-20",
+        "language": "vie",
+        "title": "Lan tỏa hương vị phở Việt Nam, gắn kết tình hữu nghị Việt Nam - Campuchia tại Sihanoukville",
+        "urls": [
+          "https://baomoi.com/lan-toa-huong-vi-pho-viet-nam-gan-ket-tinh-huu-nghi-viet-nam-campuchia-tai-sihanoukville-c56563121.epi"
+        ],
+        "median_tone": 6.69144981412639,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-21",
+        "language": "eng",
+        "title": "Cambodia fuel prices fall further amid easing global oil prices",
+        "urls": [
+          "http://www.bignewsnetwork.com/news/279446797/cambodia-fuel-prices-fall-further-amid-easing-global-oil-prices"
+        ],
+        "median_tone": -3.19148936170213,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-21",
+        "language": "vie",
+        "title": "Di sản văn hóa Khmer Nam bộ qua ba thế hệ trong một gia đình",
+        "urls": [
+          "https://cafebiz.vn/ba-the-he-trong-mot-gia-dinh-gin-giu-di-san-van-hoa-khmer-nam-bo-176261121133825109.chn"
+        ],
+        "median_tone": 5.30612244897959,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-21",
+        "language": "vie",
+        "title": "Sức nóng trên bến dưới thuyền trước ngày hội lớn của đồng bào Khmer Nam Bộ",
+        "urls": [
+          "https://baotintuc.vn/suc-nong-tren-ben-duoi-thuyen-truoc-le-hoi-ok-om-bok-post1404790.html"
+        ],
+        "median_tone": 4.90103675777568,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-22",
+        "language": "eng",
+        "title": "Cambodia confirms 1st new mpox case after 30-month absence-Xinhua",
+        "urls": [
+          "https://english.news.cn/asiapacific/20261122/d493e7bb8bc74473b5e18879db87c237/c.html"
+        ],
+        "median_tone": -4.31034482758621,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-23",
+        "language": "eng",
+        "title": "Cambodia charges provincial deputy police chief, 6 accomplices in 874 kg drug bust-Xinhua",
+        "urls": [
+          "https://english.news.cn/20261123/36849a3852c24860833ab13752dd8f06/c.html"
+        ],
+        "median_tone": -16.1290322580645,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-23",
+        "language": "vie",
+        "title": "Campuchia thúc đẩy số hóa thương mại và hội nhập kinh tế khu vực",
+        "urls": [
+          "https://vietstock.vn/2026/11/campuchia-thuc-day-so-hoa-thuong-mai-va-hoi-nhap-kinh-te-khu-vuc-1329-1516868.htm"
+        ],
+        "median_tone": 4.63768115942029,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-23",
+        "language": "vie",
+        "title": "Campuchia đặt mục tiêu hàng nội địa chiếm 80% thị phần",
+        "urls": [
+          "http://vov.vn/kinh-te/campuchia-dat-muc-tieu-hang-noi-dia-chiem-80-thi-phan-post1352499.vov"
+        ],
+        "median_tone": 3.1413612565445,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-23",
+        "language": "vie",
+        "title": "Sắc màu văn hóa Khmer tại Giải đua ghe ngo Cần Thơ",
+        "urls": [
+          "https://vtv.vn/sac-mau-van-hoa-khmer-tai-giai-dua-ghe-ngo-can-tho-100261123132141828.htm"
+        ],
+        "median_tone": 8.16901408450704,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-24",
+        "language": "eng",
+        "title": "Kina i Kambodža će izvesti zajedničku vojnu vežbu",
+        "urls": [
+          "https://serbian.cri.cn/2026/11/24/ARTI1795509436583837"
+        ],
+        "median_tone": 3.44827586206897,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-24",
+        "language": "eng",
+        "title": "Meet the women driving change in Cambodia, one tuk-tuk tour at a time",
+        "urls": [
+          "https://www.parisstaronline.com:443/travel/tuk-tuk-lady-with-g-adventures-cambodia"
+        ],
+        "median_tone": 3.56933879461674,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-24",
+        "language": "eng",
+        "title": "Xi's APEC proposals chart course for regional stability, shared development: Cambodian expert",
+        "urls": [
+          "http://www.cambodiantimes.com/news/279451748/xi-apec-proposals-chart-course-for-regional-stability-shared-development-cambodian-expert",
+          "http://www.japanherald.com/news/279451748/xi-apec-proposals-chart-course-for-regional-stability-shared-development-cambodian-expert",
+          "http://www.southeastasiapost.com/news/279451748/xi-apec-proposals-chart-course-for-regional-stability-shared-development-cambodian-expert"
+        ],
+        "median_tone": 4.94296577946768,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-24",
+        "language": "fra",
+        "title": "FrancoTech 2026 : l'UN-CHK porte la voix du Sénégal numérique à Phnom Penh",
+        "urls": [
+          "https://www.leral.net/FrancoTech-2026-l-UN-CHK-porte-la-voix-du-Senegal-numerique-a-Phnom-Penh_a411831.html"
+        ],
+        "median_tone": 2.37388724035608,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-24",
+        "language": "tha",
+        "title": "ด่วน! CPALL เตรียมยุติ 7-Elevenในกัมพูชา มีผล 25 ธ.ค.นี้",
+        "urls": [
+          "https://www.dailynews.co.th/news/6386968/"
+        ],
+        "median_tone": 0.0,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-24",
+        "language": "vie",
+        "title": "An Giang lan tỏa giá trị nghệ thuật truyền thống Khmer Nam Bộ",
+        "urls": [
+          "https://baomoi.com/an-giang-lan-toa-gia-tri-nghe-thuat-truyen-thong-khmer-nam-bo-c56588782.epi"
+        ],
+        "median_tone": 12.051282051282,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-24",
+        "language": "vie",
+        "title": "Tin tức Khmer - Hình ảnh và video clip nóng mới nhất",
+        "urls": [
+          "https://baomoi.com/khmer-t49879788.epi"
+        ],
+        "median_tone": 13.7931034482759,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-24",
+        "language": "vie",
+        "title": "Vĩnh Long xác lập kỷ lục Việt Nam về trình diễn nhạc Ngũ âm Khmer",
+        "urls": [
+          "https://baomoi.com/vinh-long-xac-lap-ky-luc-viet-nam-ve-trinh-dien-nhac-ngu-am-khmer-c56587319.epi"
+        ],
+        "median_tone": 6.01092896174863,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-24",
+        "language": "vie",
+        "title": "Đồng bào Khmer tạ ơn thần Mặt Trăng trong lễ Oóc Om Bóc",
+        "urls": [
+          "https://vietnamnet.vn/dong-bao-khmer-ta-on-than-mat-trang-trong-le-ooc-om-boc-2578028.html"
+        ],
+        "median_tone": 4.83870967741935,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-25",
+        "language": "deu",
+        "title": "Brennpunkte -  China und Kambodscha starten großangelegte gemeinsame Militärübung",
+        "urls": [
+          "https://unternehmen-heute.de/news.php?newsid=6718886"
+        ],
+        "median_tone": 2.56410256410256,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-25",
+        "language": "eng",
+        "title": "Cambodia hosts Chinese military for Golden Dragon joint exercise to strengthen ties between the 2 nations",
+        "urls": [
+          "https://nypost.com/2026/11/25/world-news/cambodia-hosts-chinese-military-for-golden-dragon-joint-exercise-to-strengthen-ties-between-the-2-nations/"
+        ],
+        "median_tone": 2.30414746543779,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-25",
+        "language": "eng",
+        "title": "CAMBODIA-SIHANOUKVILLE-CHINA-JOINT EXERCISE",
+        "urls": [
+          "http://www.bignewsnetwork.com/news/279454078/cambodia-sihanoukville-china-joint-exercise",
+          "http://www.laosnews.net/news/279454078/cambodia-sihanoukville-china-joint-exercise"
+        ],
+        "median_tone": 3.2258064516129,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-25",
+        "language": "eng",
+        "title": "China, Cambodia stage largest-ever joint military drills",
+        "urls": [
+          "https://www.freemalaysiatoday.com/category/world/2026/11/25/china-cambodia-stage-largest-ever-joint-military-drills"
+        ],
+        "median_tone": 1.44927536231884,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-25",
+        "language": "eng",
+        "title": "Chinese participating troops arrive in Cambodia for exercise Golden Dragon-2026",
+        "urls": [
+          "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16501984.html"
+        ],
+        "median_tone": 1.44927536231884,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-25",
+        "language": "eng",
+        "title": "Type 96A tanks make rare appearance as China-Cambodia 'Golden Dragon' drills kick off at joint training center in Port Ream",
+        "urls": [
+          "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16502013.html"
+        ],
+        "median_tone": 2.12765957446809,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-25",
+        "language": "ita",
+        "title": "Esercitazione Golden Dragon: Cina e Cambogia schiérano 3.000 militari",
+        "urls": [
+          "https://www.ilfattoquotidiano.it/2026/11/25/esercitazione-golden-dragon-cina-cambogia-notizie/8583666/"
+        ],
+        "median_tone": 1.37524557956778,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-25",
+        "language": "ita",
+        "title": "Tremila militari e un'esercitazione senza precedenti insieme alla Cambogia | la Cina mostra di nuovo i muscoli fuori dai suoi confini",
+        "urls": [
+          "https://www.zazoom.it/2026-11-25/tremila-militari-e-unesercitazione-senza-precedenti-insieme-alla-cambogia-la-cina-mostra-di-nuovo-i-muscoli-fuori-dai-suoi-confini/19975569/"
+        ],
+        "median_tone": -0.392927308447937,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-26",
+        "language": "eng",
+        "title": "China, Cambodia conduct joint military exercise - People's Daily Online",
+        "urls": [
+          "https://en.people.cn/n3/2026/1126/c90000-20523222.html"
+        ],
+        "median_tone": 3.51699882766706,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-26",
+        "language": "eng",
+        "title": "Proposed U.S. tariffs could raise costs, hinder global trade: Cambodian experts-Xinhua",
+        "urls": [
+          "https://english.news.cn/20261126/4954f2cf3d8748658ac83aa8ec25af74/c.html"
+        ],
+        "median_tone": -3.38461538461538,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-26",
+        "language": "spa",
+        "title": "Denuncian que la UE importa este año más de 821.000 toneladas de arroz de Mercosur, Myanmar y Camboya un 22% inferiores a los de 2025",
+        "urls": [
+          "https://agroinformacion.com/denuncian-que-la-ue-importa-este-ano-mas-de-821-000-toneladas-de-arroz-de-mercosur-myanmar-y-camboya-un-22-inferiores-a-los-de-2025/"
+        ],
+        "median_tone": -1.09204368174727,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-26",
+        "language": "vie",
+        "title": "Trưởng ấp người Khmer gõ cửa từng nhà, đưa chính sách đến với đồng bào",
+        "urls": [
+          "https://baomoi.com/truong-ap-nguoi-khmer-go-cua-tung-nha-dua-chinh-sach-den-voi-dong-bao-c56607974.epi"
+        ],
+        "median_tone": 1.64765525982256,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-26",
+        "language": "vie",
+        "title": "Xe tăng chiến đấu chủ lực Trung Quốc lần đầu xuất hiện ở Campuchia: Tập trận chung có gì đáng chú ý?",
+        "urls": [
+          "https://soha.vn/xe-tang-chien-dau-chu-luc-trung-quoc-lan-dau-xuat-hien-o-campuchia-tap-tran-chung-co-gi-dang-chu-y-198261126105214106.htm"
+        ],
+        "median_tone": -0.31201248049922,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-26",
+        "language": "zho",
+        "title": "疑与国人杯葛泰国货有关！　7-11将从柬埔寨\"消失\" | 国际 | 東方網 馬來西亞東方日報",
+        "urls": [
+          "https://www.orientaldaily.com.my/news/international/2026/11/26/865854"
+        ],
+        "median_tone": -1.48809523809524,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-27",
+        "language": "eng",
+        "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks",
+        "urls": [
+          "http://www.malaysiasun.com/news/279464259/cambodia-thailand-agree-to-un-commission-site-visit-in-maritime-boundary-talks"
+        ],
+        "median_tone": 0.467289719626168,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-27",
+        "language": "eng",
+        "title": "Cambodia, Thailand agree to UN commission site visit in maritime boundary talks-Xinhua",
+        "urls": [
+          "https://english.news.cn/20261127/3368925270ca42af87d31ded99a09917/c.html",
+          "https://english.news.cn/asiapacific/20261127/40976b5fd4b147a3850ef1413fb7099f/c.html"
+        ],
+        "median_tone": 0.462962962962963,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-27",
+        "language": "fra",
+        "title": "Sarika Sor, une cheffe qui mélange les saveurs du Cambodge et du Nord",
+        "urls": [
+          "https://www.ici.fr/emissions/ici-ca-marche-avec-ici-nord/ici-ca-marche-avec-ici-nord-3157796"
+        ],
+        "median_tone": 0.443458980044346,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-27",
+        "language": "fra",
+        "title": "Une pétition lancée pour dénoncer les \"conditions de détention moyenâgeuses\" d'un Français au Cambodge",
+        "urls": [
+          "https://www.franceinfo.fr/monde/asie/une-petition-lancee-pour-denoncer-les-conditions-de-detention-moyenageuses-d-un-francais-au-cambodge_8303580.html"
+        ],
+        "median_tone": -6.66666666666667,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-27",
+        "language": "tha",
+        "title": "'ไทย-กัมพูชา' ตั้งคณะทำงานร่วมทางเทคนิคสางข้อพิพาททางทะเล เตรียมสำรวจพื้นที่จริง",
+        "urls": [
+          "https://www.dailynews.co.th/news/6395541/"
+        ],
+        "median_tone": -0.109289617486339,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-28",
+        "language": "vie",
+        "title": "Hình ảnh Thủ tướng Lê Minh Hưng đón lãnh đạo Lào, Campuchia, Myanmar tại Hà Nội",
+        "urls": [
+          "https://baomoi.com/hinh-anh-thu-tuong-le-minh-hung-don-lanh-dao-lao-campuchia-myanmar-tai-ha-noi-c56622792.epi",
+          "https://tienphong.vn/hinh-anh-thu-tuong-le-minh-hung-don-lanh-dao-lao-campuchia-myanmar-tai-ha-noi-post1898316.tpo"
+        ],
+        "median_tone": 4.095307917888565,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-28",
+        "language": "vie",
+        "title": "Thủ tướng Lê Minh Hưng tiếp Thủ tướng Campuchia Hun Manet",
+        "urls": [
+          "https://baotintuc.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-post1406523.html",
+          "https://vtv.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-100261128124014795.htm"
+        ],
+        "median_tone": 3.610707615687905,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-28",
+        "language": "vie",
+        "title": "Thủ tướng đề xuất 'cơ sở sản xuất chung' với Lào, Campuchia và Myanmar",
+        "urls": [
+          "https://baomoi.com/thu-tuong-de-xuat-co-so-san-xuat-chung-voi-lao-campuchia-va-myanmar-c56625773.epi"
+        ],
+        "median_tone": 5.3416149068323,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-28",
+        "language": "vie",
+        "title": "Việt Nam - Campuchia hướng tới thương mại 20 tỷ USD",
+        "urls": [
+          "http://vov.vn/chinh-tri/viet-nam-campuchia-huong-toi-thuong-mai-20-ty-usd-post1353988.vov"
+        ],
+        "median_tone": 5.8659217877095,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-28",
+        "language": "zho",
+        "title": "泰柬边境紧张冲击业务 Mama快熟面关闭柬埔寨工厂",
+        "urls": [
+          "https://www.chinapress.com.my/20261128/%E6%B3%B0%E6%9F%AC%E4%BA%A4%E6%81%B6%E6%8C%81%E7%BB%AD-mama%E5%BF%AB%E7%86%9F%E9%9D%A2%E9%80%80%E5%87%BA%E6%9F%AC%E5%9F%94%E5%AF%A8/"
+        ],
+        "median_tone": -3.76470588235294,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-29",
+        "language": "vie",
+        "title": "Thủ tướng Hun Manet: Campuchia coi trọng gìn giữ, vun đắp quan hệ hữu nghị với Việt Nam",
+        "urls": [
+          "https://thanhtra.com.vn/doi-ngoai-97D2D2A31/thu-tuong-hun-manet-campuchia-coi-trong-gin-giu-vun-dap-quan-he-huu-nghi-voi-viet-nam-492b67b91.html"
+        ],
+        "median_tone": 8.32157968970381,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-29",
+        "language": "vie",
+        "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Thủ tướng Campuchia Hun Manet",
+        "urls": [
+          "https://www.sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-thu-tuong-campuchia-hun-manet-post884205.html"
+        ],
+        "median_tone": 8.7281795511222,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-30",
+        "language": "eng",
+        "title": "Cambodia's int'l tourist arrivals plunge 42.6 pct to 2.72 mln in Jan.-Oct. 2026-Xinhua",
+        "urls": [
+          "https://english.news.cn/20261130/c6e32368379947e78af4d1d7d2fbdb29/c.html"
+        ],
+        "median_tone": -2.91970802919708,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-30",
+        "language": "eng",
+        "title": "Cambodian parliament passes 10.47 bln USD draft budget for 2027, up 3.9 pct-Xinhua",
+        "urls": [
+          "https://english.news.cn/20261130/ec769ccbcb8b45f98638750f8d5b073c/c.html"
+        ],
+        "median_tone": -0.574712643678161,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-30",
+        "language": "eng",
+        "title": "Marrybrown enters Cambodia with first outlet in Phnom Penh",
+        "urls": [
+          "https://insideretail.asia/2026/11/30/marrybrown-enters-cambodia-with-first-outlet-in-phnom-penh/"
+        ],
+        "median_tone": 4.06091370558376,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-30",
+        "language": "fra",
+        "title": "« Des conditions inhumaines »… La famille de Nicolas Manuby se bat pour le sortir de l'enfer de la prison au Cambodge",
+        "urls": [
+          "https://www.20minutes.fr/societe/4266976-20261130-conditions-inhumaines-famille-nicolas-manuby-bat-sortir-enfer-prison-cambodge"
+        ],
+        "median_tone": -3.76712328767123,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-30",
+        "language": "tha",
+        "title": "กัมพูชาชูข้อดีอยู่ในรายชื่อ \"ประเทศด้อยพัฒนา\" ตั้งเป้าพ้นสถานะในปี 2572",
+        "urls": [
+          "https://www.dailynews.co.th/news/6401531/"
+        ],
+        "median_tone": 0.0,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-11-30",
+        "language": "vie",
+        "title": "Quy tập thêm sáu hài cốt liệt sĩ tại Campuchia",
+        "urls": [
+          "https://tienphong.vn/quy-tap-them-sau-hai-cot-liet-si-tai-campuchia-post1898802.tpo"
+        ],
+        "median_tone": -7.27272727272727,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-01",
+        "language": "fra",
+        "title": "Ces infirmières étudiantes veulent mettre le cap sur le Cambodge pour leur projet solidaire",
+        "urls": [
+          "https://www.sudouest.fr/etudiant/ces-infirmieres-etudiantes-veulent-mettre-le-cap-sur-le-cambodge-pour-leur-projet-solidaire-31728015.php"
+        ],
+        "median_tone": 0.980392156862745,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-01",
+        "language": "vie",
+        "title": "Campuchia cam kết chấm dứt HIV/AIDS vào năm 2030",
+        "urls": [
+          "https://baomoi.com/campuchia-cam-ket-cham-dut-hiv-aids-vao-nam-2030-c56646728.epi"
+        ],
+        "median_tone": 0.491400491400491,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-01",
+        "language": "vie",
+        "title": "Nhóm người Trung Quốc tuyển 283 người Việt sang Campuchia lừa đảo mạo danh VinFast",
+        "urls": [
+          "https://kevesko.vn/20261201/nhom-nguoi-trung-quoc-tuyen-283-nguoi-viet-sang-campuchia-lua-dao-mao-danh-vinfast-45229603.html"
+        ],
+        "median_tone": -2.84900284900285,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-02",
+        "language": "eng",
+        "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine",
+        "urls": [
+          "https://www.news4jax.com/news/world/2026/12/02/cambodia-to-investigate-viral-plea-purportedly-from-man-forced-to-fight-in-ukraine/"
+        ],
+        "median_tone": -4.32900432900433,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-02",
+        "language": "fra",
+        "title": "Le Cambodge veut secourir des ressortissants forcés de combattre en Ukraine",
+        "urls": [
+          "https://www.lessentiel.lu/fr/story/guerre-russie-ukraine-le-cambodge-veut-sauver-ses-citoyens-pieges-en-ukraine-103677504"
+        ],
+        "median_tone": -5.13595166163142,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-02",
+        "language": "ind",
+        "title": "Ditreskrimsus Polda Lampung Tangkap Dua Joki dan Telemarketing Judi Online Jebolan Kamboja",
+        "urls": [
+          "https://lampung.viva.co.id/berita/10868-ditreskrimsus-polda-lampung-tangkap-dua-joki-dan-telemarketing-judi-online-jebolan-kamboja"
+        ],
+        "median_tone": -4.60122699386503,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-02",
+        "language": "ron",
+        "title": "De ce a călătorit Angelina Jolie în Filipine și Cambodgia. Ce legătură are actrița cu cele două țări",
+        "urls": [
+          "https://click.ro/vedete/vedete-internationale/de-ce-a-calatorit-angelina-jolie-in-filipine-si-2575858.html"
+        ],
+        "median_tone": 3.6036036036036,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-02",
+        "language": "swe",
+        "title": "Kambodjaner tvångsrekryterade till Ukrainakriget",
+        "urls": [
+          "https://www.gp.se/nyheter/varlden/kambodjaner-tvangsrekryterade-till-ukrainakriget.375e4b4f-7116-515f-8843-ceb5af7a9c1d"
+        ],
+        "median_tone": -4.76190476190476,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-02",
+        "language": "vie",
+        "title": "Thanh niên mở nhiều tài khoản ngân hàng, giúp tội phạm ở Campuchia lừa đảo",
+        "urls": [
+          "https://baomoi.com/thanh-nien-mo-nhieu-tai-khoan-ngan-hang-giup-toi-pham-o-campuchia-lua-dao-c56652440.epi"
+        ],
+        "median_tone": -4.28134556574924,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-02",
+        "language": "vie",
+        "title": "Tây Ninh đón 200 hài cốt liệt sĩ từ Campuchia trở về",
+        "urls": [
+          "https://baomoi.com/tay-ninh-don-200-hai-cot-liet-si-tu-campuchia-tro-ve-c56656090.epi"
+        ],
+        "median_tone": -2.09205020920502,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-02",
+        "language": "vie",
+        "title": "Tây Ninh đón 200 liệt sĩ hy sinh ở Campuchia trở về với đất mẹ",
+        "urls": [
+          "https://kienthuc.net.vn/tay-ninh-don-200-liet-si-hy-sinh-o-campuchia-tro-ve-voi-dat-me-post1650106.html"
+        ],
+        "median_tone": -1.86666666666667,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-02",
+        "language": "vie",
+        "title": "UNESCO ghi danh di sản văn hóa phi vật thể của Thái Lan, Campuchia và Hàn Quốc",
+        "urls": [
+          "https://thethaovanhoa.vn/unesco-ghi-danh-di-san-van-hoa-phi-vat-the-cua-thai-lan-campuchia-va-han-quoc-20261202201947652.htm"
+        ],
+        "median_tone": 4.08163265306122,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-03",
+        "language": "eng",
+        "title": "CAMBODIA-SIEM REAP-TECHO PEACE MUSEUM-INAUGURATION",
+        "urls": [
+          "http://www.laosnews.net/news/279481784/cambodia-siem-reap-techo-peace-museum-inauguration"
+        ],
+        "median_tone": -1.47058823529412,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-03",
+        "language": "spa",
+        "title": "Camboya incautó tres buques que transportaban carga norcoreana, en violación de las sanciones de la ONU",
+        "urls": [
+          "https://world.kbs.co.kr/service/news_view.htm?lang=s&Seq_Code=100368"
+        ],
+        "median_tone": -1.28205128205128,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-04",
+        "language": "eng",
+        "title": "Cambodia opens new peace museum shaped like a landmine to highlight UXO risks",
+        "urls": [
+          "http://thepeninsulaqatar.com/article/04/12/2026/cambodia-opens-new-peace-museum-shaped-like-a-landmine-to-highlight-uxo-risks"
+        ],
+        "median_tone": -2.88065843621399,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-04",
+        "language": "eng",
+        "title": "DFI partners with Carrefour to expand supermarket offerings in Cambodia",
+        "urls": [
+          "https://insideretail.asia/2026/12/04/dfi-partners-with-carrefour-to-expand-supermarket-offerings-in-cambodia/"
+        ],
+        "median_tone": 8.59375,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-04",
+        "language": "slv",
+        "title": "Tekmovalka za mis Kambodže umrla pri 24 letih, njen fant je nekaj ur pred tragedijo objavil skupni posnetek",
+        "urls": [
+          "https://vecer.com/kronika/selenda-grande-smrt-prometna-nesreca-10501868"
+        ],
+        "median_tone": -2.30769230769231,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-04",
+        "language": "vie",
+        "title": "26 năm tìm kiếm hài cốt liệt sĩ Việt Nam ở Campuchia: Chạy đua với thời gian",
+        "urls": [
+          "https://thanhnien.vn/26-nam-tim-kiem-hai-cot-liet-si-viet-nam-o-campuchia-chay-dua-voi-thoi-gian-18526120408480789.htm"
+        ],
+        "median_tone": -4.41035474592522,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-04",
+        "language": "vie",
+        "title": "Ông Hun Sen công bố số tiền Campuchia mua vũ khí",
+        "urls": [
+          "https://tuoitre.vn/ong-hun-sen-cong-bo-so-tien-campuchia-mua-vu-khi-100261204214234768.htm"
+        ],
+        "median_tone": -4.56273764258555,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-04",
+        "language": "zho",
+        "title": "第十一届世界潮商大会在柬埔寨举行",
+        "urls": [
+          "https://baijiahao.baidu.com/s?id=1883607279151272845"
+        ],
+        "median_tone": 2.51716247139588,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-05",
+        "language": "eng",
+        "title": "CAMBODIA-SIEM REAP-TA PROHM TEMPLE-GATE-RESTORATION-COMPLETION",
+        "urls": [
+          "http://www.laosnews.net/news/279484977/cambodia-siem-reap-ta-prohm-temple-gate-restoration-completion"
+        ],
+        "median_tone": -1.13636363636364,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-05",
+        "language": "fra",
+        "title": "Cambodge : distribution de riz fourni par la Chine au titre de l'aide d'urgence - Xinhua",
+        "urls": [
+          "http://french.xinhuanet.com/20261205/2bbf5550738449f58e18ab89c8fd8346/c.html"
+        ],
+        "median_tone": -2.89473684210526,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-07",
+        "language": "eng",
+        "title": "Air Cambodia Orders Up to 20 Boeing 737 MAX Jets",
+        "urls": [
+          "https://eturbonews.com/air-cambodia-boeing-737-max-order-singapore-airshow/"
+        ],
+        "median_tone": 1.65745856353591,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-07",
+        "language": "eng",
+        "title": "Chinese and Cambodian navies rescue fisherman during joint Golden Dragon exercise",
+        "urls": [
+          "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/chinese-and-cambodian-navies-rescue-fisherman-during-joint-golden-dragon-exercise"
+        ],
+        "median_tone": 6.78571428571429,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-07",
+        "language": "eng",
+        "title": "Renewal Of Cambodia-U.S. Military Exercise Fortifies Bilateral Defense Commitment",
+        "urls": [
+          "https://www.eurasiareview.com/07122026-renewal-of-cambodia-u-s-military-exercise-fortifies-bilateral-defense-commitment/"
+        ],
+        "median_tone": 1.79153094462541,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-07",
+        "language": "vie",
+        "title": "Xác nhận Campuchia đã chi 1 tỷ USD mua vũ khí, ông Hun Sen làm rõ vai trò của mình",
+        "urls": [
+          "https://soha.vn/xac-nhan-campuchia-da-chi-1-ty-usd-mua-vu-khi-ong-hun-sen-lam-ro-vai-tro-cua-minh-198261207150207884.htm"
+        ],
+        "median_tone": -1.82555780933063,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-08",
+        "language": "kor",
+        "title": "캄보디아 \"태국군 불법 점령, 피란민 2만명 귀향 못 해\"",
+        "urls": [
+          "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292411&PAGE_CD=N0002&CMPT_CD=M0117"
+        ],
+        "median_tone": -6.04719764011799,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-08",
+        "language": "kor",
+        "title": "캄보디아가 전 세계에 밝힌 빗물 해법 - 오마이뉴스",
+        "urls": [
+          "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292364&CMPT_CD=M0153"
+        ],
+        "median_tone": 1.58033362598771,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-08",
+        "language": "tha",
+        "title": "'รมว.กห.'โต้'สส.กังฟู' ซัดอย่าสร้างกระแส 'หาแสง'จากชายแดน'ไทย-กัมพูชา'",
+        "urls": [
+          "https://www.dailynews.co.th/news/6423248/"
+        ],
+        "median_tone": -1.3986013986014,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-08",
+        "language": "vie",
+        "title": "Bộ CHQS tỉnh Tây Ninh khám bệnh, cấp thuốc, tặng quà quân và dân Campuchia",
+        "urls": [
+          "https://baomoi.com/bo-chqs-tinh-tay-ninh-kham-benh-cap-thuoc-tang-qua-quan-va-dan-campuchia-c56706810.epi"
+        ],
+        "median_tone": 2.94117647058823,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-08",
+        "language": "vie",
+        "title": "Các nhóm mặt hàng có thế mạnh xuất nhập khẩu với Campuchia",
+        "urls": [
+          "https://baophapluat.vn/cac-nhom-mat-hang-co-the-manh-xuat-nhap-khau-voi-campuchia.html"
+        ],
+        "median_tone": 2.08333333333333,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-09",
+        "language": "eng",
+        "title": "ADB backs 74 mln USD climate-resilient road project in Cambodia's Siem Reap province-Xinhua",
+        "urls": [
+          "https://english.news.cn/20261209/e2a4b3667b124094887401a5be56c2c5/c.html"
+        ],
+        "median_tone": 3.40136054421769,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-09",
+        "language": "eng",
+        "title": "Cambodia, South Korea deepen research ties, tackle skills gap",
+        "urls": [
+          "https://www.universityworldnews.com/post.php?story=20261209022906387"
+        ],
+        "median_tone": 3.75,
+        "weight": 0.006060606060606061
+      },
+      {
+        "day": "2026-12-09",
+        "language": "eng",
+        "title": "China, Cambodia hold exchange events in \"Golden Dragon-2026\" joint exercise",
+        "urls": [
+          "http://eng.chinamil.com.cn/2025xb/C_251453/EC/16504821.html",
+          "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16504818.html"
+        ],
+        "median_tone": 5.55555555555556,
+        "weight": 0.006060606060606061
+      }
+    ],
+    "convention": "50 + 50 * clip(mean group tone / 7, -1, 1); not calibrated to public opinion",
+    "rules": {
+      "minimum_complete_days": 20,
+      "minimum_groups": 80,
+      "maximum_age_days": 2,
+      "calendar_window": 28
+    }
   },
   "reading_policy": {
     "version": "associative-media-reading-v1",

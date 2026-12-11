@@ -131,7 +131,9 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
 .tl-annotation path { transition:opacity .15s ease; }
 .tl-annotation:hover path { opacity:.75; }
 .bub-circle { cursor:pointer; transition:filter .15s ease; }
-.bub-circle:hover { filter:brightness(1.12); }
+.bub-target { cursor:pointer; }
+.bub-target:focus-visible { outline:2px solid var(--blue); outline-offset:4px; }
+.bub-target:hover .bub-circle,.bub-target:focus .bub-circle { stroke-width:4; }
 .fade-late { opacity:0; animation:fadeUp .6s ease-out forwards; animation-delay:1.1s; }
 .crm-flagbar { height:4px; background:linear-gradient(90deg, var(--blue) 0 33%, var(--red) 33% 66%, var(--blue) 66% 100%); }
 .crm-masthead { padding:28px 32px 20px; max-width:1180px; margin:0 auto; display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap; }
@@ -276,7 +278,7 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
       <h1 class="crm-title crm-serif">Cambodia Reputation Monitor</h1>
       <p class="crm-subtitle">Tracking coverage of Cambodia — experimental press tone, historical trends and economic context. Not a public-opinion poll.</p>
     </div>
-    <div class="crm-updated">Page generated<br><strong>Dec 11, 2026, 08:13</strong></div>
+    <div class="crm-updated">Page generated<br><strong>Dec 11, 2026, 08:35</strong></div>
   </div>
   <div class="crm-wrap">
 
@@ -326,7 +328,7 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
     </aside>
     </div>
 
-    <div class="crm-section fade-up d2"><div class="crm-section-head"><h2 class="crm-h2 crm-serif">Tourism, investment, geopolitics &amp; Hot Topic</h2><span class="crm-section-note">Historical reference</span></div><div class="crm-card crm-section-body"><p>Position = legacy valence · bubble size = legacy attention. Last available observations, from different dates; not current coverage and not comparable with the experimental snapshot.</p><svg viewBox="0 0 1080 290" width="100%" style="display:block;overflow:visible" role="img" aria-label="Active topics by tone and attention"><line x1="540.0" y1="20" x2="540.0" y2="250" stroke="var(--gridline)" stroke-width="1" stroke-dasharray="3 4"/><line x1="60" y1="250" x2="1020" y2="250" stroke="var(--baseline)" stroke-width="1"/><text x="60" y="272" class="axis-text-strong">← Negative</text><text x="540.0" y="272" class="axis-text" text-anchor="middle">Neutral (50)</text><text x="1020" y="272" class="axis-text-strong" text-anchor="end">Positive →</text><line x1="542.7187012176084" y1="250" x2="542.7187012176084" y2="220" stroke="var(--aqua)" stroke-width="1" opacity="0.35"/><g class="bubble-in" style="animation-delay:0.2s"><circle class="bub-circle" cx="542.7187012176084" cy="220" r="24.0" fill="var(--aqua)" fill-opacity="0.16" stroke="var(--aqua)" stroke-width="2"  data-date="2026-09-13" data-name="Tourism" data-tone="50" data-attention="0"/></g><line x1="460.4274617723228" y1="250" x2="460.4274617723228" y2="150" stroke="var(--orange)" stroke-width="1" opacity="0.35"/><g class="bubble-in" style="animation-delay:0.35s"><circle class="bub-circle" cx="460.4274617723228" cy="150" r="24.0" fill="var(--orange)" fill-opacity="0.16" stroke="var(--orange)" stroke-width="2"  data-date="2026-10-02" data-name="Investment" data-tone="42" data-attention="0"/></g><line x1="500.1345591879397" y1="250" x2="500.1345591879397" y2="70" stroke="var(--violet)" stroke-width="1" opacity="0.35"/><g class="bubble-in" style="animation-delay:0.5s"><circle class="bub-circle" cx="500.1345591879397" cy="70" r="43.42857142857143" fill="var(--violet)" fill-opacity="0.16" stroke="var(--violet)" stroke-width="2"  data-date="2026-09-24" data-name="Geopolitics" data-tone="46" data-attention="29"/></g><line x1="540.9588332366977" y1="250" x2="540.9588332366977" y2="195" stroke="var(--neutral-fill)" stroke-width="1" opacity="0.35"/><g class="bubble-in" style="animation-delay:0.6499999999999999s"><circle class="bub-circle is-hot" cx="540.9588332366977" cy="195" r="58.0" fill="var(--neutral-fill)" fill-opacity="0.16" stroke="var(--neutral-fill)" stroke-width="2" stroke-dasharray="4 3" data-date="2026-09-13" data-name="Hot Topic" data-tone="50" data-attention="50" data-real-title="NPCI International"/></g></svg><div class="crm-bubble-legend">Topics shown: <span style="color:var(--aqua);font-weight:600">Tourism</span>, <span style="color:var(--orange);font-weight:600">Investment</span>, <span style="color:var(--violet);font-weight:600">Geopolitics</span>, <span style="color:var(--text-muted);font-weight:600">🔥 Hot Topic</span> — hover or tap a bubble for its exact tone/attention.</div><p class="crm-bubble-legend">Tourism: 2026-09-13 · Investment: 2026-10-02 · Geopolitics: 2026-09-24 · NPCI International: 2026-09-13</p><p class="crm-bubble-legend">Hot Topic is the last detected news theme, not a newly detected event.</p></div></div>
+    <div class="crm-section fade-up d2"><div class="crm-section-head"><h2 class="crm-h2 crm-serif">Tourism, investment, geopolitics &amp; Hot Topic</h2><span class="crm-section-note">Historical reference</span></div><div class="crm-card crm-section-body"><p>Position = legacy valence · bubble size = legacy attention. Last available observations, from different dates; not current coverage and not comparable with the experimental snapshot.</p><svg class="crm-bubble-chart" viewBox="0 0 1080 555" width="100%" style="display:block" role="group" aria-label="Historical topics by valence and attention"><line x1="540" y1="15" x2="540" y2="510" stroke="var(--gridline)" stroke-dasharray="3 4"/><g class="bub-target" tabindex="0" role="button" aria-label="Tourism. Valence 50 · Attention 0 · 2026-09-13" data-name="Tourism" data-tone="50" data-attention="0" data-date="2026-09-13" data-color="var(--aqua)"><line x1="542.7187012176084" y1="65" x2="542.7187012176084" y2="510" stroke="var(--aqua)" opacity="0.18" pointer-events="none"/><circle class="bub-circle" cx="542.7187012176084" cy="65" r="24.0" fill="var(--aqua)" fill-opacity="0.22" stroke="var(--aqua)" stroke-width="3" /><text x="582.7187012176084" y="55" text-anchor="start" fill="var(--text-primary)" font-size="18" font-weight="700">Tourism</text><text x="582.7187012176084" y="80" text-anchor="start" fill="var(--text-secondary)" font-size="14">Valence 50 · Attention 0 · 2026-09-13</text></g><g class="bub-target" tabindex="0" role="button" aria-label="Investment. Valence 42 · Attention 0 · 2026-10-02" data-name="Investment" data-tone="42" data-attention="0" data-date="2026-10-02" data-color="var(--blue)"><line x1="460.4274617723228" y1="175" x2="460.4274617723228" y2="510" stroke="var(--blue)" opacity="0.18" pointer-events="none"/><circle class="bub-circle" cx="460.4274617723228" cy="175" r="24.0" fill="var(--blue)" fill-opacity="0.22" stroke="var(--blue)" stroke-width="3" /><text x="500.4274617723228" y="165" text-anchor="start" fill="var(--text-primary)" font-size="18" font-weight="700">Investment</text><text x="500.4274617723228" y="190" text-anchor="start" fill="var(--text-secondary)" font-size="14">Valence 42 · Attention 0 · 2026-10-02</text></g><g class="bub-target" tabindex="0" role="button" aria-label="Geopolitics. Valence 46 · Attention 29 · 2026-09-24" data-name="Geopolitics" data-tone="46" data-attention="29" data-date="2026-09-24" data-color="var(--violet)"><line x1="500.1345591879397" y1="285" x2="500.1345591879397" y2="510" stroke="var(--violet)" opacity="0.18" pointer-events="none"/><circle class="bub-circle" cx="500.1345591879397" cy="285" r="37.714285714285715" fill="var(--violet)" fill-opacity="0.22" stroke="var(--violet)" stroke-width="3" /><text x="553.8488449022254" y="275" text-anchor="start" fill="var(--text-primary)" font-size="18" font-weight="700">Geopolitics</text><text x="553.8488449022254" y="300" text-anchor="start" fill="var(--text-secondary)" font-size="14">Valence 46 · Attention 29 · 2026-09-24</text></g><g class="bub-target" tabindex="0" role="button" aria-label="Hot Topic: NPCI International. Valence 50 · Attention 50 · 2026-09-13" data-name="Hot Topic: NPCI International" data-tone="50" data-attention="50" data-date="2026-09-13" data-color="var(--red)"><line x1="540.9588332366977" y1="395" x2="540.9588332366977" y2="510" stroke="var(--red)" opacity="0.18" pointer-events="none"/><circle class="bub-circle" cx="540.9588332366977" cy="395" r="48.0" fill="var(--red)" fill-opacity="0.22" stroke="var(--red)" stroke-width="3" stroke-dasharray="5 3"/><text x="604.9588332366977" y="385" text-anchor="start" fill="var(--text-primary)" font-size="18" font-weight="700">Hot Topic: NPCI International</text><text x="604.9588332366977" y="410" text-anchor="start" fill="var(--text-secondary)" font-size="14">Valence 50 · Attention 50 · 2026-09-13</text></g><line x1="60" y1="510" x2="1020" y2="510" stroke="var(--baseline)"/><text x="60" y="535" class="axis-text-strong">← Negative</text><text x="540" y="535" text-anchor="middle" class="axis-text">Neutral (50)</text><text x="1020" y="535" text-anchor="end" class="axis-text-strong">Positive →</text></svg><div class="crm-bubble-legend" style="display:grid;gap:8px"><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--aqua);margin-right:6px"></i><strong>Tourism</strong> — Valence 50 · Attention 0 · 2026-09-13</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--blue);margin-right:6px"></i><strong>Investment</strong> — Valence 42 · Attention 0 · 2026-10-02</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--violet);margin-right:6px"></i><strong>Geopolitics</strong> — Valence 46 · Attention 29 · 2026-09-24</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:6px"></i><strong>Hot Topic: NPCI International</strong> — Valence 50 · Attention 50 · 2026-09-13</span></div><p class="crm-bubble-legend">Labels stay visible. Hover, tap or focus a bubble for details. Colour identifies the topic, not whether its tone is positive or negative; vertical lanes only separate labels.</p><p class="crm-bubble-legend">Tourism: 2026-09-13 · Investment: 2026-10-02 · Geopolitics: 2026-09-24 · NPCI International: 2026-09-13</p><p class="crm-bubble-legend">Hot Topic is the last detected news theme, not a newly detected event.</p></div></div>
 
     <div class="crm-section fade-up d2">
       <div class="crm-section-head"><h2 class="crm-h2 crm-serif">Topics in the collected press sample</h2><span class="crm-section-note">Dated sample · overlapping themes</span></div>
@@ -734,7 +736,7 @@ svg [data-slug].series-hidden { opacity:0 !important; pointer-events:none; }
 
     <div class="crm-footer">
       <span>Sources: GDELT GKG (dated systematic sample) · GDELT DOC 2.0 (legacy) · Wikipedia Pageviews · Ministry of Tourism · World Bank Open Data · NBC · Reddit · YouTube (SerpApi)</span>
-      <span>Page generated Dec 11, 2026, 08:13 from real collected data</span>
+      <span>Page generated Dec 11, 2026, 08:35 from real collected data</span>
       <span><a href="#" id="crm-contact-open" class="crm-contact-link">Contact</a></span>
     </div>
   </div>
@@ -931,33 +933,32 @@ document.querySelectorAll('svg[id^="spectrum-"], svg[id^="tl-"]').forEach(crmEna
   });
 })();
 
-// Bubble chart: no permanent labels (they collided whenever topics clustered
-// near the same valence — see render_bubble_chart's docstring), so every
-// bubble's name/tone/attention lives in a hover/click tooltip instead, and
-// hovering brings that bubble to the front (re-appending it as the last SVG
-// child — paint order in SVG is DOM order, there's no z-index) so an
-// overlapped circle is still fully readable once focused.
+// Stable targets: no DOM reordering or entry-animation restart on hover.
 (function () {
-  var tip = document.getElementById('crm-bubble-tip');
-  if (!tip) return;
-  document.querySelectorAll('.bub-circle').forEach(function (el) {
-    var color = el.getAttribute('fill');
+  var tip=document.getElementById('crm-bubble-tip');
+  if(!tip)return;
+  document.querySelectorAll('.bub-target').forEach(function(el) {
+    function hide() {tip.classList.remove('is-visible');}
     function reveal(evt) {
-      var name = el.getAttribute('data-real-title') ? 'Hot topic: ' + el.getAttribute('data-real-title')
-                                                      : el.getAttribute('data-name');
-      tip.innerHTML = '<div class="tip-series"><span class="tip-dot" style="background:' + color + '"></span>' + name + '</div>' +
-        '<div class="tip-month">tone ' + el.getAttribute('data-tone') + ' · attention ' + el.getAttribute('data-attention') + ' · ' + el.getAttribute('data-date') + '</div>';
-      tip.classList.add('is-visible');
-      crmPositionTip(tip, evt);
+      tip.replaceChildren();
+      var title=document.createElement('div');title.className='tip-series';
+      var dot=document.createElement('span');dot.className='tip-dot';dot.style.background=el.dataset.color;
+      title.append(dot,document.createTextNode(el.dataset.name));
+      var detail=document.createElement('div');detail.className='tip-month';
+      detail.textContent='Valence '+el.dataset.tone+' · attention '+el.dataset.attention+' · '+el.dataset.date;
+      tip.append(title,detail);tip.classList.add('is-visible');
+      var box=el.querySelector('circle').getBoundingClientRect();
+      crmPositionTip(tip,evt && Number.isFinite(evt.clientX) ? evt : {clientX:box.x+box.width/2,clientY:box.y+box.height/2});
     }
-    el.addEventListener('mouseenter', function (evt) {
-      el.parentNode.parentNode.appendChild(el.parentNode); // bring this bubble's <g> to the front
-      reveal(evt);
-    });
-    el.addEventListener('mousemove', reveal);
-    el.addEventListener('mouseleave', function () { tip.classList.remove('is-visible'); });
-    el.addEventListener('click', reveal);
+    el.addEventListener('pointerenter',reveal);
+    el.addEventListener('pointermove',reveal);
+    el.addEventListener('pointerleave',hide);
+    el.addEventListener('focus',reveal);
+    el.addEventListener('blur',hide);
+    el.addEventListener('click',reveal);
+    el.addEventListener('keydown',function(evt) {if(evt.key==='Escape')hide();if(evt.key==='Enter'||evt.key===' '){evt.preventDefault();reveal();}});
   });
+  window.addEventListener('scroll',function(){tip.classList.remove('is-visible');},true);
 })();
 
 // Tone trend chart: same crosshair pattern, single series — snaps to the

@@ -1,0 +1,719 @@
+{
+  "daily": {
+    "version": "observed-media-tone-28d-v0.1",
+    "retrospective": true,
+    "description": "Daily trailing 28-calendar-day calculations with current publisher registry and original ingestion filters. Not archived published scores.",
+    "points": [
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-21",
+        "value": null,
+        "window_start": "2026-09-24",
+        "complete_days": 1,
+        "groups": 4,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 16
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-22",
+        "value": null,
+        "window_start": "2026-09-25",
+        "complete_days": 2,
+        "groups": 7,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 32
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-23",
+        "value": null,
+        "window_start": "2026-09-26",
+        "complete_days": 3,
+        "groups": 12,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 48
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-24",
+        "value": null,
+        "window_start": "2026-09-27",
+        "complete_days": 4,
+        "groups": 13,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 64
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-25",
+        "value": null,
+        "window_start": "2026-09-28",
+        "complete_days": 5,
+        "groups": 13,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 80
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-26",
+        "value": null,
+        "window_start": "2026-09-29",
+        "complete_days": 6,
+        "groups": 14,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 96
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-27",
+        "value": null,
+        "window_start": "2026-09-30",
+        "complete_days": 7,
+        "groups": 21,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 112
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-28",
+        "value": null,
+        "window_start": "2026-10-01",
+        "complete_days": 8,
+        "groups": 37,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 128
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-29",
+        "value": null,
+        "window_start": "2026-10-02",
+        "complete_days": 9,
+        "groups": 59,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 144
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-30",
+        "value": null,
+        "window_start": "2026-10-03",
+        "complete_days": 10,
+        "groups": 62,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 160
+        }
+      },
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-31",
+        "value": null,
+        "window_start": "2026-10-04",
+        "complete_days": 11,
+        "groups": 70,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 176
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-01",
+        "value": null,
+        "window_start": "2026-10-05",
+        "complete_days": 12,
+        "groups": 72,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 192
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-02",
+        "value": null,
+        "window_start": "2026-10-06",
+        "complete_days": 13,
+        "groups": 77,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 208
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-03",
+        "value": null,
+        "window_start": "2026-10-07",
+        "complete_days": 14,
+        "groups": 83,
+        "reasons": [
+          "fewer_than_20_complete_days"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 224
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-04",
+        "value": null,
+        "window_start": "2026-10-08",
+        "complete_days": 15,
+        "groups": 90,
+        "reasons": [
+          "fewer_than_20_complete_days"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 240
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-05",
+        "value": null,
+        "window_start": "2026-10-09",
+        "complete_days": 16,
+        "groups": 96,
+        "reasons": [
+          "fewer_than_20_complete_days"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 256
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-06",
+        "value": null,
+        "window_start": "2026-10-10",
+        "complete_days": 17,
+        "groups": 99,
+        "reasons": [
+          "fewer_than_20_complete_days"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 272
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-07",
+        "value": null,
+        "window_start": "2026-10-11",
+        "complete_days": 18,
+        "groups": 99,
+        "reasons": [
+          "fewer_than_20_complete_days"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 288
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-08",
+        "value": null,
+        "window_start": "2026-10-12",
+        "complete_days": 19,
+        "groups": 101,
+        "reasons": [
+          "fewer_than_20_complete_days"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 304
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-09",
+        "value": 41.80977054741361,
+        "window_start": "2026-10-13",
+        "complete_days": 20,
+        "groups": 105,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 320
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-10",
+        "value": 40.717359458497754,
+        "window_start": "2026-10-14",
+        "complete_days": 21,
+        "groups": 109,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 336
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-11",
+        "value": 41.79055842177857,
+        "window_start": "2026-10-15",
+        "complete_days": 22,
+        "groups": 116,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 352
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-12",
+        "value": 41.63393212381507,
+        "window_start": "2026-10-16",
+        "complete_days": 23,
+        "groups": 125,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 368
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-13",
+        "value": 42.91526809395763,
+        "window_start": "2026-10-17",
+        "complete_days": 24,
+        "groups": 132,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 384
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-14",
+        "value": 46.33632926128901,
+        "window_start": "2026-10-18",
+        "complete_days": 25,
+        "groups": 150,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 400
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-15",
+        "value": 47.93279962841604,
+        "window_start": "2026-10-19",
+        "complete_days": 26,
+        "groups": 166,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 416
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-16",
+        "value": 49.121703400991684,
+        "window_start": "2026-10-20",
+        "complete_days": 27,
+        "groups": 179,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 432
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-17",
+        "value": 49.20620196969685,
+        "window_start": "2026-10-21",
+        "complete_days": 28,
+        "groups": 182,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-18",
+        "value": 49.07526262885148,
+        "window_start": "2026-10-22",
+        "complete_days": 28,
+        "groups": 183,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-19",
+        "value": 49.566354228952605,
+        "window_start": "2026-10-23",
+        "complete_days": 28,
+        "groups": 184,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-20",
+        "value": 50.34448008659116,
+        "window_start": "2026-10-24",
+        "complete_days": 28,
+        "groups": 186,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-21",
+        "value": 50.40999719244232,
+        "window_start": "2026-10-25",
+        "complete_days": 28,
+        "groups": 188,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-22",
+        "value": 50.244927485921984,
+        "window_start": "2026-10-26",
+        "complete_days": 28,
+        "groups": 189,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-23",
+        "value": 50.249677386668445,
+        "window_start": "2026-10-27",
+        "complete_days": 28,
+        "groups": 192,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-24",
+        "value": 51.974434629331476,
+        "window_start": "2026-10-28",
+        "complete_days": 28,
+        "groups": 194,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-25",
+        "value": 53.67207393231582,
+        "window_start": "2026-10-29",
+        "complete_days": 28,
+        "groups": 186,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-26",
+        "value": 54.38197067731665,
+        "window_start": "2026-10-30",
+        "complete_days": 28,
+        "groups": 170,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-27",
+        "value": 54.47307583971842,
+        "window_start": "2026-10-31",
+        "complete_days": 28,
+        "groups": 172,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-28",
+        "value": 56.29141169044921,
+        "window_start": "2026-11-01",
+        "complete_days": 28,
+        "groups": 169,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-29",
+        "value": 56.85790524532245,
+        "window_start": "2026-11-02",
+        "complete_days": 28,
+        "groups": 169,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-30",
+        "value": 56.89268873334961,
+        "window_start": "2026-11-03",
+        "complete_days": 28,
+        "groups": 170,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-01",
+        "value": 57.44892525800589,
+        "window_start": "2026-11-04",
+        "complete_days": 28,
+        "groups": 167,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-02",
+        "value": 57.19818204760969,
+        "window_start": "2026-11-05",
+        "complete_days": 28,
+        "groups": 169,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-03",
+        "value": 58.65397728021341,
+        "window_start": "2026-11-06",
+        "complete_days": 28,
+        "groups": 165,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-04",
+        "value": 58.99537256552279,
+        "window_start": "2026-11-07",
+        "complete_days": 28,
+        "groups": 168,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-05",
+        "value": 58.720170683303664,
+        "window_start": "2026-11-08",
+        "complete_days": 28,
+        "groups": 170,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-06",
+        "value": 58.28838462632373,
+        "window_start": "2026-11-09",
+        "complete_days": 28,
+        "groups": 168,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-07",
+        "value": 57.61155274983217,
+        "window_start": "2026-11-10",
+        "complete_days": 28,
+        "groups": 168,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-08",
+        "value": 58.42939504554298,
+        "window_start": "2026-11-11",
+        "complete_days": 28,
+        "groups": 169,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-09",
+        "value": 58.82314456468883,
+        "window_start": "2026-11-12",
+        "complete_days": 28,
+        "groups": 165,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      }
+    ]
+  },
+  "monthly": {
+    "version": "observed-media-tone-28d-v0.1",
+    "retrospective": true,
+    "description": "Latest complete sampled day per month; trailing 28 calendar days; recalculated with current publisher registry. Not archived published scores.",
+    "points": [
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-31",
+        "value": null,
+        "window_start": "2026-10-04",
+        "complete_days": 11,
+        "groups": 70,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ],
+        "filter_versions": {
+          "legacy_unversioned_v1": 176
+        }
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-30",
+        "value": 56.89268873334961,
+        "window_start": "2026-11-03",
+        "complete_days": 28,
+        "groups": 170,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-09",
+        "value": 58.82314456468883,
+        "window_start": "2026-11-12",
+        "complete_days": 28,
+        "groups": 165,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 448
+        }
+      }
+    ]
+  },
+  "archive": {
+    "status": "in_progress",
+    "start": "2019-09-23",
+    "end": "2026-10-20",
+    "files_ok": 15,
+    "expected_files": 41360,
+    "complete_days": 0,
+    "expected_days": 2585,
+    "errors": 1,
+    "stop_reason": "batch_limit",
+    "filter_version": "headline-geography-v2-2026-12-11"
+  },
+  "limits": "Retrospective reconstruction; current registry; original per-file filter versions. Incomplete days excluded. Archives and live corpus use the same 28-day estimator. Not a public opinion measure."
+}

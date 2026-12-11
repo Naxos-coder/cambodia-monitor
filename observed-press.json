@@ -1,6 +1,6 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-11T01:12:39.838250+00:00",
+  "generated_at": "2026-12-11T01:46:59.803923+00:00",
   "status": "current",
   "latest_complete_day": "2026-12-09",
   "age_days": 2,
@@ -11739,6 +11739,43 @@
       "maximum_age_days": 2,
       "calendar_window": 28
     }
+  },
+  "media_index_history": {
+    "version": "observed-media-tone-28d-v0.1",
+    "retrospective": true,
+    "description": "Latest complete sampled day per month; trailing 28 calendar days; recalculated with current publisher registry. Not archived published scores.",
+    "points": [
+      {
+        "month": "2026-10",
+        "as_of": "2026-10-31",
+        "value": null,
+        "window_start": "2026-10-04",
+        "complete_days": 11,
+        "groups": 70,
+        "reasons": [
+          "fewer_than_20_complete_days",
+          "fewer_than_80_groups"
+        ]
+      },
+      {
+        "month": "2026-11",
+        "as_of": "2026-11-30",
+        "value": 56.89268873334961,
+        "window_start": "2026-11-03",
+        "complete_days": 28,
+        "groups": 170,
+        "reasons": []
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-09",
+        "value": 58.82314456468883,
+        "window_start": "2026-11-12",
+        "complete_days": 28,
+        "groups": 165,
+        "reasons": []
+      }
+    ]
   },
   "reading_policy": {
     "version": "associative-media-reading-v1",

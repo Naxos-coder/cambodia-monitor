@@ -1,9 +1,9 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-10T20:20:54.748765+00:00",
+  "generated_at": "2026-12-11T00:14:04.291401+00:00",
   "status": "current",
   "latest_complete_day": "2026-12-09",
-  "age_days": 1,
+  "age_days": 2,
   "window_start": "2026-12-03",
   "window_end": "2026-12-09",
   "window_complete_days": 7,
@@ -8603,6 +8603,17 @@
     "Source-composition control and independent relevance validation remain pending."
   ],
   "historical_bridge": "insufficient_evidence",
+  "geographic_filter": {
+    "active_version": "headline-geography-v2-2026-12-11",
+    "applies_to": "Newly ingested files only; existing files are not reprocessed.",
+    "audited_files": 0,
+    "first_audited_day": null,
+    "window_audited_files": 0,
+    "trace_limit_per_reason_per_file": 100,
+    "trace_retention_days": 30,
+    "trace_scope": "First 100 rows per rejection reason per file (maximum 500), not a representative sample; raw malformed rows are not stored.",
+    "counts": {}
+  },
   "reading_policy": {
     "version": "associative-media-reading-v1",
     "effective_date": "2026-11-13",

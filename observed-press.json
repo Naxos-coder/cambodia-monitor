@@ -1,69 +1,15 @@
 {
   "method": "gkg-fixed-slots-title-language-day-v1",
-  "generated_at": "2026-12-11T20:21:04.862643+00:00",
+  "generated_at": "2026-12-12T20:20:59.077979+00:00",
   "status": "current",
-  "latest_complete_day": "2026-12-10",
+  "latest_complete_day": "2026-12-11",
   "age_days": 1,
-  "window_start": "2026-12-04",
-  "window_end": "2026-12-10",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-11",
   "window_complete_days": 7,
   "expected_window_days": 7,
   "summary": {
     "publisher_details": {
-      "thepeninsulaqatar.com": {
-        "country": "QA",
-        "estimated_country": null,
-        "publisher_type": "newspaper",
-        "evidence_url": "https://thepeninsulaqatar.com/about-us",
-        "evidence_note": "Publisher describes itself as a Qatar daily and identifies Dar Al-Sharq.",
-        "confidence": "high",
-        "assessment_status": "verified"
-      },
-      "baijiahao.baidu.com": {
-        "country": null,
-        "estimated_country": null,
-        "publisher_type": null,
-        "evidence_url": null,
-        "evidence_note": null,
-        "confidence": null,
-        "assessment_status": "unknown"
-      },
-      "insideretail.asia": {
-        "country": "AU",
-        "estimated_country": null,
-        "publisher_type": "trade_publication",
-        "evidence_url": "https://insideretail.asia/2023/09/27/inside-retail-launches-us-edition-expands-team/",
-        "evidence_note": "Publisher identifies Sydney-based Octomedia; international newsroom. Country describes publisher, not all authors or audience.",
-        "confidence": "high",
-        "assessment_status": "verified"
-      },
-      "thanhnien.vn": {
-        "country": "VN",
-        "estimated_country": null,
-        "publisher_type": "newspaper",
-        "evidence_url": "https://thanhnien.vn/thong-tin-toa-soan.html",
-        "evidence_note": "La page de la rédaction indique son adresse principale à Ho Chi Minh Ville.",
-        "confidence": null,
-        "assessment_status": "verified"
-      },
-      "tuoitre.vn": {
-        "country": null,
-        "estimated_country": null,
-        "publisher_type": null,
-        "evidence_url": null,
-        "evidence_note": null,
-        "confidence": null,
-        "assessment_status": "unknown"
-      },
-      "vecer.com": {
-        "country": null,
-        "estimated_country": null,
-        "publisher_type": null,
-        "evidence_url": null,
-        "evidence_note": null,
-        "confidence": null,
-        "assessment_status": "unknown"
-      },
       "french.xinhuanet.com": {
         "country": "CN",
         "estimated_country": null,
@@ -243,78 +189,103 @@
         "evidence_note": null,
         "confidence": null,
         "assessment_status": "unknown"
+      },
+      "legaldaily.com.cn": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "kenh14.vn": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "n.yam.com": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
+      },
+      "dailyexcelsior.com": {
+        "country": null,
+        "estimated_country": null,
+        "publisher_type": null,
+        "evidence_url": null,
+        "evidence_note": null,
+        "confidence": null,
+        "assessment_status": "unknown"
       }
     },
-    "tone": 0.2877435937743948,
-    "urls": 29,
-    "groups": 27,
+    "tone": -0.35141414191604636,
+    "urls": 28,
+    "groups": 25,
     "content_review": {
-      "pending": 29
+      "pending": 28
     },
     "publisher_types": {
-      "newspaper": 4,
-      "unreviewed": 18,
-      "trade_publication": 1,
       "news_agency": 1,
       "news_aggregator": 2,
+      "unreviewed": 20,
+      "newspaper": 2,
       "news_agency_portal": 1,
       "broadcaster_news_portal": 1,
       "online_news": 1
     },
     "tone_without_each_language": {
-      "eng": -1.4865783386398863,
-      "zho": 0.40630299751485077,
-      "vie": 1.0054409989808322,
-      "slv": 0.3875680515231142,
-      "fra": 0.4101466874620738,
-      "tha": 0.3526030165580792,
-      "kor": 0.4894376418415576
+      "fra": -0.2454423627414958,
+      "eng": -1.648373489016806,
+      "vie": -0.23419465438803763,
+      "tha": -0.30778133955415665,
+      "kor": -0.18776041451177736,
+      "zho": 0.10800009587315774
     },
     "tone_without_each_publisher": {
-      "thepeninsulaqatar.com": 0.4096052103124096,
-      "baijiahao.baidu.com": 0.2019967138658761,
-      "insideretail.asia": -0.031718191080436206,
-      "thanhnien.vn": 0.4684396837628415,
-      "tuoitre.vn": 0.47430056440362345,
-      "vecer.com": 0.3875680515231142,
-      "french.xinhuanet.com": 0.4101466874620738,
-      "laosnews.net": 0.3425169487797038,
-      "eturbonews.com": 0.23506224878356724,
-      "soha.vn": 0.36902441697074184,
-      "eurasiareview.com": 0.2299056187416634,
-      "thestar.com.my": 0.037821644084398795,
-      "baomoi.com": 0.18568848312770878,
-      "baophapluat.vn": 0.21868244994520494,
-      "dailynews.co.th": 0.3526030165580792,
-      "ohmynews.com": 0.4894376418415576,
-      "eng.chinamil.com.cn": 0.08513544139819611,
-      "english.news.cn": 0.16798909568042186,
-      "universityworldnews.com": 0.1545798858426407,
-      "vov.vn": 0.3250436036568307,
-      "nepalnational.com": 0.1907726256870661,
-      "cakhiazap.tv": 0.07903043529319033,
-      "metrohk.com.hk": 0.4874899003564288,
-      "motthegioi.vn": 0.43285891244606417,
-      "vnexpress.net": 0.5334912287370346,
-      "thehindubusinessline.com": 0.2516185833414611
+      "french.xinhuanet.com": -0.2454423627414958,
+      "laosnews.net": -0.31870791298073,
+      "eturbonews.com": -0.4351171713098779,
+      "soha.vn": -0.28999148910710537,
+      "eurasiareview.com": -0.4407035205219404,
+      "thestar.com.my": -0.6487944930673104,
+      "baomoi.com": -0.4886054174370579,
+      "baophapluat.vn": -0.4528619533847704,
+      "dailynews.co.th": -0.30778133955415665,
+      "ohmynews.com": -0.18776041451177736,
+      "eng.chinamil.com.cn": -0.5975378793106967,
+      "english.news.cn": -0.5077797538382854,
+      "universityworldnews.com": -0.522306397829215,
+      "vov.vn": -0.3376373701971758,
+      "nepalnational.com": -0.4830975963310875,
+      "cakhiazap.tv": -0.6041516359244529,
+      "metrohk.com.hk": -0.16165388210594456,
+      "motthegioi.vn": -0.2208374523421729,
+      "vnexpress.net": -0.11181910969362166,
+      "thehindubusinessline.com": -0.4171811422054929,
+      "legaldaily.com.cn": -0.05243632614462707,
+      "kenh14.vn": -0.22237823690967456,
+      "n.yam.com": -0.4190224995241304,
+      "dailyexcelsior.com": 0.04648485629619748
     },
-    "positive_share": 51.851851851851855,
+    "positive_share": 52.0,
     "languages": {
-      "eng": 12,
-      "zho": 2,
-      "vie": 10,
-      "slv": 1,
       "fra": 1,
+      "eng": 11,
+      "vie": 9,
       "tha": 1,
-      "kor": 2
+      "kor": 2,
+      "zho": 4
     },
     "publishers": {
-      "thepeninsulaqatar.com": 1,
-      "baijiahao.baidu.com": 1,
-      "insideretail.asia": 1,
-      "thanhnien.vn": 1,
-      "tuoitre.vn": 1,
-      "vecer.com": 1,
       "french.xinhuanet.com": 1,
       "laosnews.net": 1,
       "eturbonews.com": 1,
@@ -334,35 +305,39 @@
       "metrohk.com.hk": 1,
       "motthegioi.vn": 1,
       "vnexpress.net": 1,
-      "thehindubusinessline.com": 1
+      "thehindubusinessline.com": 1,
+      "legaldaily.com.cn": 2,
+      "kenh14.vn": 1,
+      "n.yam.com": 1,
+      "dailyexcelsior.com": 1
     },
     "excluded": {
       "known_domestic": 13
     },
-    "unverified_urls": 20,
+    "unverified_urls": 22,
     "largest_publisher": "ohmynews.com",
-    "largest_publisher_share": 6.896551724137931,
-    "tone_without_largest_publisher": 0.4894376418415576,
+    "largest_publisher_share": 7.142857142857143,
+    "tone_without_largest_publisher": -0.18776041451177736,
     "topics": [
+      {
+        "label": "Government",
+        "urls": 9
+      },
       {
         "label": "Education",
         "urls": 9
       },
       {
         "label": "Economy & trade",
-        "urls": 8
-      },
-      {
-        "label": "Government",
-        "urls": 8
+        "urls": 7
       },
       {
         "label": "Borders",
-        "urls": 5
+        "urls": 4
       },
       {
         "label": "Conflict & violence",
-        "urls": 4
+        "urls": 3
       },
       {
         "label": "Tourism",
@@ -370,6 +345,41 @@
       }
     ],
     "headlines": [
+      {
+        "day": "2026-12-11",
+        "title": "Cambodia Supreme Court affirms defamation conviction  with USD 1.5M damages for top opposition figure",
+        "url": "https://www.dailyexcelsior.com/cambodia-supreme-court-affirms-defamation-conviction-with-usd-1-5m-damages-for-top-opposition-figure/",
+        "host": "dailyexcelsior.com",
+        "language": "eng"
+      },
+      {
+        "day": "2026-12-11",
+        "title": "秀傳醫療團隊赴柬埔寨偏鄉義診　三天服務829人次",
+        "url": "https://n.yam.com/Article/20261211755668",
+        "host": "n.yam.com",
+        "language": "zho"
+      },
+      {
+        "day": "2026-12-11",
+        "title": "Trai đẹp 1m85 Bùi Hoàng Việt Anh ghi bàn phút cuối, CLB CAHN hoà vất vả Svay Rieng ở Cúp C1 Đông Nam Á",
+        "url": "https://kenh14.vn/bui-hoang-viet-anh-ghi-ban-phut-901-clb-cahn-thoat-thua-doi-bong-campuchia-215261210220447936.chn",
+        "host": "kenh14.vn",
+        "language": "vie"
+      },
+      {
+        "day": "2026-12-11",
+        "title": "公安部应邀派出工作组赴柬埔寨与柬警方共同实地踏勘电诈园区",
+        "url": "http://www.legaldaily.com.cn/index/content/2026-12/11/content_9507543.html",
+        "host": "legaldaily.com.cn",
+        "language": "zho"
+      },
+      {
+        "day": "2026-12-11",
+        "title": "公安部应邀派出工作组赴柬埔寨与柬警方共同实地踏勘电诈园区",
+        "url": "http://www.legaldaily.com.cn/index/content/2026-12/11/content_9507542.html",
+        "host": "legaldaily.com.cn",
+        "language": "zho"
+      },
       {
         "day": "2026-12-10",
         "title": "China and Cambodia Hold Second Edition of \"Perceiving China & Cambodia\" Cultural Exchange Series",
@@ -417,41 +427,6 @@
         "title": "Cambodia's milled rice exports reach 1.2 mln tonnes in Jan.-Nov.",
         "url": "http://www.nepalnational.com/news/279488599/cambodia-milled-rice-exports-reach-12-mln-tonnes-in-jan-nov",
         "host": "nepalnational.com",
-        "language": "eng"
-      },
-      {
-        "day": "2026-12-10",
-        "title": "Kết quả CAHN vs Svay Rieng Cúp C1 Đông Nam Á 2026/2027",
-        "url": "http://vov.vn/the-thao/ket-qua-bong-da-cup-c1-dong-nam-a-hom-nay-10-12-cahn-roi-diem-truoc-svay-rieng-post1357286.vov",
-        "host": "vov.vn",
-        "language": "vie"
-      },
-      {
-        "day": "2026-12-09",
-        "title": "Cambodia, South Korea deepen research ties, tackle skills gap",
-        "url": "https://www.universityworldnews.com/post.php?story=20261209022906387",
-        "host": "universityworldnews.com",
-        "language": "eng"
-      },
-      {
-        "day": "2026-12-09",
-        "title": "ADB backs 74 mln USD climate-resilient road project in Cambodia's Siem Reap province-Xinhua",
-        "url": "https://english.news.cn/20261209/e2a4b3667b124094887401a5be56c2c5/c.html",
-        "host": "english.news.cn",
-        "language": "eng"
-      },
-      {
-        "day": "2026-12-09",
-        "title": "China, Cambodia hold exchange events in \"Golden Dragon-2026\" joint exercise",
-        "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16504818.html",
-        "host": "eng.chinamil.com.cn",
-        "language": "eng"
-      },
-      {
-        "day": "2026-12-09",
-        "title": "China, Cambodia hold exchange events in \"Golden Dragon-2026\" joint exercise",
-        "url": "http://eng.chinamil.com.cn/2025xb/C_251453/EC/16504821.html",
-        "host": "eng.chinamil.com.cn",
         "language": "eng"
       }
     ]
@@ -8848,6 +8823,142 @@
           }
         ]
       }
+    },
+    {
+      "day": "2026-12-11",
+      "files_ok": 16,
+      "errors": 0,
+      "rows": 27020,
+      "rejected": 25,
+      "missing_titles": 69,
+      "complete_sample": true,
+      "expected_files": 16,
+      "metrics": {
+        "publisher_details": {
+          "legaldaily.com.cn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "kenh14.vn": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "n.yam.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          },
+          "dailyexcelsior.com": {
+            "country": null,
+            "estimated_country": null,
+            "publisher_type": null,
+            "evidence_url": null,
+            "evidence_note": null,
+            "confidence": null,
+            "assessment_status": "unknown"
+          }
+        },
+        "tone": -4.901240310207752,
+        "urls": 5,
+        "groups": 4,
+        "content_review": {
+          "pending": 5
+        },
+        "publisher_types": {
+          "unreviewed": 5
+        },
+        "tone_without_each_language": {
+          "zho": -6.674632980539434,
+          "vie": -5.385561792920679,
+          "eng": -3.2346570472737035
+        },
+        "tone_without_each_publisher": {
+          "legaldaily.com.cn": -4.026026506800299,
+          "kenh14.vn": -5.385561792920679,
+          "n.yam.com": -6.9587158938363265,
+          "dailyexcelsior.com": -3.2346570472737035
+        },
+        "positive_share": 25.0,
+        "languages": {
+          "zho": 3,
+          "vie": 1,
+          "eng": 1
+        },
+        "publishers": {
+          "legaldaily.com.cn": 2,
+          "kenh14.vn": 1,
+          "n.yam.com": 1,
+          "dailyexcelsior.com": 1
+        },
+        "excluded": {
+          "known_domestic": 1
+        },
+        "unverified_urls": 5,
+        "largest_publisher": "legaldaily.com.cn",
+        "largest_publisher_share": 40.0,
+        "tone_without_largest_publisher": -4.026026506800299,
+        "topics": [
+          {
+            "label": "Government",
+            "urls": 3
+          },
+          {
+            "label": "Education",
+            "urls": 1
+          }
+        ],
+        "headlines": [
+          {
+            "day": "2026-12-11",
+            "title": "Cambodia Supreme Court affirms defamation conviction  with USD 1.5M damages for top opposition figure",
+            "url": "https://www.dailyexcelsior.com/cambodia-supreme-court-affirms-defamation-conviction-with-usd-1-5m-damages-for-top-opposition-figure/",
+            "host": "dailyexcelsior.com",
+            "language": "eng"
+          },
+          {
+            "day": "2026-12-11",
+            "title": "秀傳醫療團隊赴柬埔寨偏鄉義診　三天服務829人次",
+            "url": "https://n.yam.com/Article/20261211755668",
+            "host": "n.yam.com",
+            "language": "zho"
+          },
+          {
+            "day": "2026-12-11",
+            "title": "Trai đẹp 1m85 Bùi Hoàng Việt Anh ghi bàn phút cuối, CLB CAHN hoà vất vả Svay Rieng ở Cúp C1 Đông Nam Á",
+            "url": "https://kenh14.vn/bui-hoang-viet-anh-ghi-ban-phut-901-clb-cahn-thoat-thua-doi-bong-campuchia-215261210220447936.chn",
+            "host": "kenh14.vn",
+            "language": "vie"
+          },
+          {
+            "day": "2026-12-11",
+            "title": "公安部应邀派出工作组赴柬埔寨与柬警方共同实地踏勘电诈园区",
+            "url": "http://www.legaldaily.com.cn/index/content/2026-12/11/content_9507543.html",
+            "host": "legaldaily.com.cn",
+            "language": "zho"
+          },
+          {
+            "day": "2026-12-11",
+            "title": "公安部应邀派出工作组赴柬埔寨与柬警方共同实地踏勘电诈园区",
+            "url": "http://www.legaldaily.com.cn/index/content/2026-12/11/content_9507542.html",
+            "host": "legaldaily.com.cn",
+            "language": "zho"
+          }
+        ]
+      }
     }
   ],
   "stop_reason": null,
@@ -8868,88 +8979,34 @@
   "geographic_filter": {
     "active_version": "headline-geography-v2-2026-12-11",
     "applies_to": "Newly ingested files only; existing files are not reprocessed.",
-    "audited_files": 16,
+    "audited_files": 32,
     "first_audited_day": "2026-12-10",
-    "window_audited_files": 16,
+    "window_audited_files": 32,
     "trace_limit_per_reason_per_file": 100,
     "trace_retention_days": 30,
     "trace_scope": "First 100 rows per rejection reason per file (maximum 500), not a representative sample; raw malformed rows are not stored.",
     "counts": {
-      "no_geographic_title_signal": 29256,
-      "missing_title": 57,
-      "country_in_body_no_title_signal": 25,
-      "invalid_row": 3,
-      "existing_country_or_place": 5,
-      "additional_place": 4
+      "no_geographic_title_signal": 56178,
+      "missing_title": 126,
+      "country_in_body_no_title_signal": 48,
+      "invalid_row": 28,
+      "existing_country_or_place": 10,
+      "additional_place": 5
     }
   },
   "media_index": {
     "version": "observed-media-tone-28d-v0.1",
-    "window_start": "2026-11-13",
-    "window_end": "2026-12-10",
+    "window_start": "2026-11-14",
+    "window_end": "2026-12-11",
     "complete_days": 28,
     "status": "available",
     "unavailability_reasons": [],
     "quality_days": [],
-    "value": 59.267094554913356,
-    "dated_calculation": 59.267094554913356,
+    "value": 57.8745443880678,
+    "dated_calculation": 57.8745443880678,
     "label": "Rather positive",
     "summary": {
       "publisher_details": {
-        "rnanews.com": {
-          "country": null,
-          "estimated_country": null,
-          "publisher_type": null,
-          "evidence_url": null,
-          "evidence_note": null,
-          "confidence": null,
-          "assessment_status": "unknown"
-        },
-        "baotintuc.vn": {
-          "country": null,
-          "estimated_country": null,
-          "publisher_type": null,
-          "evidence_url": null,
-          "evidence_note": null,
-          "confidence": null,
-          "assessment_status": "unknown"
-        },
-        "fr.allafrica.com": {
-          "country": null,
-          "estimated_country": null,
-          "publisher_type": null,
-          "evidence_url": null,
-          "evidence_note": null,
-          "confidence": null,
-          "assessment_status": "unknown"
-        },
-        "lesoleil.sn": {
-          "country": null,
-          "estimated_country": null,
-          "publisher_type": null,
-          "evidence_url": null,
-          "evidence_note": null,
-          "confidence": null,
-          "assessment_status": "unknown"
-        },
-        "ledevoir.com": {
-          "country": null,
-          "estimated_country": null,
-          "publisher_type": null,
-          "evidence_url": null,
-          "evidence_note": null,
-          "confidence": null,
-          "assessment_status": "unknown"
-        },
-        "sudouest.fr": {
-          "country": "FR",
-          "estimated_country": null,
-          "publisher_type": "regional_newspaper",
-          "evidence_url": "https://www.sudouest-publicite.com/mentions-legales/",
-          "evidence_note": "Publisher group legal notice identifies SAPESO in Bordeaux; official group site lists Sud Ouest.",
-          "confidence": "high",
-          "assessment_status": "verified"
-        },
         "thegazette.com": {
           "country": null,
           "estimated_country": null,
@@ -9067,6 +9124,15 @@
           "confidence": null,
           "assessment_status": "unknown"
         },
+        "sudouest.fr": {
+          "country": "FR",
+          "estimated_country": null,
+          "publisher_type": "regional_newspaper",
+          "evidence_url": "https://www.sudouest-publicite.com/mentions-legales/",
+          "evidence_note": "Publisher group legal notice identifies SAPESO in Bordeaux; official group site lists Sud Ouest.",
+          "confidence": "high",
+          "assessment_status": "verified"
+        },
         "vesti.bg": {
           "country": null,
           "estimated_country": null,
@@ -9077,6 +9143,15 @@
           "assessment_status": "unknown"
         },
         "diariodelsur.com.co": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "baotintuc.vn": {
           "country": null,
           "estimated_country": null,
           "publisher_type": null,
@@ -9230,6 +9305,15 @@
           "assessment_status": "unknown"
         },
         "duma.bg": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "fr.allafrica.com": {
           "country": null,
           "estimated_country": null,
           "publisher_type": null,
@@ -9419,6 +9503,15 @@
           "assessment_status": "unknown"
         },
         "argumenti.ru": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "ledevoir.com": {
           "country": null,
           "estimated_country": null,
           "publisher_type": null,
@@ -9903,18 +9996,54 @@
           "evidence_note": null,
           "confidence": null,
           "assessment_status": "unknown"
+        },
+        "legaldaily.com.cn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "kenh14.vn": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "n.yam.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
+        },
+        "dailyexcelsior.com": {
+          "country": null,
+          "estimated_country": null,
+          "publisher_type": null,
+          "evidence_url": null,
+          "evidence_note": null,
+          "confidence": null,
+          "assessment_status": "unknown"
         }
       },
-      "tone": 1.2973932376878703,
-      "urls": 177,
-      "groups": 163,
+      "tone": 1.1024362143294915,
+      "urls": 175,
+      "groups": 160,
       "content_review": {
-        "pending": 177
+        "pending": 175
       },
       "publisher_types": {
-        "unreviewed": 129,
-        "regional_newspaper": 3,
+        "unreviewed": 128,
         "news_aggregator": 18,
+        "regional_newspaper": 2,
         "newspaper": 12,
         "news_agency_portal": 8,
         "broadcaster_news_portal": 3,
@@ -9923,148 +10052,150 @@
         "online_news": 1
       },
       "tone_without_each_language": {
-        "eng": 1.5042384025432798,
-        "vie": 0.37682806204435815,
-        "fra": 1.4559133405724014,
-        "ind": 1.2863512413040492,
-        "bos": 1.302544041852839,
-        "ron": 1.261633707058864,
-        "bul": 1.30138066598474,
-        "spa": 1.3413160137545828,
-        "zho": 1.3828445412777515,
-        "deu": 1.348604229150969,
-        "rus": 1.3129540524812189,
-        "tha": 1.3996665164022146,
-        "ita": 1.281796087916235,
-        "swe": 1.3347963117594297,
-        "slv": 1.3196468521655258,
-        "kor": 1.341254420852504
+        "eng": 1.3708520963077988,
+        "vie": 0.13154600815801676,
+        "fra": 1.2249998053546642,
+        "ind": 1.0848915656492617,
+        "bos": 1.1064580586777086,
+        "ron": 1.062268087127478,
+        "bul": 1.104031542867968,
+        "spa": 1.1409201724052895,
+        "zho": 1.2396067277858345,
+        "deu": 1.1521517559677328,
+        "rus": 1.1158246772093166,
+        "tha": 1.1991061014593734,
+        "ita": 1.082815736408875,
+        "swe": 1.1393188619787635,
+        "slv": 1.1238835635245972,
+        "kor": 1.144662394347145
       },
       "tone_without_each_publisher": {
-        "rnanews.com": 1.2685622825788134,
-        "baotintuc.vn": 1.2649696966350212,
-        "fr.allafrica.com": 1.288229037800727,
-        "lesoleil.sn": 1.2982518307705042,
-        "ledevoir.com": 1.3103602382089572,
-        "sudouest.fr": 1.2991355881079771,
-        "thegazette.com": 1.3153366654519054,
-        "baodautu.vn": 1.2106268734169454,
-        "baomoi.com": 0.9780296885478721,
-        "baophapluat.vn": 1.2835746548575464,
-        "libe.ma": 1.2932982310456627,
-        "tienphong.vn": 1.4036217027554774,
-        "vtv.vn": 1.2223041283224045,
-        "antaranews.com": 1.279681673311458,
-        "clickorlando.com": 1.3186767615897004,
-        "federalna.ba": 1.302544041852839,
-        "liputan6.com": 1.2675558487427587,
-        "moldpres.md": 1.2820198700940992,
-        "sggp.org.vn": 1.2504803319659386,
-        "vesti.bg": 1.3029425393124745,
-        "diariodelsur.com.co": 1.3174464028106048,
-        "bongda24h.vn": 1.2941784933638336,
-        "cedarnews.net": 1.291684416795683,
-        "kevesko.vn": 1.2868936678234428,
-        "news.china.com": 1.301531719107864,
-        "northafricapost.com": 1.2882550615144757,
-        "vietnam.vnanet.vn": 1.287444486629827,
-        "vovgiaothong.vn": 1.294152927658693,
-        "aol.co.uk": 1.3098814021485032,
-        "bfmtv.com": 1.283000404228755,
-        "brandonsun.com": 1.2960083864980745,
-        "latribune.fr": 1.3220851879371949,
-        "leral.net": 1.2802244464341683,
-        "prensa-latina.cu": 1.299454979051366,
-        "thailand-business-news.com": 1.3010972078604188,
-        "hna.de": 1.2973932376878703,
-        "baochinhphu.vn": 1.2613643605087002,
-        "duma.bg": 1.2958067506052169,
-        "genk.vn": 1.296769560324864,
-        "giadinh.suckhoedoisong.vn": 1.3434810426663828,
-        "golosarmenii.am": 1.3005413343723438,
-        "lnt.ma": 1.2848745806553286,
-        "vietbao.vn": 1.2536921876070217,
-        "elysee.fr": 1.284396854488192,
-        "laprovence.com": 1.314347982132356,
-        "merkur.de": 1.2973932376878703,
-        "owensoundsuntimes.com": 1.2973932376878703,
-        "recorder.ca": 1.2973932376878703,
-        "cambodiantimes.com": 1.3008290669779081,
-        "dailynews.co.th": 1.3996665164022146,
-        "voici.fr": 1.298735704544515,
-        "rexburgstandardjournal.com": 1.2868833194019929,
-        "lbc.co.uk": 1.3342218269287016,
-        "thestar.com.my": 1.2494047277920055,
-        "eva.vn": 1.2526690381190348,
-        "la1ere.franceinfo.fr": 1.294819827338501,
-        "opinione.it": 1.2720351378871446,
-        "vietnamtribune.com": 1.3533462224344752,
-        "argumenti.ru": 1.3097099013844407,
-        "travelwires.com": 1.2937108540073052,
-        "bignewsnetwork.com": 1.3251023895359566,
-        "cafebiz.vn": 1.2726479956428596,
-        "english.news.cn": 1.5059563293530995,
-        "vov.vn": 1.2696866960127362,
-        "vietstock.vn": 1.2767741764426084,
-        "japanherald.com": 1.2973932376878703,
-        "southeastasiapost.com": 1.2973932376878703,
-        "serbian.cri.cn": 1.2841161844509499,
-        "vietnamnet.vn": 1.2755332596648365,
-        "parisstaronline.com": 1.283368882398186,
-        "eng.chinamil.com.cn": 1.2646412953173773,
-        "laosnews.net": 1.3297021715203765,
-        "nypost.com": 1.291178705417809,
-        "unternehmen-heute.de": 1.2895740443149402,
-        "freemalaysiatoday.com": 1.2964556937086666,
-        "ilfattoquotidiano.it": 1.296912667676266,
-        "zazoom.it": 1.307827315133153,
-        "agroinformacion.com": 1.3121428483016675,
-        "en.people.cn": 1.2836919686139245,
-        "soha.vn": 1.3267867579686503,
-        "orientaldaily.com.my": 1.3145876109951735,
-        "malaysiasun.com": 1.3025173334783746,
-        "franceinfo.fr": 1.346554101294997,
-        "ici.fr": 1.3026644368091267,
-        "chinapress.com.my": 1.3286407631202208,
-        "thanhtra.com.vn": 1.2540340620581423,
-        "insideretail.asia": 1.2349095281834725,
-        "20minutes.fr": 1.328655685375272,
-        "click.ro": 1.2831573712316002,
-        "kienthuc.net.vn": 1.3169244716653674,
-        "lampung.viva.co.id": 1.3338044736851105,
-        "thethaovanhoa.vn": 1.28020657463001,
-        "gp.se": 1.3347963117594297,
-        "lessentiel.lu": 1.3371052432392239,
-        "news4jax.com": 1.3321240868649826,
-        "world.kbs.co.kr": 1.313315734723297,
-        "thepeninsulaqatar.com": 1.3231836801193633,
-        "baijiahao.baidu.com": 1.2898637979736234,
-        "thanhnien.vn": 1.3326262499323955,
-        "tuoitre.vn": 1.3335668850969655,
-        "vecer.com": 1.3196468521655258,
-        "french.xinhuanet.com": 1.3232705838594327,
-        "eturbonews.com": 1.2951706122196724,
-        "eurasiareview.com": 1.2943430049289966,
-        "ohmynews.com": 1.341254420852504,
-        "universityworldnews.com": 1.2822536897723633,
-        "nepalnational.com": 1.2880624011054191,
-        "cakhiazap.tv": 1.2701284693138095,
-        "metrohk.com.hk": 1.3356836921017368,
-        "motthegioi.vn": 1.3269157557704436,
-        "vnexpress.net": 1.3430666213480067,
-        "thehindubusinessline.com": 1.2978278017166185
+        "thegazette.com": 1.1194920525333616,
+        "baodautu.vn": 1.0115545770235697,
+        "baomoi.com": 0.7593139444338544,
+        "baophapluat.vn": 1.0858874429219034,
+        "libe.ma": 1.09703779861002,
+        "tienphong.vn": 1.2082138651470105,
+        "vtv.vn": 1.0247041845146247,
+        "antaranews.com": 1.0831643246921507,
+        "clickorlando.com": 1.1228951693530016,
+        "federalna.ba": 1.1064580586777086,
+        "liputan6.com": 1.068303390754377,
+        "moldpres.md": 1.0855466383952193,
+        "sggp.org.vn": 1.053412014641999,
+        "sudouest.fr": 1.1011012369448816,
+        "vesti.bg": 1.1068640749573375,
+        "diariodelsur.com.co": 1.1216415962573192,
+        "baotintuc.vn": 1.085893744604828,
+        "bongda24h.vn": 1.097934669651175,
+        "cedarnews.net": 1.0953935350345687,
+        "kevesko.vn": 1.0892694751213299,
+        "news.china.com": 1.1054266355035833,
+        "northafricapost.com": 1.091899474936735,
+        "vietnam.vnanet.vn": 1.091073606186338,
+        "vovgiaothong.vn": 1.0979086215742393,
+        "aol.co.uk": 1.1139338597336688,
+        "bfmtv.com": 1.0865456731739254,
+        "brandonsun.com": 1.0997990890709677,
+        "latribune.fr": 1.1263679056315807,
+        "leral.net": 1.0824736229461829,
+        "prensa-latina.cu": 1.1033107116724346,
+        "thailand-business-news.com": 1.1049839259307146,
+        "hna.de": 1.1024362143294915,
+        "baochinhphu.vn": 1.0645014022138695,
+        "duma.bg": 1.0995936487273015,
+        "fr.allafrica.com": 1.0908111611357705,
+        "genk.vn": 1.1018008430159287,
+        "giadinh.suckhoedoisong.vn": 1.1481674557330177,
+        "golosarmenii.am": 1.1044175642636194,
+        "lnt.ma": 1.088455211419868,
+        "vietbao.vn": 1.0566844713329138,
+        "elysee.fr": 1.0879684715514648,
+        "laprovence.com": 1.1184847148115564,
+        "merkur.de": 1.1024362143294915,
+        "owensoundsuntimes.com": 1.1024362143294915,
+        "recorder.ca": 1.1024362143294915,
+        "cambodiantimes.com": 1.102212402968542,
+        "dailynews.co.th": 1.1991061014593734,
+        "voici.fr": 1.1025778659484728,
+        "rexburgstandardjournal.com": 1.0905018508976014,
+        "lbc.co.uk": 1.1387335378116066,
+        "thestar.com.my": 1.0498054330975584,
+        "eva.vn": 1.0556420171376066,
+        "la1ere.franceinfo.fr": 1.0985881042668737,
+        "opinione.it": 1.0753735150145487,
+        "vietnamtribune.com": 1.1582187709684326,
+        "argumenti.ru": 1.1137591231061332,
+        "ledevoir.com": 1.1093697754259033,
+        "travelwires.com": 1.0974582069105614,
+        "bignewsnetwork.com": 1.1294420355623949,
+        "cafebiz.vn": 1.075997936124145,
+        "english.news.cn": 1.30616917600444,
+        "vov.vn": 1.0704749548511694,
+        "vietstock.vn": 1.0802019693918135,
+        "japanherald.com": 1.1024362143294915,
+        "southeastasiapost.com": 1.1024362143294915,
+        "serbian.cri.cn": 1.0876825058531425,
+        "vietnamnet.vn": 1.0789376390899326,
+        "parisstaronline.com": 1.0869211037616473,
+        "eng.chinamil.com.cn": 1.0653331452253259,
+        "laosnews.net": 1.1328907985087113,
+        "nypost.com": 1.094878281932584,
+        "unternehmen-heute.de": 1.0932433442051326,
+        "freemalaysiatoday.com": 1.1002548360402504,
+        "ilfattoquotidiano.it": 1.1007204321581816,
+        "zazoom.it": 1.1118410163595382,
+        "agroinformacion.com": 1.1162379746821756,
+        "en.people.cn": 1.0872502859437208,
+        "soha.vn": 1.1299200290034714,
+        "orientaldaily.com.my": 1.1187288649736722,
+        "malaysiasun.com": 1.1064308463716508,
+        "franceinfo.fr": 1.1512984965999076,
+        "ici.fr": 1.1065807252369453,
+        "chinapress.com.my": 1.1330471709124,
+        "thanhtra.com.vn": 1.0570327962453763,
+        "insideretail.asia": 1.0362982948552841,
+        "20minutes.fr": 1.1330623747194333,
+        "click.ro": 1.0867056018183336,
+        "kienthuc.net.vn": 1.1211098173546246,
+        "lampung.viva.co.id": 1.1383083099785136,
+        "thethaovanhoa.vn": 1.0836991298091663,
+        "gp.se": 1.1393188619787635,
+        "lessentiel.lu": 1.1416713582034594,
+        "news4jax.com": 1.1365962177466853,
+        "world.kbs.co.kr": 1.1174329910362888,
+        "thepeninsulaqatar.com": 1.1274871240813373,
+        "baijiahao.baidu.com": 1.0935385649139797,
+        "thanhnien.vn": 1.137107855588955,
+        "tuoitre.vn": 1.1380662385868188,
+        "vecer.com": 1.1238835635245972,
+        "french.xinhuanet.com": 1.1275756675146158,
+        "eturbonews.com": 1.098945507730709,
+        "eurasiareview.com": 1.0981022852081335,
+        "ohmynews.com": 1.144662394347145,
+        "universityworldnews.com": 1.0857848697655261,
+        "nepalnational.com": 1.0917031794256207,
+        "cakhiazap.tv": 1.0734308715624712,
+        "metrohk.com.hk": 1.140222985346397,
+        "motthegioi.vn": 1.1312896162541362,
+        "vnexpress.net": 1.1477452151444836,
+        "thehindubusinessline.com": 1.1016528328785407,
+        "legaldaily.com.cn": 1.156708654170747,
+        "kenh14.vn": 1.1310570449986643,
+        "n.yam.com": 1.1013748921511992,
+        "dailyexcelsior.com": 1.1716401534070977
       },
-      "positive_share": 65.03067484662577,
+      "positive_share": 62.5,
       "languages": {
-        "eng": 55,
+        "eng": 54,
         "vie": 60,
-        "fra": 23,
+        "fra": 19,
         "ind": 5,
         "bos": 1,
         "ron": 3,
         "bul": 2,
         "spa": 5,
-        "zho": 5,
+        "zho": 8,
         "deu": 3,
         "rus": 2,
         "tha": 6,
@@ -10074,12 +10205,6 @@
         "kor": 2
       },
       "publishers": {
-        "rnanews.com": 2,
-        "baotintuc.vn": 4,
-        "fr.allafrica.com": 2,
-        "lesoleil.sn": 1,
-        "ledevoir.com": 2,
-        "sudouest.fr": 3,
         "thegazette.com": 1,
         "baodautu.vn": 2,
         "baomoi.com": 15,
@@ -10093,8 +10218,10 @@
         "liputan6.com": 3,
         "moldpres.md": 1,
         "sggp.org.vn": 3,
+        "sudouest.fr": 2,
         "vesti.bg": 1,
         "diariodelsur.com.co": 1,
+        "baotintuc.vn": 3,
         "bongda24h.vn": 1,
         "cedarnews.net": 1,
         "kevesko.vn": 2,
@@ -10112,6 +10239,7 @@
         "hna.de": 1,
         "baochinhphu.vn": 1,
         "duma.bg": 1,
+        "fr.allafrica.com": 1,
         "genk.vn": 1,
         "giadinh.suckhoedoisong.vn": 1,
         "golosarmenii.am": 1,
@@ -10133,6 +10261,7 @@
         "opinione.it": 1,
         "vietnamtribune.com": 1,
         "argumenti.ru": 1,
+        "ledevoir.com": 1,
         "travelwires.com": 1,
         "bignewsnetwork.com": 2,
         "cafebiz.vn": 1,
@@ -10185,42 +10314,81 @@
         "metrohk.com.hk": 1,
         "motthegioi.vn": 1,
         "vnexpress.net": 1,
-        "thehindubusinessline.com": 1
+        "thehindubusinessline.com": 1,
+        "legaldaily.com.cn": 2,
+        "kenh14.vn": 1,
+        "n.yam.com": 1,
+        "dailyexcelsior.com": 1
       },
       "excluded": {
-        "known_domestic": 25
+        "known_domestic": 26
       },
-      "unverified_urls": 143,
+      "unverified_urls": 142,
       "largest_publisher": "baomoi.com",
-      "largest_publisher_share": 8.474576271186441,
-      "tone_without_largest_publisher": 0.9780296885478721,
+      "largest_publisher_share": 8.571428571428571,
+      "tone_without_largest_publisher": 0.7593139444338544,
       "topics": [
         {
           "label": "Economy & trade",
-          "urls": 58
+          "urls": 55
         },
         {
           "label": "Government",
-          "urls": 58
+          "urls": 55
         },
         {
           "label": "Education",
-          "urls": 43
-        },
-        {
-          "label": "Conflict & violence",
-          "urls": 29
+          "urls": 41
         },
         {
           "label": "Borders",
           "urls": 27
         },
         {
+          "label": "Conflict & violence",
+          "urls": 27
+        },
+        {
           "label": "Tourism",
-          "urls": 12
+          "urls": 11
         }
       ],
       "headlines": [
+        {
+          "day": "2026-12-11",
+          "title": "Cambodia Supreme Court affirms defamation conviction  with USD 1.5M damages for top opposition figure",
+          "url": "https://www.dailyexcelsior.com/cambodia-supreme-court-affirms-defamation-conviction-with-usd-1-5m-damages-for-top-opposition-figure/",
+          "host": "dailyexcelsior.com",
+          "language": "eng"
+        },
+        {
+          "day": "2026-12-11",
+          "title": "秀傳醫療團隊赴柬埔寨偏鄉義診　三天服務829人次",
+          "url": "https://n.yam.com/Article/20261211755668",
+          "host": "n.yam.com",
+          "language": "zho"
+        },
+        {
+          "day": "2026-12-11",
+          "title": "Trai đẹp 1m85 Bùi Hoàng Việt Anh ghi bàn phút cuối, CLB CAHN hoà vất vả Svay Rieng ở Cúp C1 Đông Nam Á",
+          "url": "https://kenh14.vn/bui-hoang-viet-anh-ghi-ban-phut-901-clb-cahn-thoat-thua-doi-bong-campuchia-215261210220447936.chn",
+          "host": "kenh14.vn",
+          "language": "vie"
+        },
+        {
+          "day": "2026-12-11",
+          "title": "公安部应邀派出工作组赴柬埔寨与柬警方共同实地踏勘电诈园区",
+          "url": "http://www.legaldaily.com.cn/index/content/2026-12/11/content_9507543.html",
+          "host": "legaldaily.com.cn",
+          "language": "zho"
+        },
+        {
+          "day": "2026-12-11",
+          "title": "公安部应邀派出工作组赴柬埔寨与柬警方共同实地踏勘电诈园区",
+          "url": "http://www.legaldaily.com.cn/index/content/2026-12/11/content_9507542.html",
+          "host": "legaldaily.com.cn",
+          "language": "zho"
+        },
         {
           "day": "2026-12-10",
           "title": "China and Cambodia Hold Second Edition of \"Perceiving China & Cambodia\" Cultural Exchange Series",
@@ -10269,124 +10437,19 @@
           "url": "http://www.nepalnational.com/news/279488599/cambodia-milled-rice-exports-reach-12-mln-tonnes-in-jan-nov",
           "host": "nepalnational.com",
           "language": "eng"
-        },
-        {
-          "day": "2026-12-10",
-          "title": "Kết quả CAHN vs Svay Rieng Cúp C1 Đông Nam Á 2026/2027",
-          "url": "http://vov.vn/the-thao/ket-qua-bong-da-cup-c1-dong-nam-a-hom-nay-10-12-cahn-roi-diem-truoc-svay-rieng-post1357286.vov",
-          "host": "vov.vn",
-          "language": "vie"
-        },
-        {
-          "day": "2026-12-09",
-          "title": "Cambodia, South Korea deepen research ties, tackle skills gap",
-          "url": "https://www.universityworldnews.com/post.php?story=20261209022906387",
-          "host": "universityworldnews.com",
-          "language": "eng"
-        },
-        {
-          "day": "2026-12-09",
-          "title": "ADB backs 74 mln USD climate-resilient road project in Cambodia's Siem Reap province-Xinhua",
-          "url": "https://english.news.cn/20261209/e2a4b3667b124094887401a5be56c2c5/c.html",
-          "host": "english.news.cn",
-          "language": "eng"
-        },
-        {
-          "day": "2026-12-09",
-          "title": "China, Cambodia hold exchange events in \"Golden Dragon-2026\" joint exercise",
-          "url": "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16504818.html",
-          "host": "eng.chinamil.com.cn",
-          "language": "eng"
-        },
-        {
-          "day": "2026-12-09",
-          "title": "China, Cambodia hold exchange events in \"Golden Dragon-2026\" joint exercise",
-          "url": "http://eng.chinamil.com.cn/2025xb/C_251453/EC/16504821.html",
-          "host": "eng.chinamil.com.cn",
-          "language": "eng"
         }
       ]
     },
     "window_sensitivity": {
-      "7": 0.2877435937743948,
-      "14": 0.00981892914989528,
-      "28": 1.2973932376878703
+      "7": -0.35141414191604636,
+      "14": -0.23488620343909752,
+      "28": 1.1024362143294915
     },
     "filter_versions": {
-      "legacy_unversioned_v1": 432,
-      "headline-geography-v2-2026-12-11": 16
+      "legacy_unversioned_v1": 416,
+      "headline-geography-v2-2026-12-11": 32
     },
     "contributions": [
-      {
-        "day": "2026-11-13",
-        "language": "eng",
-        "title": "President Kagame and Prime Minister of Cambodia hold bilateral talks",
-        "urls": [
-          "http://www.rnanews.com/president-kagame-and-prime-minister-of-cambodia-hold-bilateral-talks/"
-        ],
-        "median_tone": 6.61157024793388,
-        "weight": 0.006134969325153374
-      },
-      {
-        "day": "2026-11-13",
-        "language": "eng",
-        "title": "President Kagame meets Cambodia's National Assembly President – RNA NEWS",
-        "urls": [
-          "http://www.rnanews.com/president-kagame-meets-cambodias-national-assembly-president/"
-        ],
-        "median_tone": 0.625,
-        "weight": 0.006134969325153374
-      },
-      {
-        "day": "2026-11-13",
-        "language": "fra",
-        "title": "Francophonie, défense, terres rares… Quels sont les enjeux de la visite d'Emmanuel Macron au Cambodge et en Malaisie dès samedi ?",
-        "urls": [
-          "https://www.sudouest.fr:443/politique/emmanuel-macron/francophonie-defense-terres-rares-quels-sont-les-enjeux-de-la-visite-d-emmanuel-macron-au-cambodge-et-en-malaisie-des-samedi-31510366.php"
-        ],
-        "median_tone": 1.19760479041916,
-        "weight": 0.006134969325153374
-      },
-      {
-        "day": "2026-11-13",
-        "language": "fra",
-        "title": "Pourquoi tenir le Sommet de la Francophonie au Cambodge et qu'y reste-t-il de la langue française ?",
-        "urls": [
-          "https://www.ledevoir.com/monde/asie/1024844/pourquoi-tenir-sommet-francophonie-cambodge"
-        ],
-        "median_tone": 0.50709939148073,
-        "weight": 0.006134969325153374
-      },
-      {
-        "day": "2026-11-13",
-        "language": "fra",
-        "title": "Sommet de la Francophonie : Bassirou Diomaye Faye à Phnom Penh pour porter la voix du Sénégal",
-        "urls": [
-          "https://lesoleil.sn/actualites/arts-et-culture/sommet-de-la-francophonie-bassirou-diomaye-faye-a-phnom-penh-pour-porter-la-voix-du-senegal/"
-        ],
-        "median_tone": 1.15830115830116,
-        "weight": 0.006134969325153374
-      },
-      {
-        "day": "2026-11-13",
-        "language": "fra",
-        "title": "Sénégal: Sommet de la Francophonie - Bassirou Diomaye Faye à Phnom Penh pour porter la voix du pays",
-        "urls": [
-          "https://fr.allafrica.com/stories/202611130563.html"
-        ],
-        "median_tone": 1.11940298507463,
-        "weight": 0.006134969325153374
-      },
-      {
-        "day": "2026-11-13",
-        "language": "vie",
-        "title": "Học giả Campuchia kỳ vọng vào chuyến công tác của Tổng Bí thư, Chủ tịch nước Tô Lâm",
-        "urls": [
-          "https://baotintuc.vn/hoc-gia-campuchia-dat-nhieu-ky-vong-vao-chuyen-cong-tac-cua-tong-bi-thu-chu-tich-nuoc-to-lam-post1402363.html"
-        ],
-        "median_tone": 4.26136363636364,
-        "weight": 0.006134969325153374
-      },
       {
         "day": "2026-11-14",
         "language": "bos",
@@ -10395,7 +10458,7 @@
           "https://www.federalna.ba/macron-doputovao-u-kambodzu-na-samit-frankofonije-slijedi-posjeta-maleziji-dotru"
         ],
         "median_tone": 0.462962962962963,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10405,7 +10468,7 @@
           "https://www.vesti.bg/sviat/istoricheska-vizita-emaniuel-makron-pristigna-v-kambodzha-6276249"
         ],
         "median_tone": 0.398406374501992,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10415,7 +10478,7 @@
           "http://www.thegazette.com/news/world/french-speaking-nations-hold-a-summit-in-cambodia-as-a-conflict-in-africa-threatens-a/article_e7607a80-7116-5494-b6bc-2ae8650691a9.html"
         ],
         "median_tone": -1.60944206008584,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10425,7 +10488,7 @@
           "https://www.clickorlando.com/news/world/2026/11/14/french-speaking-nations-hold-a-summit-in-cambodia-but-an-african-conflict-threatens-a-rift/"
         ],
         "median_tone": -2.1505376344086,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10435,7 +10498,7 @@
           "https://libe.ma/arrivee-a-phnom-penh-de-mme-el-mansouri-pour-representer-sa-majeste-le-roi-au-20e-sommet-de-la-francophonie/"
         ],
         "median_tone": 1.96078431372549,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10445,7 +10508,7 @@
           "https://www.sudouest.fr:443/politique/emmanuel-macron/emmanuel-macron-est-arrive-au-cambodge-pour-le-sommet-de-la-francophonie-31521364.php"
         ],
         "median_tone": 1.43540669856459,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10455,7 +10518,7 @@
           "https://www.liputan6.com/bola/read/8335315/klasemen-kualifikasi-piala-asia-u-17-2027-usai-timnas-indonesia-sikat-kamboja"
         ],
         "median_tone": 7.8125,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10465,7 +10528,7 @@
           "https://www.liputan6.com/bola/read/8335311/kualifikasi-piala-asia-u-17-2027-timnas-indonesia-u-17-bekuk-kamboja-persaingan-grup-a-makin-panas"
         ],
         "median_tone": 0.632911392405064,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10475,7 +10538,7 @@
           "https://www.liputan6.com/bola/read/8335370/kualifikasi-piala-asia-u-17-kamboja-bertahan-rapat-timnas-indonesia-u-17-siapkan-diri-untuk-afghanistan"
         ],
         "median_tone": 0.220750551876379,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10485,7 +10548,7 @@
           "https://www.antaranews.com/berita/5854003/susunan-pemain-indonesia-vs-kamboja-dhamar-tri-jadi-ujung-tombak"
         ],
         "median_tone": 4.16666666666667,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10495,7 +10558,7 @@
           "https://www.moldpres.md/rom/oficial/primministrul-vasile-tofan-va-participa-la-summitul-francofoniei-din-phnom-penh"
         ],
         "median_tone": 3.78787878787879,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10505,7 +10568,7 @@
           "https://baomoi.com/quan-khu-7-don-nhan-huan-chuong-huu-nghi-cua-vuong-quoc-campuchia-c56511891.epi"
         ],
         "median_tone": 9.67741935483871,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10515,7 +10578,7 @@
           "https://tienphong.vn/truy-to-3-bi-can-dua-56-nguoi-afghanistan-vuot-bien-trai-phep-sang-campuchia-post1894340.tpo"
         ],
         "median_tone": -5.58375634517767,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10526,7 +10589,7 @@
           "https://www.sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-hoi-kien-quoc-vuong-campuchia-norodom-sihamoni-post881807.html"
         ],
         "median_tone": 8.01479096443125,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10538,7 +10601,7 @@
           "https://www.sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-len-duong-tham-du-hoi-nghi-cap-cao-phap-ngu-lan-thu-20-tai-campuchia-post881738.html"
         ],
         "median_tone": 5.14285714285714,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10548,7 +10611,7 @@
           "https://baophapluat.vn/tong-bi-thu-chu-tich-nuoc-to-lam-den-thu-do-phnom-penh-bat-dau-cac-hoat-dong-tai-campuchia.html"
         ],
         "median_tone": 3.05498981670061,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10558,7 +10621,7 @@
           "https://Baodautu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-quan-he-viet-nam---campuchia-co-y-nghia-chien-luoc-d743552.html"
         ],
         "median_tone": 7.88770053475936,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-14",
@@ -10568,7 +10631,7 @@
           "https://Baodautu.vn/viet-nam---campuchia-tiep-tuc-vun-dap-quan-he-huu-nghi-truyen-thong-d743553.html"
         ],
         "median_tone": 8.67647058823529,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10578,7 +10641,7 @@
           "https://www.thailand-business-news.com/pr-news/cambodia-takes-bakong-global-connecting-asean-with-japan-and-africa"
         ],
         "median_tone": 0.697350069735007,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10588,7 +10651,7 @@
           "https://northafricapost.com/101581-moroccos-king-represented-at-20th-francophonie-summit-in-phnom-penh.html"
         ],
         "median_tone": 2.77777777777778,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10598,7 +10661,7 @@
           "https://www.brandonsun.com/national/2026/11/15/pm-carney-in-cambodia-for-francophonie-summit-will-meet-quebec-premier-plamondon"
         ],
         "median_tone": 1.52173913043478,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10608,7 +10671,7 @@
           "https://www.aol.co.uk/articles/tensions-economic-turbulence-cambodia-hosts-083313000.html"
         ],
         "median_tone": -0.725689404934688,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10618,7 +10681,7 @@
           "https://www.leral.net/Diplomatie-a-Phnom-Penh-Diomaye-Faye-renforce-les-partenariats-du-Senegal-avec-le-Vietnam-et-le-Quebec_a411272.html"
         ],
         "median_tone": 2.98507462686567,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10628,7 +10691,7 @@
           "https://www.bfmtv.com/economie/entreprises/energie-agroalimentaire-defense-france-et-cambodge-scellent-leur-partenariat-renouvele-avec-29-accords_AD-202611150285.html"
         ],
         "median_tone": 3.62903225806452,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10638,7 +10701,7 @@
           "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/33501689346431/organisation-internationale-de-la-francophonie-un-parfum-de-crise-flotte-a-phnom-penh"
         ],
         "median_tone": -2.7027027027027,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10648,7 +10711,7 @@
           "https://cedarnews.net/romana/1149692/nicusor-dan-primit-regele-cambodgiei-romania-incearca/"
         ],
         "median_tone": 2.22222222222222,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10658,7 +10721,7 @@
           "https://www.prensa-latina.cu/2026/11/15/camboya-defiende-paz-y-derecho-internacional-en-cumbre-de-francofonia/"
         ],
         "median_tone": 0.963391136801542,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10668,7 +10731,7 @@
           "http://diariodelsur.com.co/noticias/falsa-oferta-laboral-acabo-en-secuestro-en-camboya-red"
         ],
         "median_tone": -1.95121951219512,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10678,7 +10741,7 @@
           "https://vietnam.vnanet.vn/spanish/tin-van/lider-vietnamita-asiste-a-la-apertura-de-la-xx-cumbre-de-la-francofonia-en-camboya-477324.html"
         ],
         "median_tone": 2.90909090909091,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10688,7 +10751,7 @@
           "https://baotintuc.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-dien-dan-doanh-nghiep-phap-ngu-ve-doi-moi-sang-tao-tai-campuchia-post1403040.html"
         ],
         "median_tone": 5.16759776536313,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10698,7 +10761,7 @@
           "https://bongda24h.vn/bong-da-viet-nam/tuong-campuchia-tiep-tuc-lanh-dao-bong-da-dong-nam-a-168-464824.html"
         ],
         "median_tone": 1.81818181818182,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10708,7 +10771,7 @@
           "https://kevesko.vn/20261115/ong-to-lam-va-hun-sen-nhat-tri-khong-de-lanh-tho-viet-nam-campuchia-bi-loi-dung-44980433.html"
         ],
         "median_tone": 7.13422007255139,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10718,7 +10781,7 @@
           "https://vovgiaothong.vn/podcast/de-van-hoa-khmer-mai-vang-xa-d56766.html"
         ],
         "median_tone": 1.82232346241458,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-15",
@@ -10728,7 +10791,7 @@
           "https://news.china.com/socialgd/10000169/20261115/49873899.html"
         ],
         "median_tone": 0.626959247648903,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10738,7 +10801,7 @@
           "https://duma.bg/iliyana-yotova-se-sreshtna-v-pnom-pen-s-kambodzhantsi-uchili-v-balgariya-n329567"
         ],
         "median_tone": 1.55440414507772,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10749,7 +10812,7 @@
           "https://www.merkur.de/welt/entfuehrung-in-kambodscha-taiwanisches-paar-ausgeraubt-und-erpresst-zr-94593375.html"
         ],
         "median_tone": -8.21428571428571,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10760,7 +10823,7 @@
           "https://www.recorder.ca/press-releases/pr-newswire/prime-minister-carney-meets-with-prime-minister-of-cambodia-hun-manet/"
         ],
         "median_tone": 5.38922155688623,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10770,7 +10833,7 @@
           "https://www.elysee.fr/emmanuel-macron/2026/11/16/declaration-conjointe-entre-la-france-et-le-cambodge-a-loccasion-de-la-visite-detat-du-president-emmanuel-macron-au-cambodge"
         ],
         "median_tone": 3.40280731603573,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10780,7 +10843,7 @@
           "https://www.laprovence.com/article/france-monde/16385301356342/emmanuel-macron-inaugure-a-angkor-un-temple-restaure-reference-de-la-cooperation-france-cambodge"
         ],
         "median_tone": -1.44927536231884,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10790,7 +10853,7 @@
           "https://lnt.ma/francotech-2026-le-maroc-met-en-avant-son-ecosysteme-technologique-a-phnom-penh/"
         ],
         "median_tone": 3.32541567695962,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10800,7 +10863,7 @@
           "https://fr.allafrica.com/stories/202611160015.html"
         ],
         "median_tone": 2.95081967213115,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10810,7 +10873,7 @@
           "https://golosarmenii.am/sostoyalas-vstrecha-premer-ministro/"
         ],
         "median_tone": 0.78740157480315,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10820,7 +10883,7 @@
           "https://giadinh.suckhoedoisong.vn/chay-dua-cuu-song-san-phu-campuchia-vua-bi-nhau-tien-dao-vua-thuyen-tac-phoi-17226111616031867.htm"
         ],
         "median_tone": -6.16883116883117,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10830,7 +10893,7 @@
           "https://vietbao.vn/nguoi-dung-dau-3-dang-viet-nam-lao-campuchia-an-sang-va-lam-viec-615976.html"
         ],
         "median_tone": 8.37696335078534,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10841,7 +10904,7 @@
           "https://tienphong.vn/tong-bi-thu-chu-tich-nuoc-to-lam-cung-lanh-dao-phap-campuchia-tham-gian-hang-viettel-campuchia-tai-francotech-2026-post1894635.tpo"
         ],
         "median_tone": 1.9253676168569798,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10851,7 +10914,7 @@
           "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-an-sang-lam-viec-voi-lanh-dao-cap-cao-lao-va-campuchia-102261116121327236.htm"
         ],
         "median_tone": 7.13407134071341,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-16",
@@ -10861,7 +10924,7 @@
           "https://baomoi.com/tong-bi-thu-chu-tich-nuoc-to-lam-an-sang-lam-viec-voi-lanh-dao-cap-cao-lao-campuchia-c56522637.epi"
         ],
         "median_tone": 7.01754385964912,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-17",
@@ -10871,7 +10934,7 @@
           "http://www.cambodiantimes.com/news/279437893/1000-yr-old-cambodian-temple-restored-at-angkor-complex"
         ],
         "median_tone": 0.0,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-17",
@@ -10881,7 +10944,7 @@
           "https://www.voici.fr/celebrites/emmanuel-et-brigitte-macron-posent-avec-miss-cambodge-le-selfie-retouche-par-ia-provoque-l-hilarite-des-internautes-831580"
         ],
         "median_tone": 1.07991360691145,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-17",
@@ -10891,7 +10954,7 @@
           "https://www.dailynews.co.th/news/6367514/"
         ],
         "median_tone": 0.704225352112676,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-18",
@@ -10901,7 +10964,7 @@
           "https://www.thestar.com.my/news/nation/2026/11/18/anwar-highlights-thailand-cambodias-commitment-to-dialogue-towards-lasting-peace"
         ],
         "median_tone": 6.4406779661017,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-18",
@@ -10911,7 +10974,7 @@
           "http://www.cambodiantimes.com/news/279440296/cambodia-fuel-imports-surge-62-pct-in-1st-10-months-of-2026"
         ],
         "median_tone": -2.63157894736842,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-18",
@@ -10921,7 +10984,7 @@
           "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/18/cambodia039s-interior-ministry-finds-more-than-2200-duplicate-personnel"
         ],
         "median_tone": -1.65605095541401,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-18",
@@ -10931,7 +10994,7 @@
           "http://www.rexburgstandardjournal.com/lifestyles/announcements/mark-and-vicki-nye-to-serve-in-cambodia-phnom-penh-mission/article_c80c2ca4-ca2b-4112-8edc-7d84b3c649d8.html"
         ],
         "median_tone": 3.0,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-18",
@@ -10941,7 +11004,7 @@
           "https://www.lbc.co.uk/article/mothers-plea-help-cambodia-jail-5HjdnDg_2/"
         ],
         "median_tone": -4.66883821932682,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-19",
@@ -10951,7 +11014,7 @@
           "https://la1ere.franceinfo.fr/nouvellecaledonie/demande-de-statut-vitrine-au-cambodge-partenariats-que-ramene-la-caledonie-du-sommet-de-la-francophonie-1759218.html"
         ],
         "median_tone": 1.71428571428571,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-19",
@@ -10961,7 +11024,7 @@
           "https://opinione.it/hi-tech/2026/11/19/domenico-letizia-cambogia-rivoluzione-agricola-digitale/"
         ],
         "median_tone": 5.40540540540541,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-19",
@@ -10971,7 +11034,7 @@
           "https://eva.vn/sao-viet/hoa-hau-phan-thi-mo-quang-ba-van-hoa-khmer-truoc-le-hoi-o-can-tho-c337a689568.html"
         ],
         "median_tone": 8.5427135678392,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-19",
@@ -10981,7 +11044,7 @@
           "https://baomoi.com/stung-treng-khoi-cong-xay-dung-loat-cong-trinh-bieu-tuong-cua-tinh-huu-nghi-viet-nam-campuchia-c56555640.epi"
         ],
         "median_tone": 3.4,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-20",
@@ -10991,7 +11054,7 @@
           "http://www.cambodiantimes.com/news/279444956/cambodia-eu-launch-clean-energy-push-for-garment-footwear-travel-goods-industry"
         ],
         "median_tone": 5.97402597402597,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-20",
@@ -11001,7 +11064,7 @@
           "https://www.travelwires.com/emirates-gives-cambodian-kids-bags-made-from-plane-cabins/"
         ],
         "median_tone": 1.89393939393939,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-20",
@@ -11011,7 +11074,7 @@
           "http://www.vietnamtribune.com/news/279444500/us-sanctions-cambodia-myanmar-scam-enablers"
         ],
         "median_tone": -7.76699029126214,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-20",
@@ -11021,7 +11084,7 @@
           "https://www.ledevoir.com/actualites/1026569/quebecor-sommet-francophonie-james-bond-defi-info-20-novembre"
         ],
         "median_tone": 0.0,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-20",
@@ -11031,7 +11094,7 @@
           "https://argumenti.ru/economics/betonnyy-prizrak-buhty-muravinoy-kak-menedzhment-kambodzhiyskoy-nagacorp-otmyl-1015306"
         ],
         "median_tone": -0.69790628115653,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-20",
@@ -11041,7 +11104,7 @@
           "https://www.dailynews.co.th/news/6375464/"
         ],
         "median_tone": -7.46887966804979,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-20",
@@ -11051,7 +11114,7 @@
           "https://baomoi.com/lan-toa-huong-vi-pho-viet-nam-gan-ket-tinh-huu-nghi-viet-nam-campuchia-tai-sihanoukville-c56563121.epi"
         ],
         "median_tone": 6.69144981412639,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-21",
@@ -11061,7 +11124,7 @@
           "http://www.bignewsnetwork.com/news/279446797/cambodia-fuel-prices-fall-further-amid-easing-global-oil-prices"
         ],
         "median_tone": -3.19148936170213,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-21",
@@ -11071,7 +11134,7 @@
           "https://cafebiz.vn/ba-the-he-trong-mot-gia-dinh-gin-giu-di-san-van-hoa-khmer-nam-bo-176261121133825109.chn"
         ],
         "median_tone": 5.30612244897959,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-21",
@@ -11081,7 +11144,7 @@
           "https://baotintuc.vn/suc-nong-tren-ben-duoi-thuyen-truoc-le-hoi-ok-om-bok-post1404790.html"
         ],
         "median_tone": 4.90103675777568,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-22",
@@ -11091,7 +11154,7 @@
           "https://english.news.cn/asiapacific/20261122/d493e7bb8bc74473b5e18879db87c237/c.html"
         ],
         "median_tone": -4.31034482758621,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-23",
@@ -11101,7 +11164,7 @@
           "https://english.news.cn/20261123/36849a3852c24860833ab13752dd8f06/c.html"
         ],
         "median_tone": -16.1290322580645,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-23",
@@ -11111,7 +11174,7 @@
           "https://vietstock.vn/2026/11/campuchia-thuc-day-so-hoa-thuong-mai-va-hoi-nhap-kinh-te-khu-vuc-1329-1516868.htm"
         ],
         "median_tone": 4.63768115942029,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-23",
@@ -11121,7 +11184,7 @@
           "http://vov.vn/kinh-te/campuchia-dat-muc-tieu-hang-noi-dia-chiem-80-thi-phan-post1352499.vov"
         ],
         "median_tone": 3.1413612565445,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-23",
@@ -11131,7 +11194,7 @@
           "https://vtv.vn/sac-mau-van-hoa-khmer-tai-giai-dua-ghe-ngo-can-tho-100261123132141828.htm"
         ],
         "median_tone": 8.16901408450704,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-24",
@@ -11141,7 +11204,7 @@
           "https://serbian.cri.cn/2026/11/24/ARTI1795509436583837"
         ],
         "median_tone": 3.44827586206897,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-24",
@@ -11151,7 +11214,7 @@
           "https://www.parisstaronline.com:443/travel/tuk-tuk-lady-with-g-adventures-cambodia"
         ],
         "median_tone": 3.56933879461674,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-24",
@@ -11163,7 +11226,7 @@
           "http://www.southeastasiapost.com/news/279451748/xi-apec-proposals-chart-course-for-regional-stability-shared-development-cambodian-expert"
         ],
         "median_tone": 4.94296577946768,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-24",
@@ -11173,7 +11236,7 @@
           "https://www.leral.net/FrancoTech-2026-l-UN-CHK-porte-la-voix-du-Senegal-numerique-a-Phnom-Penh_a411831.html"
         ],
         "median_tone": 2.37388724035608,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-24",
@@ -11183,7 +11246,7 @@
           "https://www.dailynews.co.th/news/6386968/"
         ],
         "median_tone": 0.0,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-24",
@@ -11193,7 +11256,7 @@
           "https://baomoi.com/an-giang-lan-toa-gia-tri-nghe-thuat-truyen-thong-khmer-nam-bo-c56588782.epi"
         ],
         "median_tone": 12.051282051282,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-24",
@@ -11203,7 +11266,7 @@
           "https://baomoi.com/khmer-t49879788.epi"
         ],
         "median_tone": 13.7931034482759,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-24",
@@ -11213,7 +11276,7 @@
           "https://baomoi.com/vinh-long-xac-lap-ky-luc-viet-nam-ve-trinh-dien-nhac-ngu-am-khmer-c56587319.epi"
         ],
         "median_tone": 6.01092896174863,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-24",
@@ -11223,7 +11286,7 @@
           "https://vietnamnet.vn/dong-bao-khmer-ta-on-than-mat-trang-trong-le-ooc-om-boc-2578028.html"
         ],
         "median_tone": 4.83870967741935,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-25",
@@ -11233,7 +11296,7 @@
           "https://unternehmen-heute.de/news.php?newsid=6718886"
         ],
         "median_tone": 2.56410256410256,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-25",
@@ -11243,7 +11306,7 @@
           "https://nypost.com/2026/11/25/world-news/cambodia-hosts-chinese-military-for-golden-dragon-joint-exercise-to-strengthen-ties-between-the-2-nations/"
         ],
         "median_tone": 2.30414746543779,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-25",
@@ -11254,7 +11317,7 @@
           "http://www.laosnews.net/news/279454078/cambodia-sihanoukville-china-joint-exercise"
         ],
         "median_tone": 3.2258064516129,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-25",
@@ -11264,7 +11327,7 @@
           "https://www.freemalaysiatoday.com/category/world/2026/11/25/china-cambodia-stage-largest-ever-joint-military-drills"
         ],
         "median_tone": 1.44927536231884,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-25",
@@ -11274,7 +11337,7 @@
           "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16501984.html"
         ],
         "median_tone": 1.44927536231884,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-25",
@@ -11284,7 +11347,7 @@
           "http://eng.chinamil.com.cn/2025xb/C_251453/F_251462/16502013.html"
         ],
         "median_tone": 2.12765957446809,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-25",
@@ -11294,7 +11357,7 @@
           "https://www.ilfattoquotidiano.it/2026/11/25/esercitazione-golden-dragon-cina-cambogia-notizie/8583666/"
         ],
         "median_tone": 1.37524557956778,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-25",
@@ -11304,7 +11367,7 @@
           "https://www.zazoom.it/2026-11-25/tremila-militari-e-unesercitazione-senza-precedenti-insieme-alla-cambogia-la-cina-mostra-di-nuovo-i-muscoli-fuori-dai-suoi-confini/19975569/"
         ],
         "median_tone": -0.392927308447937,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-26",
@@ -11314,7 +11377,7 @@
           "https://en.people.cn/n3/2026/1126/c90000-20523222.html"
         ],
         "median_tone": 3.51699882766706,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-26",
@@ -11324,7 +11387,7 @@
           "https://english.news.cn/20261126/4954f2cf3d8748658ac83aa8ec25af74/c.html"
         ],
         "median_tone": -3.38461538461538,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-26",
@@ -11334,7 +11397,7 @@
           "https://agroinformacion.com/denuncian-que-la-ue-importa-este-ano-mas-de-821-000-toneladas-de-arroz-de-mercosur-myanmar-y-camboya-un-22-inferiores-a-los-de-2025/"
         ],
         "median_tone": -1.09204368174727,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-26",
@@ -11344,7 +11407,7 @@
           "https://baomoi.com/truong-ap-nguoi-khmer-go-cua-tung-nha-dua-chinh-sach-den-voi-dong-bao-c56607974.epi"
         ],
         "median_tone": 1.64765525982256,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-26",
@@ -11354,7 +11417,7 @@
           "https://soha.vn/xe-tang-chien-dau-chu-luc-trung-quoc-lan-dau-xuat-hien-o-campuchia-tap-tran-chung-co-gi-dang-chu-y-198261126105214106.htm"
         ],
         "median_tone": -0.31201248049922,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-26",
@@ -11364,7 +11427,7 @@
           "https://www.orientaldaily.com.my/news/international/2026/11/26/865854"
         ],
         "median_tone": -1.48809523809524,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-27",
@@ -11374,7 +11437,7 @@
           "http://www.malaysiasun.com/news/279464259/cambodia-thailand-agree-to-un-commission-site-visit-in-maritime-boundary-talks"
         ],
         "median_tone": 0.467289719626168,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-27",
@@ -11385,7 +11448,7 @@
           "https://english.news.cn/asiapacific/20261127/40976b5fd4b147a3850ef1413fb7099f/c.html"
         ],
         "median_tone": 0.462962962962963,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-27",
@@ -11395,7 +11458,7 @@
           "https://www.ici.fr/emissions/ici-ca-marche-avec-ici-nord/ici-ca-marche-avec-ici-nord-3157796"
         ],
         "median_tone": 0.443458980044346,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-27",
@@ -11405,7 +11468,7 @@
           "https://www.franceinfo.fr/monde/asie/une-petition-lancee-pour-denoncer-les-conditions-de-detention-moyenageuses-d-un-francais-au-cambodge_8303580.html"
         ],
         "median_tone": -6.66666666666667,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-27",
@@ -11415,7 +11478,7 @@
           "https://www.dailynews.co.th/news/6395541/"
         ],
         "median_tone": -0.109289617486339,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-28",
@@ -11426,7 +11489,7 @@
           "https://tienphong.vn/hinh-anh-thu-tuong-le-minh-hung-don-lanh-dao-lao-campuchia-myanmar-tai-ha-noi-post1898316.tpo"
         ],
         "median_tone": 4.095307917888565,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-28",
@@ -11437,7 +11500,7 @@
           "https://vtv.vn/thu-tuong-le-minh-hung-tiep-thu-tuong-campuchia-hun-manet-100261128124014795.htm"
         ],
         "median_tone": 3.610707615687905,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-28",
@@ -11447,7 +11510,7 @@
           "https://baomoi.com/thu-tuong-de-xuat-co-so-san-xuat-chung-voi-lao-campuchia-va-myanmar-c56625773.epi"
         ],
         "median_tone": 5.3416149068323,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-28",
@@ -11457,7 +11520,7 @@
           "http://vov.vn/chinh-tri/viet-nam-campuchia-huong-toi-thuong-mai-20-ty-usd-post1353988.vov"
         ],
         "median_tone": 5.8659217877095,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-28",
@@ -11467,7 +11530,7 @@
           "https://www.chinapress.com.my/20261128/%E6%B3%B0%E6%9F%AC%E4%BA%A4%E6%81%B6%E6%8C%81%E7%BB%AD-mama%E5%BF%AB%E7%86%9F%E9%9D%A2%E9%80%80%E5%87%BA%E6%9F%AC%E5%9F%94%E5%AF%A8/"
         ],
         "median_tone": -3.76470588235294,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-29",
@@ -11477,7 +11540,7 @@
           "https://thanhtra.com.vn/doi-ngoai-97D2D2A31/thu-tuong-hun-manet-campuchia-coi-trong-gin-giu-vun-dap-quan-he-huu-nghi-voi-viet-nam-492b67b91.html"
         ],
         "median_tone": 8.32157968970381,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-29",
@@ -11487,7 +11550,7 @@
           "https://www.sggp.org.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-thu-tuong-campuchia-hun-manet-post884205.html"
         ],
         "median_tone": 8.7281795511222,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-30",
@@ -11497,7 +11560,7 @@
           "https://english.news.cn/20261130/c6e32368379947e78af4d1d7d2fbdb29/c.html"
         ],
         "median_tone": -2.91970802919708,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-30",
@@ -11507,7 +11570,7 @@
           "https://english.news.cn/20261130/ec769ccbcb8b45f98638750f8d5b073c/c.html"
         ],
         "median_tone": -0.574712643678161,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-30",
@@ -11517,7 +11580,7 @@
           "https://insideretail.asia/2026/11/30/marrybrown-enters-cambodia-with-first-outlet-in-phnom-penh/"
         ],
         "median_tone": 4.06091370558376,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-30",
@@ -11527,7 +11590,7 @@
           "https://www.20minutes.fr/societe/4266976-20261130-conditions-inhumaines-famille-nicolas-manuby-bat-sortir-enfer-prison-cambodge"
         ],
         "median_tone": -3.76712328767123,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-30",
@@ -11537,7 +11600,7 @@
           "https://www.dailynews.co.th/news/6401531/"
         ],
         "median_tone": 0.0,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-11-30",
@@ -11547,7 +11610,7 @@
           "https://tienphong.vn/quy-tap-them-sau-hai-cot-liet-si-tai-campuchia-post1898802.tpo"
         ],
         "median_tone": -7.27272727272727,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-01",
@@ -11557,7 +11620,7 @@
           "https://www.sudouest.fr/etudiant/ces-infirmieres-etudiantes-veulent-mettre-le-cap-sur-le-cambodge-pour-leur-projet-solidaire-31728015.php"
         ],
         "median_tone": 0.980392156862745,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-01",
@@ -11567,7 +11630,7 @@
           "https://baomoi.com/campuchia-cam-ket-cham-dut-hiv-aids-vao-nam-2030-c56646728.epi"
         ],
         "median_tone": 0.491400491400491,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-01",
@@ -11577,7 +11640,7 @@
           "https://kevesko.vn/20261201/nhom-nguoi-trung-quoc-tuyen-283-nguoi-viet-sang-campuchia-lua-dao-mao-danh-vinfast-45229603.html"
         ],
         "median_tone": -2.84900284900285,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-02",
@@ -11587,7 +11650,7 @@
           "https://www.news4jax.com/news/world/2026/12/02/cambodia-to-investigate-viral-plea-purportedly-from-man-forced-to-fight-in-ukraine/"
         ],
         "median_tone": -4.32900432900433,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-02",
@@ -11597,7 +11660,7 @@
           "https://www.lessentiel.lu/fr/story/guerre-russie-ukraine-le-cambodge-veut-sauver-ses-citoyens-pieges-en-ukraine-103677504"
         ],
         "median_tone": -5.13595166163142,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-02",
@@ -11607,7 +11670,7 @@
           "https://lampung.viva.co.id/berita/10868-ditreskrimsus-polda-lampung-tangkap-dua-joki-dan-telemarketing-judi-online-jebolan-kamboja"
         ],
         "median_tone": -4.60122699386503,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-02",
@@ -11617,7 +11680,7 @@
           "https://click.ro/vedete/vedete-internationale/de-ce-a-calatorit-angelina-jolie-in-filipine-si-2575858.html"
         ],
         "median_tone": 3.6036036036036,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-02",
@@ -11627,7 +11690,7 @@
           "https://www.gp.se/nyheter/varlden/kambodjaner-tvangsrekryterade-till-ukrainakriget.375e4b4f-7116-515f-8843-ceb5af7a9c1d"
         ],
         "median_tone": -4.76190476190476,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-02",
@@ -11637,7 +11700,7 @@
           "https://baomoi.com/thanh-nien-mo-nhieu-tai-khoan-ngan-hang-giup-toi-pham-o-campuchia-lua-dao-c56652440.epi"
         ],
         "median_tone": -4.28134556574924,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-02",
@@ -11647,7 +11710,7 @@
           "https://baomoi.com/tay-ninh-don-200-hai-cot-liet-si-tu-campuchia-tro-ve-c56656090.epi"
         ],
         "median_tone": -2.09205020920502,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-02",
@@ -11657,7 +11720,7 @@
           "https://kienthuc.net.vn/tay-ninh-don-200-liet-si-hy-sinh-o-campuchia-tro-ve-voi-dat-me-post1650106.html"
         ],
         "median_tone": -1.86666666666667,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-02",
@@ -11667,7 +11730,7 @@
           "https://thethaovanhoa.vn/unesco-ghi-danh-di-san-van-hoa-phi-vat-the-cua-thai-lan-campuchia-va-han-quoc-20261202201947652.htm"
         ],
         "median_tone": 4.08163265306122,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-03",
@@ -11677,7 +11740,7 @@
           "http://www.laosnews.net/news/279481784/cambodia-siem-reap-techo-peace-museum-inauguration"
         ],
         "median_tone": -1.47058823529412,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-03",
@@ -11687,7 +11750,7 @@
           "https://world.kbs.co.kr/service/news_view.htm?lang=s&Seq_Code=100368"
         ],
         "median_tone": -1.28205128205128,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-04",
@@ -11697,7 +11760,7 @@
           "http://thepeninsulaqatar.com/article/04/12/2026/cambodia-opens-new-peace-museum-shaped-like-a-landmine-to-highlight-uxo-risks"
         ],
         "median_tone": -2.88065843621399,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-04",
@@ -11707,7 +11770,7 @@
           "https://insideretail.asia/2026/12/04/dfi-partners-with-carrefour-to-expand-supermarket-offerings-in-cambodia/"
         ],
         "median_tone": 8.59375,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-04",
@@ -11717,7 +11780,7 @@
           "https://vecer.com/kronika/selenda-grande-smrt-prometna-nesreca-10501868"
         ],
         "median_tone": -2.30769230769231,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-04",
@@ -11727,7 +11790,7 @@
           "https://thanhnien.vn/26-nam-tim-kiem-hai-cot-liet-si-viet-nam-o-campuchia-chay-dua-voi-thoi-gian-18526120408480789.htm"
         ],
         "median_tone": -4.41035474592522,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-04",
@@ -11737,7 +11800,7 @@
           "https://tuoitre.vn/ong-hun-sen-cong-bo-so-tien-campuchia-mua-vu-khi-100261204214234768.htm"
         ],
         "median_tone": -4.56273764258555,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-04",
@@ -11747,7 +11810,7 @@
           "https://baijiahao.baidu.com/s?id=1883607279151272845"
         ],
         "median_tone": 2.51716247139588,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-05",
@@ -11757,7 +11820,7 @@
           "http://www.laosnews.net/news/279484977/cambodia-siem-reap-ta-prohm-temple-gate-restoration-completion"
         ],
         "median_tone": -1.13636363636364,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-05",
@@ -11767,7 +11830,7 @@
           "http://french.xinhuanet.com/20261205/2bbf5550738449f58e18ab89c8fd8346/c.html"
         ],
         "median_tone": -2.89473684210526,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-07",
@@ -11777,7 +11840,7 @@
           "https://eturbonews.com/air-cambodia-boeing-737-max-order-singapore-airshow/"
         ],
         "median_tone": 1.65745856353591,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-07",
@@ -11787,7 +11850,7 @@
           "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/chinese-and-cambodian-navies-rescue-fisherman-during-joint-golden-dragon-exercise"
         ],
         "median_tone": 6.78571428571429,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-07",
@@ -11797,7 +11860,7 @@
           "https://www.eurasiareview.com/07122026-renewal-of-cambodia-u-s-military-exercise-fortifies-bilateral-defense-commitment/"
         ],
         "median_tone": 1.79153094462541,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-07",
@@ -11807,7 +11870,7 @@
           "https://soha.vn/xac-nhan-campuchia-da-chi-1-ty-usd-mua-vu-khi-ong-hun-sen-lam-ro-vai-tro-cua-minh-198261207150207884.htm"
         ],
         "median_tone": -1.82555780933063,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-08",
@@ -11817,7 +11880,7 @@
           "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292411&PAGE_CD=N0002&CMPT_CD=M0117"
         ],
         "median_tone": -6.04719764011799,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-08",
@@ -11827,7 +11890,7 @@
           "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292364&CMPT_CD=M0153"
         ],
         "median_tone": 1.58033362598771,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-08",
@@ -11837,7 +11900,7 @@
           "https://www.dailynews.co.th/news/6423248/"
         ],
         "median_tone": -1.3986013986014,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-08",
@@ -11847,7 +11910,7 @@
           "https://baomoi.com/bo-chqs-tinh-tay-ninh-kham-benh-cap-thuoc-tang-qua-quan-va-dan-campuchia-c56706810.epi"
         ],
         "median_tone": 2.94117647058823,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-08",
@@ -11857,7 +11920,7 @@
           "https://baophapluat.vn/cac-nhom-mat-hang-co-the-manh-xuat-nhap-khau-voi-campuchia.html"
         ],
         "median_tone": 2.08333333333333,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-09",
@@ -11867,7 +11930,7 @@
           "https://english.news.cn/20261209/e2a4b3667b124094887401a5be56c2c5/c.html"
         ],
         "median_tone": 3.40136054421769,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-09",
@@ -11877,7 +11940,7 @@
           "https://www.universityworldnews.com/post.php?story=20261209022906387"
         ],
         "median_tone": 3.75,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-09",
@@ -11888,7 +11951,7 @@
           "http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16504818.html"
         ],
         "median_tone": 5.55555555555556,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-10",
@@ -11898,7 +11961,7 @@
           "http://www.nepalnational.com/news/279488599/cambodia-milled-rice-exports-reach-12-mln-tonnes-in-jan-nov"
         ],
         "median_tone": 2.80898876404494,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-10",
@@ -11908,7 +11971,7 @@
           "https://www.thehindubusinessline.com/brandhub/pr-release/china-and-cambodia-hold-second-edition-of-perceiving-china-cambodia-cultural-exchange-series/article71799171.ece"
         ],
         "median_tone": 1.22699386503067,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-10",
@@ -11918,7 +11981,7 @@
           "https://motthegioi.vn/polking-thot-tim-cahn-hoa-svay-rieng/"
         ],
         "median_tone": -3.48525469168901,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-10",
@@ -11928,7 +11991,7 @@
           "http://vov.vn/the-thao/ket-qua-bong-da-cup-c1-dong-nam-a-hom-nay-10-12-cahn-roi-diem-truoc-svay-rieng-post1357286.vov"
         ],
         "median_tone": -0.68205666316894,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-10",
@@ -11939,7 +12002,7 @@
           "https://cakhiazap.tv/truc-tiep/cong-an-ha-noi-vs-svay-rieng-fc-luc-1930-ngay-10-12-2026/link/1/"
         ],
         "median_tone": 5.71428571428571,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-10",
@@ -11949,7 +12012,7 @@
           "https://vnexpress.net/tong-tu-lenh-campuchia-cam-to-chuc-dam-cuoi-trong-can-cu-quan-su-5154435.html"
         ],
         "median_tone": -6.10169491525424,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
       },
       {
         "day": "2026-12-10",
@@ -11959,7 +12022,48 @@
           "https://metrohk.com.hk/%E5%9C%8B%E9%9A%9B/%E8%8A%9D%E5%8A%A0%E5%93%A5%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%AD%B8%E9%82%84%E6%9F%AC%E5%9F%94%E5%AF%A8%E8%A2%AB%E7%9B%9C%E9%8A%85%E5%83%8F-443b0a"
         ],
         "median_tone": -4.90566037735849,
-        "weight": 0.006134969325153374
+        "weight": 0.00625
+      },
+      {
+        "day": "2026-12-11",
+        "language": "eng",
+        "title": "Cambodia Supreme Court affirms defamation conviction  with USD 1.5M damages for top opposition figure",
+        "urls": [
+          "https://www.dailyexcelsior.com/cambodia-supreme-court-affirms-defamation-conviction-with-usd-1-5m-damages-for-top-opposition-figure/"
+        ],
+        "median_tone": -9.9009900990099,
+        "weight": 0.00625
+      },
+      {
+        "day": "2026-12-11",
+        "language": "vie",
+        "title": "Trai đẹp 1m85 Bùi Hoàng Việt Anh ghi bàn phút cuối, CLB CAHN hoà vất vả Svay Rieng ở Cúp C1 Đông Nam Á",
+        "urls": [
+          "https://kenh14.vn/bui-hoang-viet-anh-ghi-ban-phut-901-clb-cahn-thoat-thua-doi-bong-campuchia-215261210220447936.chn"
+        ],
+        "median_tone": -3.44827586206897,
+        "weight": 0.00625
+      },
+      {
+        "day": "2026-12-11",
+        "language": "zho",
+        "title": "公安部应邀派出工作组赴柬埔寨与柬警方共同实地踏勘电诈园区",
+        "urls": [
+          "http://www.legaldaily.com.cn/index/content/2026-12/11/content_9507542.html",
+          "http://www.legaldaily.com.cn/index/content/2026-12/11/content_9507543.html"
+        ],
+        "median_tone": -7.52688172043011,
+        "weight": 0.00625
+      },
+      {
+        "day": "2026-12-11",
+        "language": "zho",
+        "title": "秀傳醫療團隊赴柬埔寨偏鄉義診　三天服務829人次",
+        "urls": [
+          "https://n.yam.com/Article/20261211755668"
+        ],
+        "median_tone": 1.27118644067797,
+        "weight": 0.00625
       }
     ],
     "convention": "50 + 50 * clip(mean group tone / 7, -1, 1); not calibrated to public opinion",
@@ -12638,6 +12742,19 @@
           "legacy_unversioned_v1": 432,
           "headline-geography-v2-2026-12-11": 16
         }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-11",
+        "value": 57.8745443880678,
+        "window_start": "2026-11-14",
+        "complete_days": 28,
+        "groups": 160,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 416,
+          "headline-geography-v2-2026-12-11": 32
+        }
       }
     ]
   },
@@ -12675,15 +12792,15 @@
       },
       {
         "month": "2026-12",
-        "as_of": "2026-12-10",
-        "value": 59.267094554913356,
-        "window_start": "2026-11-13",
+        "as_of": "2026-12-11",
+        "value": 57.8745443880678,
+        "window_start": "2026-11-14",
         "complete_days": 28,
-        "groups": 163,
+        "groups": 160,
         "reasons": [],
         "filter_versions": {
-          "legacy_unversioned_v1": 432,
-          "headline-geography-v2-2026-12-11": 16
+          "legacy_unversioned_v1": 416,
+          "headline-geography-v2-2026-12-11": 32
         }
       }
     ]
@@ -12715,36 +12832,36 @@
       {
         "dimension": "language",
         "name": "eng",
-        "tone_without": -1.4865783386398863,
-        "absolute_change": 1.7743219324142812,
-        "sign_reversal": true
-      },
-      {
-        "dimension": "language",
-        "name": "vie",
-        "tone_without": 1.0054409989808322,
-        "absolute_change": 0.7176974052064373,
+        "tone_without": -1.648373489016806,
+        "absolute_change": 1.2969593471007597,
         "sign_reversal": false
       },
       {
-        "dimension": "publisher",
-        "name": "insideretail.asia",
-        "tone_without": -0.031718191080436206,
-        "absolute_change": 0.319461784854831,
+        "dimension": "language",
+        "name": "zho",
+        "tone_without": 0.10800009587315774,
+        "absolute_change": 0.4594142377892041,
         "sign_reversal": true
+      },
+      {
+        "dimension": "publisher",
+        "name": "dailyexcelsior.com",
+        "tone_without": 0.04648485629619748,
+        "absolute_change": 0.39789899821224384,
+        "sign_reversal": true
+      },
+      {
+        "dimension": "publisher",
+        "name": "legaldaily.com.cn",
+        "tone_without": -0.05243632614462707,
+        "absolute_change": 0.2989778157714193,
+        "sign_reversal": false
       },
       {
         "dimension": "publisher",
         "name": "thestar.com.my",
-        "tone_without": 0.037821644084398795,
-        "absolute_change": 0.24992194968999598,
-        "sign_reversal": false
-      },
-      {
-        "dimension": "publisher",
-        "name": "vnexpress.net",
-        "tone_without": 0.5334912287370346,
-        "absolute_change": 0.2457476349626398,
+        "tone_without": -0.6487944930673104,
+        "absolute_change": 0.29738035115126404,
         "sign_reversal": false
       }
     ],

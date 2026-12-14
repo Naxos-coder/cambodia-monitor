@@ -371,7 +371,9 @@
         "host": "stdaily.com",
         "language": "zho",
         "first_observed_day": "2026-12-12",
-        "publication_date_visible": null
+        "publication_date_visible": null,
+        "publication_date_source": null,
+        "publication_date_status": "no_date"
       },
       {
         "day": "2026-12-12",
@@ -380,7 +382,13 @@
         "host": "bostonglobe.com",
         "language": "eng",
         "first_observed_day": "2026-12-12",
-        "publication_date_visible": null
+        "publication_date_visible": "2026-12-11",
+        "publication_date_source": "publisher metadata",
+        "publication_date_status": "found",
+        "publication_date_fields": [
+          "JSON-LD datePublished",
+          "datepublished"
+        ]
       },
       {
         "day": "2026-12-12",
@@ -389,7 +397,13 @@
         "host": "viettan.org",
         "language": "vie",
         "first_observed_day": "2026-12-12",
-        "publication_date_visible": null
+        "publication_date_visible": "2026-12-11",
+        "publication_date_source": "publisher metadata",
+        "publication_date_status": "found",
+        "publication_date_fields": [
+          "JSON-LD datePublished",
+          "article:published_time"
+        ]
       },
       {
         "day": "2026-12-12",
@@ -398,7 +412,9 @@
         "host": "shanghaisun.com",
         "language": "eng",
         "first_observed_day": "2026-12-12",
-        "publication_date_visible": null
+        "publication_date_visible": null,
+        "publication_date_source": null,
+        "publication_date_status": "robots_restricted"
       },
       {
         "day": "2026-12-11",
@@ -407,7 +423,13 @@
         "host": "dailyexcelsior.com",
         "language": "eng",
         "first_observed_day": "2026-12-11",
-        "publication_date_visible": null
+        "publication_date_visible": "2026-12-11",
+        "publication_date_source": "publisher metadata",
+        "publication_date_status": "found",
+        "publication_date_fields": [
+          "JSON-LD datePublished",
+          "article:published_time"
+        ]
       },
       {
         "day": "2026-12-11",
@@ -416,7 +438,13 @@
         "host": "n.yam.com",
         "language": "zho",
         "first_observed_day": "2026-12-11",
-        "publication_date_visible": null
+        "publication_date_visible": "2026-12-11",
+        "publication_date_source": "publisher metadata",
+        "publication_date_status": "found",
+        "publication_date_fields": [
+          "JSON-LD datePublished",
+          "article:published_time"
+        ]
       },
       {
         "day": "2026-12-11",
@@ -425,7 +453,14 @@
         "host": "kenh14.vn",
         "language": "vie",
         "first_observed_day": "2026-12-11",
-        "publication_date_visible": null
+        "publication_date_visible": "2026-12-10",
+        "publication_date_source": "publisher metadata",
+        "publication_date_status": "found",
+        "publication_date_fields": [
+          "JSON-LD datePublished",
+          "article:published_time",
+          "itemprop:datePublished"
+        ]
       },
       {
         "day": "2026-12-11",
@@ -434,7 +469,9 @@
         "host": "legaldaily.com.cn",
         "language": "zho",
         "first_observed_day": "2026-12-11",
-        "publication_date_visible": null
+        "publication_date_visible": null,
+        "publication_date_source": null,
+        "publication_date_status": "unavailable"
       },
       {
         "day": "2026-12-11",
@@ -443,7 +480,9 @@
         "host": "legaldaily.com.cn",
         "language": "zho",
         "first_observed_day": "2026-12-11",
-        "publication_date_visible": null
+        "publication_date_visible": null,
+        "publication_date_source": null,
+        "publication_date_status": "unavailable"
       },
       {
         "day": "2026-12-10",
@@ -452,7 +491,13 @@
         "host": "thehindubusinessline.com",
         "language": "eng",
         "first_observed_day": "2026-12-10",
-        "publication_date_visible": null
+        "publication_date_visible": "2026-12-10",
+        "publication_date_source": "publisher metadata",
+        "publication_date_status": "found",
+        "publication_date_fields": [
+          "JSON-LD datePublished",
+          "article:published_time"
+        ]
       },
       {
         "day": "2026-12-10",
@@ -461,7 +506,9 @@
         "host": "vnexpress.net",
         "language": "vie",
         "first_observed_day": "2026-12-10",
-        "publication_date_visible": null
+        "publication_date_visible": null,
+        "publication_date_source": null,
+        "publication_date_status": "http_301"
       },
       {
         "day": "2026-12-10",
@@ -470,7 +517,14 @@
         "host": "motthegioi.vn",
         "language": "vie",
         "first_observed_day": "2026-12-10",
-        "publication_date_visible": null
+        "publication_date_visible": "2026-12-10",
+        "publication_date_source": "publisher metadata",
+        "publication_date_status": "found",
+        "publication_date_fields": [
+          "JSON-LD datePublished",
+          "article:published_time",
+          "itemprop:datePublished"
+        ]
       }
     ]
   },
@@ -562,7 +616,9 @@
             "host": "zazoom.it",
             "language": "ita",
             "first_observed_day": "2026-10-21",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-21",
@@ -571,7 +627,9 @@
             "host": "zazoom.it",
             "language": "ita",
             "first_observed_day": "2026-10-21",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-21",
@@ -580,7 +638,9 @@
             "host": "romatoday.it",
             "language": "ita",
             "first_observed_day": "2026-10-21",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-21",
@@ -589,7 +649,9 @@
             "host": "vov.vn",
             "language": "vie",
             "first_observed_day": "2026-10-21",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -695,7 +757,9 @@
             "host": "libertas.sm",
             "language": "ita",
             "first_observed_day": "2026-10-22",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-22",
@@ -704,7 +768,9 @@
             "host": "tienphong.vn",
             "language": "vie",
             "first_observed_day": "2026-10-22",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-22",
@@ -713,7 +779,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-10-22",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-22",
@@ -722,7 +790,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-10-22",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -859,7 +929,9 @@
             "host": "nakanune.ru",
             "language": "rus",
             "first_observed_day": "2026-10-23",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-23",
@@ -868,7 +940,9 @@
             "host": "163.com",
             "language": "zho",
             "first_observed_day": "2026-10-23",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-23",
@@ -877,7 +951,9 @@
             "host": "rg.ru",
             "language": "rus",
             "first_observed_day": "2026-10-23",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-23",
@@ -886,7 +962,9 @@
             "host": "lecourrier.vn",
             "language": "fra",
             "first_observed_day": "2026-10-23",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-23",
@@ -895,7 +973,9 @@
             "host": "baocantho.com.vn",
             "language": "vie",
             "first_observed_day": "2026-10-23",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -957,7 +1037,9 @@
             "host": "bignewsnetwork.com",
             "language": "eng",
             "first_observed_day": "2026-10-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -1062,7 +1144,9 @@
             "host": "vov.vn",
             "language": "vie",
             "first_observed_day": "2026-10-26",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -1228,7 +1312,9 @@
             "host": "ryt9.com",
             "language": "tha",
             "first_observed_day": "2026-10-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-27",
@@ -1237,7 +1323,9 @@
             "host": "rionegro.com.ar",
             "language": "spa",
             "first_observed_day": "2026-10-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-27",
@@ -1246,7 +1334,9 @@
             "host": "daily.co.jp",
             "language": "jpn",
             "first_observed_day": "2026-10-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-27",
@@ -1255,7 +1345,9 @@
             "host": "agensir.it",
             "language": "ita",
             "first_observed_day": "2026-10-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-27",
@@ -1264,7 +1356,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-10-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-27",
@@ -1273,7 +1367,9 @@
             "host": "nepalnational.com",
             "language": "eng",
             "first_observed_day": "2026-10-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-27",
@@ -1282,7 +1378,9 @@
             "host": "lanueva.com",
             "language": "spa",
             "first_observed_day": "2026-10-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -1557,7 +1655,9 @@
             "host": "wenxuecity.com",
             "language": "zho",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1566,7 +1666,9 @@
             "host": "nbcwashington.com",
             "language": "eng",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1575,7 +1677,9 @@
             "host": "ksta.de",
             "language": "deu",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1584,7 +1688,9 @@
             "host": "foxnews.com",
             "language": "eng",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1593,7 +1699,9 @@
             "host": "eurasiareview.com",
             "language": "eng",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1602,7 +1710,9 @@
             "host": "dailynews.co.th",
             "language": "tha",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1611,7 +1721,9 @@
             "host": "dailymirror.lk",
             "language": "eng",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1620,7 +1732,9 @@
             "host": "dailymail.com",
             "language": "eng",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1629,7 +1743,9 @@
             "host": "bbc.co.uk",
             "language": "eng",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1638,7 +1754,9 @@
             "host": "vnexpress.net",
             "language": "vie",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1647,7 +1765,9 @@
             "host": "nieuws.nl",
             "language": "nld",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-28",
@@ -1656,7 +1776,9 @@
             "host": "jyllands-posten.dk",
             "language": "dan",
             "first_observed_day": "2026-10-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -2041,7 +2163,9 @@
             "host": "zazoom.it",
             "language": "ita",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2050,7 +2174,9 @@
             "host": "wnd.com",
             "language": "eng",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2059,7 +2185,9 @@
             "host": "traunsteiner-tagblatt.de",
             "language": "deu",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2068,7 +2196,9 @@
             "host": "thestar.com.my",
             "language": "eng",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2077,7 +2207,9 @@
             "host": "tgcom24.mediaset.it",
             "language": "ita",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2086,7 +2218,9 @@
             "host": "sueddeutsche.de",
             "language": "deu",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2095,7 +2229,9 @@
             "host": "shz.de",
             "language": "deu",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2104,7 +2240,9 @@
             "host": "schwaebische.de",
             "language": "deu",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2113,7 +2251,9 @@
             "host": "noz.de",
             "language": "deu",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2122,7 +2262,9 @@
             "host": "news.de",
             "language": "deu",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2131,7 +2273,9 @@
             "host": "moz.de",
             "language": "deu",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-29",
@@ -2140,7 +2284,9 @@
             "host": "lavanguardia.com",
             "language": "spa",
             "first_observed_day": "2026-10-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -2251,7 +2397,9 @@
             "host": "ohmynews.com",
             "language": "kor",
             "first_observed_day": "2026-10-30",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-30",
@@ -2260,7 +2408,9 @@
             "host": "focus.de",
             "language": "deu",
             "first_observed_day": "2026-10-30",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-30",
@@ -2269,7 +2419,9 @@
             "host": "bangkokbiznews.com",
             "language": "tha",
             "first_observed_day": "2026-10-30",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -2433,7 +2585,9 @@
             "host": "thestar.com.my",
             "language": "eng",
             "first_observed_day": "2026-10-31",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-31",
@@ -2442,7 +2596,9 @@
             "host": "standardmedia.co.ke",
             "language": "eng",
             "first_observed_day": "2026-10-31",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-31",
@@ -2451,7 +2607,9 @@
             "host": "kwongwah.com.my",
             "language": "zho",
             "first_observed_day": "2026-10-31",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-31",
@@ -2460,7 +2618,9 @@
             "host": "dailynews.co.th",
             "language": "tha",
             "first_observed_day": "2026-10-31",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-31",
@@ -2469,7 +2629,9 @@
             "host": "udn.com",
             "language": "zho",
             "first_observed_day": "2026-10-31",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-31",
@@ -2478,7 +2640,9 @@
             "host": "tienphong.vn",
             "language": "vie",
             "first_observed_day": "2026-10-31",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-31",
@@ -2487,7 +2651,9 @@
             "host": "thanhnien.vn",
             "language": "vie",
             "first_observed_day": "2026-10-31",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-10-31",
@@ -2496,7 +2662,9 @@
             "host": "metrohk.com.hk",
             "language": "zho",
             "first_observed_day": "2026-10-31",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -2592,7 +2760,9 @@
             "host": "ohmynews.com",
             "language": "kor",
             "first_observed_day": "2026-11-01",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-01",
@@ -2601,7 +2771,9 @@
             "host": "baotintuc.vn",
             "language": "vie",
             "first_observed_day": "2026-11-01",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -2739,7 +2911,9 @@
             "host": "nbcnews.com",
             "language": "eng",
             "first_observed_day": "2026-11-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-02",
@@ -2748,7 +2922,9 @@
             "host": "antaranews.com",
             "language": "ind",
             "first_observed_day": "2026-11-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-02",
@@ -2757,7 +2933,9 @@
             "host": "kevesko.vn",
             "language": "vie",
             "first_observed_day": "2026-11-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-02",
@@ -2766,7 +2944,9 @@
             "host": "asia.nikkei.com",
             "language": "eng",
             "first_observed_day": "2026-11-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-02",
@@ -2775,7 +2955,9 @@
             "host": "nepalnational.com",
             "language": "eng",
             "first_observed_day": "2026-11-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-02",
@@ -2784,7 +2966,9 @@
             "host": "cambodiantimes.com",
             "language": "eng",
             "first_observed_day": "2026-11-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -2918,7 +3102,9 @@
             "host": "zazoom.it",
             "language": "ita",
             "first_observed_day": "2026-11-03",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-03",
@@ -2927,7 +3113,9 @@
             "host": "munhwa.com",
             "language": "kor",
             "first_observed_day": "2026-11-03",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-03",
@@ -2936,7 +3124,9 @@
             "host": "divyabhaskar.co.in",
             "language": "guj",
             "first_observed_day": "2026-11-03",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-03",
@@ -2945,7 +3135,9 @@
             "host": "voh.com.vn",
             "language": "vie",
             "first_observed_day": "2026-11-03",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-03",
@@ -2954,7 +3146,9 @@
             "host": "tienphong.vn",
             "language": "vie",
             "first_observed_day": "2026-11-03",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-03",
@@ -2963,7 +3157,9 @@
             "host": "lecourrier.vn",
             "language": "fra",
             "first_observed_day": "2026-11-03",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -3187,7 +3383,9 @@
             "host": "zaobao.com.sg",
             "language": "zho",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3196,7 +3394,9 @@
             "host": "winnipegfreepress.com",
             "language": "eng",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3205,7 +3405,9 @@
             "host": "thetimes-tribune.com",
             "language": "eng",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3214,7 +3416,9 @@
             "host": "thestar.com.my",
             "language": "eng",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3223,7 +3427,9 @@
             "host": "the-messenger.com",
             "language": "eng",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3232,7 +3438,9 @@
             "host": "tanjug.rs",
             "language": "srp",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3241,7 +3449,9 @@
             "host": "reporterherald.com",
             "language": "eng",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3250,7 +3460,9 @@
             "host": "mercurynews.com",
             "language": "eng",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3259,7 +3471,9 @@
             "host": "latimes.com",
             "language": "eng",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3268,7 +3482,9 @@
             "host": "ksat.com",
             "language": "eng",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3277,7 +3493,9 @@
             "host": "index.hr",
             "language": "hrv",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-04",
@@ -3286,7 +3504,9 @@
             "host": "index.hr",
             "language": "hrv",
             "first_observed_day": "2026-11-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -3429,7 +3649,9 @@
             "host": "winnipegfreepress.com",
             "language": "eng",
             "first_observed_day": "2026-11-05",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-05",
@@ -3438,7 +3660,9 @@
             "host": "philstar.com",
             "language": "eng",
             "first_observed_day": "2026-11-05",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-05",
@@ -3447,7 +3671,9 @@
             "host": "ledevoir.com",
             "language": "fra",
             "first_observed_day": "2026-11-05",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-05",
@@ -3456,7 +3682,9 @@
             "host": "cochranetimes.com",
             "language": "eng",
             "first_observed_day": "2026-11-05",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-05",
@@ -3465,7 +3693,9 @@
             "host": "vnexpress.net",
             "language": "vie",
             "first_observed_day": "2026-11-05",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-05",
@@ -3474,7 +3704,9 @@
             "host": "idahopress.com",
             "language": "eng",
             "first_observed_day": "2026-11-05",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -3569,7 +3801,9 @@
             "host": "setn.com",
             "language": "zho",
             "first_observed_day": "2026-11-06",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-06",
@@ -3578,7 +3812,9 @@
             "host": "asiaone.com",
             "language": "eng",
             "first_observed_day": "2026-11-06",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-06",
@@ -3587,7 +3823,9 @@
             "host": "thefrontierpost.com",
             "language": "eng",
             "first_observed_day": "2026-11-06",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -3702,7 +3940,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-11-08",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-08",
@@ -3711,7 +3951,9 @@
             "host": "myanmarnews.net",
             "language": "eng",
             "first_observed_day": "2026-11-08",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -3828,7 +4070,9 @@
             "host": "prensa-latina.cu",
             "language": "spa",
             "first_observed_day": "2026-11-09",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-09",
@@ -3837,7 +4081,9 @@
             "host": "caravan.kz",
             "language": "rus",
             "first_observed_day": "2026-11-09",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-09",
@@ -3846,7 +4092,9 @@
             "host": "baotintuc.vn",
             "language": "vie",
             "first_observed_day": "2026-11-09",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-09",
@@ -3855,7 +4103,9 @@
             "host": "vov.vn",
             "language": "vie",
             "first_observed_day": "2026-11-09",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -3973,7 +4223,9 @@
             "host": "thestar.com.my",
             "language": "eng",
             "first_observed_day": "2026-11-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-10",
@@ -3982,7 +4234,9 @@
             "host": "jagran.com",
             "language": "hin",
             "first_observed_day": "2026-11-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-10",
@@ -3991,7 +4245,9 @@
             "host": "ibtimes.co.uk",
             "language": "eng",
             "first_observed_day": "2026-11-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-10",
@@ -4000,7 +4256,9 @@
             "host": "nepalnational.com",
             "language": "eng",
             "first_observed_day": "2026-11-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-10",
@@ -4009,7 +4267,9 @@
             "host": "malaysiasun.com",
             "language": "eng",
             "first_observed_day": "2026-11-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -4167,7 +4427,9 @@
             "host": "sankei.com",
             "language": "jpn",
             "first_observed_day": "2026-11-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-11",
@@ -4176,7 +4438,9 @@
             "host": "morungexpress.com",
             "language": "eng",
             "first_observed_day": "2026-11-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-11",
@@ -4185,7 +4449,9 @@
             "host": "manilatimes.net",
             "language": "eng",
             "first_observed_day": "2026-11-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-11",
@@ -4194,7 +4460,9 @@
             "host": "lechodemaskinonge.com",
             "language": "fra",
             "first_observed_day": "2026-11-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-11",
@@ -4203,7 +4471,9 @@
             "host": "rapsinews.ru",
             "language": "rus",
             "first_observed_day": "2026-11-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-11",
@@ -4212,7 +4482,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-11-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-11",
@@ -4221,7 +4493,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-11-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-11",
@@ -4230,7 +4504,9 @@
             "host": "bola.okezone.com",
             "language": "ind",
             "first_observed_day": "2026-11-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -4409,7 +4685,9 @@
             "host": "telerama.fr",
             "language": "fra",
             "first_observed_day": "2026-11-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-12",
@@ -4418,7 +4696,9 @@
             "host": "sb.by",
             "language": "rus",
             "first_observed_day": "2026-11-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-12",
@@ -4427,7 +4707,9 @@
             "host": "journal-news.net",
             "language": "eng",
             "first_observed_day": "2026-11-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-12",
@@ -4436,7 +4718,9 @@
             "host": "edaily.co.kr",
             "language": "kor",
             "first_observed_day": "2026-11-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-12",
@@ -4445,7 +4729,9 @@
             "host": "courrierfrontenac.qc.ca",
             "language": "fra",
             "first_observed_day": "2026-11-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-12",
@@ -4454,7 +4740,9 @@
             "host": "tienphong.vn",
             "language": "vie",
             "first_observed_day": "2026-11-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-12",
@@ -4463,7 +4751,9 @@
             "host": "theshillongtimes.com",
             "language": "eng",
             "first_observed_day": "2026-11-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-12",
@@ -4472,7 +4762,9 @@
             "host": "mymotherlode.com",
             "language": "eng",
             "first_observed_day": "2026-11-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-12",
@@ -4481,7 +4773,9 @@
             "host": "asia.nikkei.com",
             "language": "eng",
             "first_observed_day": "2026-11-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -4624,7 +4918,9 @@
             "host": "sudouest.fr",
             "language": "fra",
             "first_observed_day": "2026-11-13",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-13",
@@ -4633,7 +4929,9 @@
             "host": "ledevoir.com",
             "language": "fra",
             "first_observed_day": "2026-11-13",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-13",
@@ -4642,7 +4940,9 @@
             "host": "lesoleil.sn",
             "language": "fra",
             "first_observed_day": "2026-11-13",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-13",
@@ -4651,7 +4951,9 @@
             "host": "fr.allafrica.com",
             "language": "fra",
             "first_observed_day": "2026-11-13",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-13",
@@ -4660,7 +4962,9 @@
             "host": "baotintuc.vn",
             "language": "vie",
             "first_observed_day": "2026-11-13",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-13",
@@ -4669,7 +4973,9 @@
             "host": "rnanews.com",
             "language": "eng",
             "first_observed_day": "2026-11-13",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-13",
@@ -4678,7 +4984,9 @@
             "host": "rnanews.com",
             "language": "eng",
             "first_observed_day": "2026-11-13",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -4933,7 +5241,9 @@
             "host": "vesti.bg",
             "language": "bul",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -4942,7 +5252,9 @@
             "host": "sudouest.fr",
             "language": "fra",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -4951,7 +5263,9 @@
             "host": "sggp.org.vn",
             "language": "vie",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -4960,7 +5274,9 @@
             "host": "sggp.org.vn",
             "language": "vie",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -4969,7 +5285,9 @@
             "host": "moldpres.md",
             "language": "ron",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -4978,7 +5296,9 @@
             "host": "liputan6.com",
             "language": "ind",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -4987,7 +5307,9 @@
             "host": "liputan6.com",
             "language": "ind",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -4996,7 +5318,9 @@
             "host": "liputan6.com",
             "language": "ind",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -5005,7 +5329,9 @@
             "host": "federalna.ba",
             "language": "bos",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -5014,7 +5340,9 @@
             "host": "clickorlando.com",
             "language": "eng",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -5023,7 +5351,9 @@
             "host": "antaranews.com",
             "language": "ind",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-14",
@@ -5032,7 +5362,9 @@
             "host": "vtv.vn",
             "language": "vie",
             "first_observed_day": "2026-11-14",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -5294,7 +5626,9 @@
             "host": "thailand-business-news.com",
             "language": "eng",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5303,7 +5637,9 @@
             "host": "prensa-latina.cu",
             "language": "spa",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5312,7 +5648,9 @@
             "host": "leral.net",
             "language": "fra",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5321,7 +5659,9 @@
             "host": "latribune.fr",
             "language": "fra",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5330,7 +5670,9 @@
             "host": "brandonsun.com",
             "language": "eng",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5339,7 +5681,9 @@
             "host": "bfmtv.com",
             "language": "fra",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5348,7 +5692,9 @@
             "host": "aol.co.uk",
             "language": "eng",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5357,7 +5703,9 @@
             "host": "vovgiaothong.vn",
             "language": "vie",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5366,7 +5714,9 @@
             "host": "vietnam.vnanet.vn",
             "language": "spa",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5375,7 +5725,9 @@
             "host": "northafricapost.com",
             "language": "eng",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5384,7 +5736,9 @@
             "host": "news.china.com",
             "language": "zho",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-15",
@@ -5393,7 +5747,9 @@
             "host": "kevesko.vn",
             "language": "vie",
             "first_observed_day": "2026-11-15",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -5656,7 +6012,9 @@
             "host": "recorder.ca",
             "language": "eng",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5665,7 +6023,9 @@
             "host": "owensoundsuntimes.com",
             "language": "eng",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5674,7 +6034,9 @@
             "host": "merkur.de",
             "language": "deu",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5683,7 +6045,9 @@
             "host": "laprovence.com",
             "language": "fra",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5692,7 +6056,9 @@
             "host": "elysee.fr",
             "language": "fra",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5701,7 +6067,9 @@
             "host": "vietbao.vn",
             "language": "vie",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5710,7 +6078,9 @@
             "host": "tienphong.vn",
             "language": "vie",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5719,7 +6089,9 @@
             "host": "lnt.ma",
             "language": "fra",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5728,7 +6100,9 @@
             "host": "golosarmenii.am",
             "language": "rus",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5737,7 +6111,9 @@
             "host": "giadinh.suckhoedoisong.vn",
             "language": "vie",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5746,7 +6122,9 @@
             "host": "genk.vn",
             "language": "vie",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-16",
@@ -5755,7 +6133,9 @@
             "host": "fr.allafrica.com",
             "language": "fra",
             "first_observed_day": "2026-11-16",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -5849,7 +6229,9 @@
             "host": "voici.fr",
             "language": "fra",
             "first_observed_day": "2026-11-17",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-17",
@@ -5858,7 +6240,9 @@
             "host": "dailynews.co.th",
             "language": "tha",
             "first_observed_day": "2026-11-17",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-17",
@@ -5867,7 +6251,9 @@
             "host": "cambodiantimes.com",
             "language": "eng",
             "first_observed_day": "2026-11-17",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -5984,7 +6370,9 @@
             "host": "thestar.com.my",
             "language": "eng",
             "first_observed_day": "2026-11-18",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-18",
@@ -5993,7 +6381,9 @@
             "host": "thestar.com.my",
             "language": "eng",
             "first_observed_day": "2026-11-18",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-18",
@@ -6002,7 +6392,9 @@
             "host": "lbc.co.uk",
             "language": "eng",
             "first_observed_day": "2026-11-18",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-18",
@@ -6011,7 +6403,9 @@
             "host": "rexburgstandardjournal.com",
             "language": "eng",
             "first_observed_day": "2026-11-18",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-18",
@@ -6020,7 +6414,9 @@
             "host": "cambodiantimes.com",
             "language": "eng",
             "first_observed_day": "2026-11-18",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -6141,7 +6537,9 @@
             "host": "opinione.it",
             "language": "ita",
             "first_observed_day": "2026-11-19",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-19",
@@ -6150,7 +6548,9 @@
             "host": "la1ere.franceinfo.fr",
             "language": "fra",
             "first_observed_day": "2026-11-19",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-19",
@@ -6159,7 +6559,9 @@
             "host": "eva.vn",
             "language": "vie",
             "first_observed_day": "2026-11-19",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-19",
@@ -6168,7 +6570,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-11-19",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -6329,7 +6733,9 @@
             "host": "travelwires.com",
             "language": "eng",
             "first_observed_day": "2026-11-20",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-20",
@@ -6338,7 +6744,9 @@
             "host": "ledevoir.com",
             "language": "fra",
             "first_observed_day": "2026-11-20",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-20",
@@ -6347,7 +6755,9 @@
             "host": "dailynews.co.th",
             "language": "tha",
             "first_observed_day": "2026-11-20",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-20",
@@ -6356,7 +6766,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-11-20",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-20",
@@ -6365,7 +6777,9 @@
             "host": "argumenti.ru",
             "language": "rus",
             "first_observed_day": "2026-11-20",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-20",
@@ -6374,7 +6788,9 @@
             "host": "vietnamtribune.com",
             "language": "eng",
             "first_observed_day": "2026-11-20",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-20",
@@ -6383,7 +6799,9 @@
             "host": "cambodiantimes.com",
             "language": "eng",
             "first_observed_day": "2026-11-20",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -6480,7 +6898,9 @@
             "host": "cafebiz.vn",
             "language": "vie",
             "first_observed_day": "2026-11-21",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-21",
@@ -6489,7 +6909,9 @@
             "host": "baotintuc.vn",
             "language": "vie",
             "first_observed_day": "2026-11-21",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-21",
@@ -6498,7 +6920,9 @@
             "host": "bignewsnetwork.com",
             "language": "eng",
             "first_observed_day": "2026-11-21",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -6562,7 +6986,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-11-22",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -6680,7 +7106,9 @@
             "host": "vtv.vn",
             "language": "vie",
             "first_observed_day": "2026-11-23",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-23",
@@ -6689,7 +7117,9 @@
             "host": "vietstock.vn",
             "language": "vie",
             "first_observed_day": "2026-11-23",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-23",
@@ -6698,7 +7128,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-11-23",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-23",
@@ -6707,7 +7139,9 @@
             "host": "vov.vn",
             "language": "vie",
             "first_observed_day": "2026-11-23",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -6880,7 +7314,9 @@
             "host": "parisstaronline.com",
             "language": "eng",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6889,7 +7325,9 @@
             "host": "leral.net",
             "language": "fra",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6898,7 +7336,9 @@
             "host": "dailynews.co.th",
             "language": "tha",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6907,7 +7347,9 @@
             "host": "vietnamnet.vn",
             "language": "vie",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6916,7 +7358,9 @@
             "host": "serbian.cri.cn",
             "language": "eng",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6925,7 +7369,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6934,7 +7380,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6943,7 +7391,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6952,7 +7402,9 @@
             "host": "southeastasiapost.com",
             "language": "eng",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6961,7 +7413,9 @@
             "host": "japanherald.com",
             "language": "eng",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-24",
@@ -6970,7 +7424,9 @@
             "host": "cambodiantimes.com",
             "language": "eng",
             "first_observed_day": "2026-11-24",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -7119,7 +7575,9 @@
             "host": "zazoom.it",
             "language": "ita",
             "first_observed_day": "2026-11-25",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-25",
@@ -7128,7 +7586,9 @@
             "host": "ilfattoquotidiano.it",
             "language": "ita",
             "first_observed_day": "2026-11-25",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-25",
@@ -7137,7 +7597,9 @@
             "host": "freemalaysiatoday.com",
             "language": "eng",
             "first_observed_day": "2026-11-25",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-25",
@@ -7146,7 +7608,9 @@
             "host": "unternehmen-heute.de",
             "language": "deu",
             "first_observed_day": "2026-11-25",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-25",
@@ -7155,7 +7619,9 @@
             "host": "nypost.com",
             "language": "eng",
             "first_observed_day": "2026-11-25",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-25",
@@ -7164,7 +7630,9 @@
             "host": "laosnews.net",
             "language": "eng",
             "first_observed_day": "2026-11-25",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-25",
@@ -7173,7 +7641,9 @@
             "host": "bignewsnetwork.com",
             "language": "eng",
             "first_observed_day": "2026-11-25",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-25",
@@ -7182,7 +7652,9 @@
             "host": "eng.chinamil.com.cn",
             "language": "eng",
             "first_observed_day": "2026-11-25",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-25",
@@ -7191,7 +7663,9 @@
             "host": "eng.chinamil.com.cn",
             "language": "eng",
             "first_observed_day": "2026-11-25",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -7339,7 +7813,9 @@
             "host": "orientaldaily.com.my",
             "language": "zho",
             "first_observed_day": "2026-11-26",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-26",
@@ -7348,7 +7824,9 @@
             "host": "soha.vn",
             "language": "vie",
             "first_observed_day": "2026-11-26",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-26",
@@ -7357,7 +7835,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-11-26",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-26",
@@ -7366,7 +7846,9 @@
             "host": "en.people.cn",
             "language": "eng",
             "first_observed_day": "2026-11-26",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-26",
@@ -7375,7 +7857,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-11-26",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-26",
@@ -7384,7 +7868,9 @@
             "host": "agroinformacion.com",
             "language": "spa",
             "first_observed_day": "2026-11-26",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -7501,7 +7987,9 @@
             "host": "ici.fr",
             "language": "fra",
             "first_observed_day": "2026-11-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-27",
@@ -7510,7 +7998,9 @@
             "host": "franceinfo.fr",
             "language": "fra",
             "first_observed_day": "2026-11-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-27",
@@ -7519,7 +8009,9 @@
             "host": "dailynews.co.th",
             "language": "tha",
             "first_observed_day": "2026-11-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-27",
@@ -7528,7 +8020,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-11-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-27",
@@ -7537,7 +8031,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-11-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-27",
@@ -7546,7 +8042,9 @@
             "host": "malaysiasun.com",
             "language": "eng",
             "first_observed_day": "2026-11-27",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -7692,7 +8190,9 @@
             "host": "chinapress.com.my",
             "language": "zho",
             "first_observed_day": "2026-11-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-28",
@@ -7701,7 +8201,9 @@
             "host": "vtv.vn",
             "language": "vie",
             "first_observed_day": "2026-11-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-28",
@@ -7710,7 +8212,9 @@
             "host": "tienphong.vn",
             "language": "vie",
             "first_observed_day": "2026-11-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-28",
@@ -7719,7 +8223,9 @@
             "host": "baotintuc.vn",
             "language": "vie",
             "first_observed_day": "2026-11-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-28",
@@ -7728,7 +8234,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-11-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-28",
@@ -7737,7 +8245,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-11-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-28",
@@ -7746,7 +8256,9 @@
             "host": "vov.vn",
             "language": "vie",
             "first_observed_day": "2026-11-28",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -7836,7 +8348,9 @@
             "host": "sggp.org.vn",
             "language": "vie",
             "first_observed_day": "2026-11-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-29",
@@ -7845,7 +8359,9 @@
             "host": "thanhtra.com.vn",
             "language": "vie",
             "first_observed_day": "2026-11-29",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -7981,7 +8497,9 @@
             "host": "dailynews.co.th",
             "language": "tha",
             "first_observed_day": "2026-11-30",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-30",
@@ -7990,7 +8508,9 @@
             "host": "20minutes.fr",
             "language": "fra",
             "first_observed_day": "2026-11-30",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-30",
@@ -7999,7 +8519,9 @@
             "host": "tienphong.vn",
             "language": "vie",
             "first_observed_day": "2026-11-30",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-30",
@@ -8008,7 +8530,9 @@
             "host": "insideretail.asia",
             "language": "eng",
             "first_observed_day": "2026-11-30",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-30",
@@ -8017,7 +8541,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-11-30",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-11-30",
@@ -8026,7 +8552,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-11-30",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -8125,7 +8653,9 @@
             "host": "sudouest.fr",
             "language": "fra",
             "first_observed_day": "2026-12-01",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-01",
@@ -8134,7 +8664,9 @@
             "host": "kevesko.vn",
             "language": "vie",
             "first_observed_day": "2026-12-01",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-01",
@@ -8143,7 +8675,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-12-01",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -8306,7 +8840,9 @@
             "host": "news4jax.com",
             "language": "eng",
             "first_observed_day": "2026-12-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-02",
@@ -8315,7 +8851,9 @@
             "host": "lessentiel.lu",
             "language": "fra",
             "first_observed_day": "2026-12-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-02",
@@ -8324,7 +8862,9 @@
             "host": "gp.se",
             "language": "swe",
             "first_observed_day": "2026-12-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-02",
@@ -8333,7 +8873,9 @@
             "host": "thethaovanhoa.vn",
             "language": "vie",
             "first_observed_day": "2026-12-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-02",
@@ -8342,7 +8884,9 @@
             "host": "lampung.viva.co.id",
             "language": "ind",
             "first_observed_day": "2026-12-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-02",
@@ -8351,7 +8895,9 @@
             "host": "kienthuc.net.vn",
             "language": "vie",
             "first_observed_day": "2026-12-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-02",
@@ -8360,7 +8906,9 @@
             "host": "click.ro",
             "language": "ron",
             "first_observed_day": "2026-12-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-02",
@@ -8369,7 +8917,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-12-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-02",
@@ -8378,7 +8928,9 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-12-02",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -8454,7 +9006,9 @@
             "host": "world.kbs.co.kr",
             "language": "spa",
             "first_observed_day": "2026-12-03",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-03",
@@ -8463,7 +9017,9 @@
             "host": "laosnews.net",
             "language": "eng",
             "first_observed_day": "2026-12-03",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -8611,7 +9167,9 @@
             "host": "vecer.com",
             "language": "slv",
             "first_observed_day": "2026-12-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-04",
@@ -8620,7 +9178,9 @@
             "host": "tuoitre.vn",
             "language": "vie",
             "first_observed_day": "2026-12-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-04",
@@ -8629,7 +9189,9 @@
             "host": "thanhnien.vn",
             "language": "vie",
             "first_observed_day": "2026-12-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-04",
@@ -8638,7 +9200,9 @@
             "host": "insideretail.asia",
             "language": "eng",
             "first_observed_day": "2026-12-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-04",
@@ -8647,7 +9211,9 @@
             "host": "baijiahao.baidu.com",
             "language": "zho",
             "first_observed_day": "2026-12-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-04",
@@ -8656,7 +9222,9 @@
             "host": "thepeninsulaqatar.com",
             "language": "eng",
             "first_observed_day": "2026-12-04",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -8732,7 +9300,9 @@
             "host": "laosnews.net",
             "language": "eng",
             "first_observed_day": "2026-12-05",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           },
           {
             "day": "2026-12-05",
@@ -8741,7 +9311,9 @@
             "host": "french.xinhuanet.com",
             "language": "fra",
             "first_observed_day": "2026-12-05",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unchecked"
           }
         ]
       }
@@ -8892,7 +9464,15 @@
             "host": "thestar.com.my",
             "language": "eng",
             "first_observed_day": "2026-12-07",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-07",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time",
+              "datepublished",
+              "itemprop:datePublished"
+            ]
           },
           {
             "day": "2026-12-07",
@@ -8901,7 +9481,13 @@
             "host": "eurasiareview.com",
             "language": "eng",
             "first_observed_day": "2026-12-07",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-07",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           },
           {
             "day": "2026-12-07",
@@ -8910,7 +9496,14 @@
             "host": "soha.vn",
             "language": "vie",
             "first_observed_day": "2026-12-07",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-07",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time",
+              "itemprop:datePublished"
+            ]
           },
           {
             "day": "2026-12-07",
@@ -8919,7 +9512,9 @@
             "host": "eturbonews.com",
             "language": "eng",
             "first_observed_day": "2026-12-07",
-            "publication_date_visible": "2026-02-03"
+            "publication_date_visible": "2026-02-03",
+            "publication_date_source": "editorial review",
+            "publication_date_status": "reviewed"
           }
         ]
       }
@@ -9043,7 +9638,13 @@
             "host": "ohmynews.com",
             "language": "kor",
             "first_observed_day": "2026-12-08",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-08",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           },
           {
             "day": "2026-12-08",
@@ -9052,7 +9653,13 @@
             "host": "ohmynews.com",
             "language": "kor",
             "first_observed_day": "2026-12-08",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-08",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           },
           {
             "day": "2026-12-08",
@@ -9061,7 +9668,9 @@
             "host": "dailynews.co.th",
             "language": "tha",
             "first_observed_day": "2026-12-08",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "robots_unavailable"
           },
           {
             "day": "2026-12-08",
@@ -9070,7 +9679,13 @@
             "host": "baophapluat.vn",
             "language": "vie",
             "first_observed_day": "2026-12-08",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-08",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           },
           {
             "day": "2026-12-08",
@@ -9079,7 +9694,13 @@
             "host": "baomoi.com",
             "language": "vie",
             "first_observed_day": "2026-12-08",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-08",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           }
         ]
       }
@@ -9183,7 +9804,9 @@
             "host": "universityworldnews.com",
             "language": "eng",
             "first_observed_day": "2026-12-09",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "no_date"
           },
           {
             "day": "2026-12-09",
@@ -9192,7 +9815,9 @@
             "host": "english.news.cn",
             "language": "eng",
             "first_observed_day": "2026-12-09",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "no_date"
           },
           {
             "day": "2026-12-09",
@@ -9201,7 +9826,9 @@
             "host": "eng.chinamil.com.cn",
             "language": "eng",
             "first_observed_day": "2026-12-09",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unavailable"
           },
           {
             "day": "2026-12-09",
@@ -9210,7 +9837,9 @@
             "host": "eng.chinamil.com.cn",
             "language": "eng",
             "first_observed_day": "2026-12-09",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unavailable"
           }
         ]
       }
@@ -9359,7 +9988,13 @@
             "host": "thehindubusinessline.com",
             "language": "eng",
             "first_observed_day": "2026-12-10",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-10",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           },
           {
             "day": "2026-12-10",
@@ -9368,7 +10003,9 @@
             "host": "vnexpress.net",
             "language": "vie",
             "first_observed_day": "2026-12-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "http_301"
           },
           {
             "day": "2026-12-10",
@@ -9377,7 +10014,14 @@
             "host": "motthegioi.vn",
             "language": "vie",
             "first_observed_day": "2026-12-10",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-10",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time",
+              "itemprop:datePublished"
+            ]
           },
           {
             "day": "2026-12-10",
@@ -9386,7 +10030,13 @@
             "host": "metrohk.com.hk",
             "language": "zho",
             "first_observed_day": "2026-12-10",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-10",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           },
           {
             "day": "2026-12-10",
@@ -9395,7 +10045,9 @@
             "host": "cakhiazap.tv",
             "language": "vie",
             "first_observed_day": "2026-12-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "robots_unavailable"
           },
           {
             "day": "2026-12-10",
@@ -9404,7 +10056,9 @@
             "host": "cakhiazap.tv",
             "language": "vie",
             "first_observed_day": "2026-12-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "robots_unavailable"
           },
           {
             "day": "2026-12-10",
@@ -9413,7 +10067,9 @@
             "host": "nepalnational.com",
             "language": "eng",
             "first_observed_day": "2026-12-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "robots_restricted"
           },
           {
             "day": "2026-12-10",
@@ -9422,7 +10078,9 @@
             "host": "vov.vn",
             "language": "vie",
             "first_observed_day": "2026-12-10",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "robots_restricted"
           }
         ]
       }
@@ -9532,7 +10190,13 @@
             "host": "dailyexcelsior.com",
             "language": "eng",
             "first_observed_day": "2026-12-11",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-11",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           },
           {
             "day": "2026-12-11",
@@ -9541,7 +10205,13 @@
             "host": "n.yam.com",
             "language": "zho",
             "first_observed_day": "2026-12-11",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-11",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           },
           {
             "day": "2026-12-11",
@@ -9550,7 +10220,14 @@
             "host": "kenh14.vn",
             "language": "vie",
             "first_observed_day": "2026-12-11",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-10",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time",
+              "itemprop:datePublished"
+            ]
           },
           {
             "day": "2026-12-11",
@@ -9559,7 +10236,9 @@
             "host": "legaldaily.com.cn",
             "language": "zho",
             "first_observed_day": "2026-12-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unavailable"
           },
           {
             "day": "2026-12-11",
@@ -9568,7 +10247,9 @@
             "host": "legaldaily.com.cn",
             "language": "zho",
             "first_observed_day": "2026-12-11",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "unavailable"
           }
         ]
       }
@@ -9684,7 +10365,9 @@
             "host": "stdaily.com",
             "language": "zho",
             "first_observed_day": "2026-12-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "no_date"
           },
           {
             "day": "2026-12-12",
@@ -9693,7 +10376,13 @@
             "host": "bostonglobe.com",
             "language": "eng",
             "first_observed_day": "2026-12-12",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-11",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "datepublished"
+            ]
           },
           {
             "day": "2026-12-12",
@@ -9702,7 +10391,13 @@
             "host": "viettan.org",
             "language": "vie",
             "first_observed_day": "2026-12-12",
-            "publication_date_visible": null
+            "publication_date_visible": "2026-12-11",
+            "publication_date_source": "publisher metadata",
+            "publication_date_status": "found",
+            "publication_date_fields": [
+              "JSON-LD datePublished",
+              "article:published_time"
+            ]
           },
           {
             "day": "2026-12-12",
@@ -9711,7 +10406,9 @@
             "host": "shanghaisun.com",
             "language": "eng",
             "first_observed_day": "2026-12-12",
-            "publication_date_visible": null
+            "publication_date_visible": null,
+            "publication_date_source": null,
+            "publication_date_status": "robots_restricted"
           }
         ]
       }
@@ -13438,5 +14135,5 @@
     "effect": "review_priority_only; never suppresses or adjusts the indicator",
     "semantic_review": "periodic_sample; not continuous full-text verification"
   },
-  "headline_dates": "day is observation in UTC. First observation covers the live sample only. Publication dates come from editorial checks when available."
+  "headline_dates": "day is observation in UTC. First observation covers the live sample only. Publication days use the publisher’s calendar date. Editorial checks take precedence over explicit publication metadata. Updates and URL dates are ignored."
 }

@@ -30573,6 +30573,19 @@
           "legacy_unversioned_v1": 224,
           "headline-geography-v2-2026-12-11": 224
         }
+      },
+      {
+        "month": "2026-12",
+        "as_of": "2026-12-24",
+        "value": 52.05107895852245,
+        "window_start": "2026-11-27",
+        "complete_days": 28,
+        "groups": 113,
+        "reasons": [],
+        "filter_versions": {
+          "legacy_unversioned_v1": 208,
+          "headline-geography-v2-2026-12-11": 240
+        }
       }
     ]
   },
@@ -31639,15 +31652,15 @@
       },
       {
         "month": "2026-12",
-        "as_of": "2026-12-23",
-        "value": 52.13717969770524,
-        "window_start": "2026-11-26",
+        "as_of": "2026-12-24",
+        "value": 52.05107895852245,
+        "window_start": "2026-11-27",
         "complete_days": 28,
-        "groups": 116,
+        "groups": 113,
         "reasons": [],
         "filter_versions": {
-          "legacy_unversioned_v1": 224,
-          "headline-geography-v2-2026-12-11": 224
+          "legacy_unversioned_v1": 208,
+          "headline-geography-v2-2026-12-11": 240
         }
       }
     ]
